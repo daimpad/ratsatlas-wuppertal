@@ -258,8 +258,9 @@ BEGRIFFE = [
      ART_BEOBACHTET + "; abgeleitet (Ratsatlas)"),
     ("Ebene in der Vorlagenart", "Am Ende der Vorlagenart steht oft, für welches Gremium eine Vorlage bestimmt ist: "
      "„Rat“ für den Rat der Stadt, „BV“ für eine Bezirksvertretung, etwa „Antrag B90/Grüne BV“ oder „Gemeinsamer "
-     "Antrag Rat“. Danach folgen manchmal weitere Kürzel wie „AU“ oder „OB“; ihre Bedeutung ist offen. Der Ratsatlas "
-     "zeigt sie wörtlich und deutet sie nicht.", ART_BEOBACHTET + "; Bedeutung der Kürzel „AU“ und „OB“ offen"),
+     "Antrag Rat“. Danach folgen manchmal weitere Kürzel: „AU“ steht für Ausschussberatung, „OB“ für "
+     "Oberbürgermeisterin oder Oberbürgermeister. Der Ratsatlas zeigt die Vorlagenart wörtlich.",
+     ART_BEOBACHTET + "; Bedeutung nach Auskunft gegenüber dem Ratsatlas (30.11.2026), in der Quelle nicht erläutert"),
     ("Anregungen und Beschwerden (Bürgerantrag)", "Jede Person kann sich schriftlich mit Anregungen oder Beschwerden "
      "in Angelegenheiten der Gemeinde an den Rat oder die Bezirksvertretung wenden, allein oder gemeinsam mit "
      "anderen. Unterschriften weiterer Personen sind dafür nicht nötig. Nicht zu verwechseln mit dem "
@@ -310,10 +311,11 @@ BEGRIFFE = [
     ("GO NRW", "Gemeindeordnung für das Land Nordrhein-Westfalen; sie regelt Aufgaben und Arbeit von Rat, Ausschüssen "
                "und Bezirksvertretungen.", "Gemeindeordnung NRW"),
     ("OB", "Oberbürgermeisterin oder Oberbürgermeister; leitet die Verwaltung und führt den Vorsitz im Rat. Am Ende "
-           "einer Vorlagenart (etwa „Antrag DIE LINKE. Rat OB“) ist die Bedeutung offen.", "§§ 40, 62 GO NRW"),
+           "einer Vorlagenart (etwa „Antrag DIE LINKE. Rat OB“) steht das Kürzel ebenfalls für Oberbürgermeisterin oder "
+           "Oberbürgermeister.", "§§ 40, 62 GO NRW; Bedeutung nach Auskunft gegenüber dem Ratsatlas (30.11.2026), in der Quelle nicht erläutert"),
     ("BV", "Bezirksvertretung; am Ende einer Vorlagenart die Ebene (siehe „Ebene in der Vorlagenart“).", "§ 36 GO NRW"),
-    ("AU", "Kürzel am Ende mancher Wuppertaler Vorlagenarten, etwa „Antrag FDP / WfW Rat AU“. Die Bedeutung ist offen; "
-           "der Ratsatlas zeigt das Kürzel wörtlich und deutet es nicht.", ART_BEOBACHTET + "; Bedeutung offen"),
+    ("AU", "Ausschussberatung; Kürzel am Ende mancher Wuppertaler Vorlagenarten, etwa „Antrag FDP / WfW Rat AU“.",
+     ART_BEOBACHTET + "; Bedeutung nach Auskunft gegenüber dem Ratsatlas (30.11.2026), in der Quelle nicht erläutert"),
     ("HA", "Hauptausschuss.", "§ 59 GO NRW"),
     # Planung (Gruppe „Haushalt“ mit den Bonner Haushaltsplänen entfernt; erst mit Freigabe des Zusatzthemas Haushalt)
     ("Bebauungsplan", "Satzung der Gemeinde, die festlegt, wie Grundstücke in einem Gebiet bebaut und genutzt werden "

@@ -9,7 +9,8 @@ Regeln: Die Regeln 1–4 sind die Regeltabelle aus Phase 1 (`explore/paperType_r
 (`explore/ergebnisse/oparl_papertypen.tsv`): „Beschlussvorlage BV“, „Durchführungsbeschluss“, „Grundsatzbeschluss“,
 „Satzungsbeschluss“, „Gemeinsame große Anfrage“, „Anfrage <Einreichende> BV“. Ihre Zuordnung (Verwaltung bzw.
 Politik) ist eine **Annahme** aus dem Wortlaut. Die erste passende Regel gilt; das Muster muss den ganzen Wert treffen.
-Kürzel nach der Ebene (z. B. „AU“, „OB“) bleiben als `zusatz` stehen; ihre Bedeutung ist offen (CLAUDE.md 8).
+Kürzel nach der Ebene bleiben als `zusatz` stehen: „AU“ = Ausschussberatung, „OB“ = Oberbürgermeister*in (Auskunft
+des Auftraggebers 30.11.2026, CLAUDE.md 9; in der Quelle nicht erläutert).
 """
 import csv
 import re
