@@ -293,6 +293,10 @@ for _thema in filter(None, (t.strip() for t in os.environ.get("RATSATLAS_ZUSATZT
 # X-Robots-Tag, robots.txt ohne Sitemap) und mit Hinweis „Vorschau“ im Startfenster (tools/seite_bauen.py, export)
 VORSCHAU = os.environ.get("RATSATLAS_VORSCHAU") == "ja"
 
+# Wuppertaler Themenzuordnung (pipeline/themen_wuppertal.tsv und Wuppertaler Stichwörter in topics.py; Entscheidung
+# 30.11.2026): wirkt erst nach der Prüfung von Hand; bis dahin aus (Themen nur aus Gremium und Stichwort wie bisher)
+THEMEN_WUPPERTAL = os.environ.get("RATSATLAS_THEMEN_WUPPERTAL") == "ja"
+
 # Archiv der Baustellen (Bonn, deaktiviert; Branch „archiv“, im Workflow nach _archiv ausgecheckt)
 BAUSTELLEN_ARCHIV = Path(os.environ.get("BAUSTELLEN_ARCHIV", ROOT / "_archiv"))
 # noch nicht in SOURCES, solange die Baustellen nicht auf der Seite erscheinen
