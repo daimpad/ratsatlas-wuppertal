@@ -97,3 +97,16 @@ def test_zeitleiste_stapelt_am_datum():
     svg = prozessbild.svg(T, d)
     x = prozessbild.Achse(T).x("2026-04-28")
     assert svg.count(f'cx="{x:.1f}"') == 5   # alle fünf am selben x, nicht nach rechts verschoben
+
+
+def test_sitzung_verdeckt_keinen_punkt():
+    # Sitzungssymbol am Tag eines Beschlusses derselben Bahn: eigene Reihe statt Überdeckung (30.11.2026)
+    from pipeline import prozessbild
+    p = {"nr": 1, "date": "2026-11-16", "bahn": "rat", "art": "entschieden", "reference": "VO/0001/26",
+         "name": "Testvorlage", "stand": "entschieden", "gremium": "Rat der Stadt Wuppertal"}
+    s = {"date": "2026-11-16", "time": "16:00", "gremium": "Rat der Stadt Wuppertal", "bahn": "rat", "frist": None,
+         "web": None}
+    d = {"heute": "2026-11-30", "punkte": [p], "sitzungen": [s], "phasen": [], "meta": {"seit": T.seit}}
+    reihe, hoehe, anzahl = prozessbild.stapeln(T, d, prozessbild.Achse(T))
+    assert reihe[1] == 0 and reihe["s0"] == 1 and anzahl["rat"] == 2
+    assert "<circle" in prozessbild.svg(T, d)

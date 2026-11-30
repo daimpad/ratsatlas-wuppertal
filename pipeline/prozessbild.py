@@ -73,19 +73,25 @@ def _zeile(t, b):
 ABSTAND = 20   # senkrechter Abstand gestapelter Punkte; Mindestabstand waagrecht für dieselbe Reihe: 19 px
 
 
+RADIUS = {"punkt": 9, "sitzung": 10.5}
+
+
 def stapeln(t, d, a):
-    """Reihe je Punkt (Nummer → Reihe) und Höhe je Bahn. Jeder Punkt bleibt an seinem Datum; liegen Punkte derselben
-    Bahn waagrecht näher als 19 px beieinander, kommen sie in die nächste Reihe, und die Bahn wird so hoch wie nötig
-    (Entscheidung 30.11.2026: in Wuppertal bis zu 13 Beschlüsse des Ausschusses für Verkehr am selben Tag; das
-    Bonner Ausweichen nach rechts verschob Punkte um Monate)."""
+    """Reihe je Punkt (Nummer → Reihe) und je Sitzung („s<i>“ → Reihe) sowie Höhe je Bahn. Punkte und Sitzungen
+    bleiben an ihrem Datum; liegen sie in derselben Bahn waagrecht so nah beieinander, dass sich die Kreise berühren,
+    kommen sie in die nächste Reihe, und die Bahn wird so hoch wie nötig (Entscheidung 30.11.2026: in Wuppertal bis zu
+    13 Beschlüsse des Ausschusses für Verkehr am selben Tag; das Bonner Ausweichen nach rechts verschob Punkte um
+    Monate, und Sitzungssymbole verdeckten Punkte am selben Tag)."""
+    eintraege = [(a.x(p["date"]), 0, p["nr"], p["bahn"], "punkt") for p in d["punkte"] if p["date"]]
+    eintraege += [(a.x(s["date"]), 1, f"s{i}", s["bahn"], "sitzung") for i, s in enumerate(d["sitzungen"])]
     reihe, letzte = {}, {}
-    for p in sorted((p for p in d["punkte"] if p["date"]), key=lambda p: (a.x(p["date"]), p["nr"])):
-        x, reihen = a.x(p["date"]), letzte.setdefault(p["bahn"], [])
-        r = next((i for i, bx in enumerate(reihen) if x - bx >= 19), len(reihen))
+    for x, _, schluessel, bahn, art in sorted(eintraege, key=lambda e: e[:2] + (str(e[2]),)):
+        reihen = letzte.setdefault(bahn, [])
+        r = next((i for i, (bx, br) in enumerate(reihen) if x - bx >= br + RADIUS[art] + 1), len(reihen))
         if r == len(reihen):
-            reihen.append(x)
-        reihen[r] = x
-        reihe[p["nr"]] = r
+            reihen.append(None)
+        reihen[r] = (x, RADIUS[art])
+        reihe[schluessel] = r
     anzahl = {k: max(1, len(letzte.get(k, ()))) for k, _ in t.bahnen}
     return reihe, {k: max(BAHN, n * ABSTAND + 12) for k, n in anzahl.items()}, anzahl
 
@@ -166,15 +172,10 @@ def svg(t, d, root=None):
         out.append(_ziel(tp_url, f'{escape(p["text"])} ({_datum(p["von"])}–{_datum(p["bis"])}, geplant laut '
                          f'{escape(t.terminplan or "")})',
                          balken, f' data-ziel="phase-{i}"'))
-    # Sitzungen mit Frist
-    zuletzt = {}
+    # Sitzungen mit Frist: am Datum, gestapelt mit den Punkten (stapeln)
     for i, s in sorted(enumerate(d["sitzungen"]), key=lambda t: t[1]["date"]):
-        x = _x(s["date"])
-        # dicht folgende Sitzungen derselben Bahn abwechselnd oben und unten
-        vorher = zuletzt.get(s["bahn"])
-        hoch = bool(vorher) and x - vorher[0] < 26 and not vorher[1]
-        zuletzt[s["bahn"]] = (x, hoch)
-        yc = _zeile(t, s["bahn"]) + hb[s["bahn"]] / 2 + (-11 if hoch else 0)
+        x, b = _x(s["date"]), s["bahn"]
+        yc = _zeile(t, b) + (hb[b] - anzahl[b] * ABSTAND) / 2 + ABSTAND / 2 + reihe[f"s{i}"] * ABSTAND
         if (s.get("frist") or "") >= heute:
             xf, yf = _x(s["frist"]), yc + 14
             out.append(f'<line x1="{xf:.1f}" y1="{yf:.1f}" x2="{x:.1f}" y2="{yf:.1f}" stroke="{BERNSTEIN}" '
