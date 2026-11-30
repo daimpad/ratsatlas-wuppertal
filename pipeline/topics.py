@@ -22,16 +22,14 @@ THEMES = [
 ]
 RANK = {"mittel": 2, "niedrig": 1}
 
-# Amtsnummer (erste zwei Ziffern der Klassifikation) → Thema. Bonner Amtsnummern (Stichprobe Bonn 19.10.2026);
-# für Wuppertal nicht geprüft (CLAUDE.md 3 nennt z. B. Ressort 102, Amt 402, 001.13). TODO Messstufe 4
-# (organizations/at): Zuordnung Amt → Thema für Wuppertal neu aufstellen; bis dahin ohne Gewähr.
-AMT = {"02": "beteiligung", "03": "wirtschaft", "05": "beteiligung", "20": "wirtschaft", "21": "wirtschaft",
-       "32": "sicherheit", "37": "sicherheit", "40": "bildung", "41": "kultur", "46": "kultur", "50": "soziales",
-       "51": "kinder", "52": "kultur", "56": "umwelt", "61": "bauen", "62": "bauen", "63": "bauen", "66": "verkehr",
-       "67": "umwelt", "68": "umwelt", "85": "bauen"}
-AMT_NAME = [(re.compile(r"Seniorenzentren"), "soziales")]
-# Abteilungen, deren Thema vom Amt abweicht. Bonn: „61-3“ Stadtverkehr (Stichprobe 19.10.2026) – entfernt, weil eine
-# Bonner Abteilung; Wuppertaler Abteilungen: TODO Messstufe 4 (organizations/at)
+# Ämter → Thema: abgeschaltet (Entscheidung 30.11.2026, CLAUDE.md 9). Die Bonner Tabelle las die ersten zwei Ziffern der
+# Bezeichnung als Bonner Amtsnummer und ordnete Wuppertaler Stellen falsch zu (Lauf vom 25.11.2026: 1.222
+# Federführungen, etwa „403.5 Beteiligungsmanagement“ als Schule und Bildung, „201 Sozialamt“ und „209 Sport- und
+# Bäderamt“ als Wirtschaft und Finanzen). Bis zur geprüften Wuppertaler Zuordnung (Schritt 1 der Themenseiten) kommen
+# Themen nur aus Gremium und Stichwort. Bonner Fassung: daimpad/allris-test @ 52fe9ca, pipeline/topics.py.
+AMT = {}
+AMT_NAME = []
+# Abteilungen, deren Thema vom Amt abweicht; für Wuppertal leer (siehe oben)
 AMT_UNIT = {}
 
 # Gremium (Name) → Thema; Reihenfolge zählt („Soziales, … Wohnen“ vor „Wohnen, Planung“).
