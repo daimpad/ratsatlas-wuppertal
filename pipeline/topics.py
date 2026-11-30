@@ -6,7 +6,11 @@ Themen: zehn übergeordnete Themen aus drei Hinweisen, jeweils mit Methode, Fund
 - Stichwort im Titel – „niedrig“
 Parteien: aus den abgeleiteten Einreichenden; Bezirksfraktionen zählen zu ihrer Partei, Koalitions- und
 interfraktionelle Anträge bleiben eigene Kategorien (die Quelle nennt die beteiligten Fraktionen nicht)."""
+import csv
 import re
+from pathlib import Path
+
+from . import config
 
 THEMES = [
     ("verkehr", "Verkehr und Mobilität"),
@@ -22,14 +26,29 @@ THEMES = [
 ]
 RANK = {"mittel": 2, "niedrig": 1}
 
-# Ämter → Thema: abgeschaltet (Entscheidung 30.11.2026, CLAUDE.md 9). Die Bonner Tabelle las die ersten zwei Ziffern der
-# Bezeichnung als Bonner Amtsnummer und ordnete Wuppertaler Stellen falsch zu (Lauf vom 25.11.2026: 1.222
-# Federführungen, etwa „403.5 Beteiligungsmanagement“ als Schule und Bildung, „201 Sozialamt“ und „209 Sport- und
-# Bäderamt“ als Wirtschaft und Finanzen). Bis zur geprüften Wuppertaler Zuordnung (Schritt 1 der Themenseiten) kommen
-# Themen nur aus Gremium und Stichwort. Bonner Fassung: daimpad/allris-test @ 52fe9ca, pipeline/topics.py.
+# Ämter und Gremien → Thema für Wuppertal: Tabelle pipeline/themen_wuppertal.tsv (Spalten art, name, thema, grund,
+# annahme; Entscheidung 30.11.2026, CLAUDE.md 9), je Eintrag mit Begründung; leeres Thema = bewusst ohne Thema
+# (Querschnitt, Rat, Hauptausschuss, Finanzausschuss). Ämter aus explore/ergebnisse/aemter.tsv (alle 95 mit Präfix at),
+# Gremien mit Beratungen ab 2020. Abgleich über den vollständigen Namen; unbekannte Ämter ergeben kein Thema,
+# unbekannte Gremien gehen an die Muster in GREMIUM. Abweichung von Bonn: dort Amtsnummern (zwei Ziffern) in AMT;
+# die Bonner Tabelle las Wuppertaler Bezeichnungen als Bonner Nummern (Lauf 25.11.2026: 1.222 Federführungen falsch).
+TABELLE = Path(__file__).with_name("themen_wuppertal.tsv")
+# Schalter: Die Wuppertaler Tabelle und die Wuppertaler Stichwörter wirken erst nach der Prüfung von Hand (Prüfbogen
+# inventur/themen_pruefbogen.tsv; Entscheidung 30.11.2026: sichtbar erst nach Prüfung). Ohne Schalter: keine Ämter,
+# Gremien und Stichwörter wie bisher. explore/themen_pruefbogen.py und die Tests setzen WUPPERTAL selbst.
+WUPPERTAL = config.THEMEN_WUPPERTAL
+
+
+def _tabelle(art):
+    with open(TABELLE, encoding="utf-8", newline="") as f:
+        return {z["name"]: (z["thema"] or None) for z in csv.DictReader(f, delimiter="\t") if z["art"] == art}
+
+
+AMT_TABELLE = _tabelle("amt")
+GREMIUM_TABELLE = _tabelle("gremium")
+# Bonner Schnittstellen bleiben leer (gemeinsamer Kern): Amtsnummern, Namensmuster, Abteilungen
 AMT = {}
 AMT_NAME = []
-# Abteilungen, deren Thema vom Amt abweicht; für Wuppertal leer (siehe oben)
 AMT_UNIT = {}
 
 # Gremium (Name) → Thema; Reihenfolge zählt („Soziales, … Wohnen“ vor „Wohnen, Planung“).
@@ -72,10 +91,26 @@ KEYWORDS = {
     "beteiligung": r"bürgerbeteiligung|beteiligungsverfahren|integration|migration|partnerstadt|städtepartner|"
                    r"internationa|ehrenamt|einwohnerfrage",
 }
+# Wuppertaler Ergänzungen und Berichtigungen (30.11.2026), nur mit WUPPERTAL: „Tempo-30“ mit Bindestrich; Schwebebahn,
+# Bahntrassen-Radwege, Seilbahn, Radabstellanlagen, Fahrpläne, Markierungen, „autofrei“, Autobahn, P+R; Döppersberg und
+# Bundesgartenschau; Pina Bausch Zentrum; Löschwasser und Hydranten
+KEYWORDS_WUPPERTAL = {
+    "verkehr": KEYWORDS["verkehr"].replace("tempo ?30", "tempo[ -]?30") +
+               r"|schwebebahn|nordbahntrasse|bahntrasse|seilbahn|radabstell|abstellanlage|fahrplan|markierung|autofrei|"
+               r"autobahn|p\+r\b|park ?(?:and|&|\+) ?ride",
+    "bauen": KEYWORDS["bauen"] + r"|döppersberg|bundesgartenschau|\bbuga\b",
+    "kultur": KEYWORDS["kultur"] + r"|pina bausch",
+    "sicherheit": KEYWORDS["sicherheit"] + r"|löschwasser|hydrant",
+}
 KEYWORD_RX = {k: re.compile(v) for k, v in KEYWORDS.items()}
+KEYWORD_RX_WUPPERTAL = {k: re.compile(KEYWORDS_WUPPERTAL.get(k, v)) for k, v in KEYWORDS.items()}
 
 
 def _amt_theme(label, name=None):
+    if WUPPERTAL:
+        for n in (name, label):
+            if n in AMT_TABELLE:
+                return AMT_TABELLE[n]
     unit = re.match(r"(\d\d-\d)", name or "")
     if unit and unit.group(1) in AMT_UNIT:
         return AMT_UNIT[unit.group(1)]
@@ -88,6 +123,8 @@ def _amt_theme(label, name=None):
 def _gremium_theme(name):
     if not name or NO_THEME_GREMIEN.match(name):
         return None
+    if WUPPERTAL and name in GREMIUM_TABELLE:
+        return GREMIUM_TABELLE[name]
     for rx, t in GREMIUM_SPECIAL:
         if re.search(rx, name):
             return t
@@ -107,7 +144,7 @@ def themes(p):
         if t:
             hints.append((t, "gremium", s["gremium"], "mittel"))
     title = (p["name"] or "").lower()
-    for t, rx in KEYWORD_RX.items():
+    for t, rx in (KEYWORD_RX_WUPPERTAL if WUPPERTAL else KEYWORD_RX).items():
         m = rx.search(title)
         if m:
             hints.append((t, "stichwort", m.group(0).strip(), "niedrig"))
