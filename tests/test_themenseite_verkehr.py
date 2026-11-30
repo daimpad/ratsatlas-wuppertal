@@ -82,3 +82,18 @@ def test_fruehere_wahlperiode_eingeklappt():
     assert "Wahlperiode 2020–2025 (1)" in html and 'class="thema-frueher"' in html
     for bonn in ("Bonn", "OParl-Lite", "21 Tage", "bonn.de", "data/export/bonn"):
         assert bonn not in html, bonn
+
+
+def test_zeitleiste_stapelt_am_datum():
+    # Entscheidung 30.11.2026: Punkte bleiben an ihrem Datum; am selben Tag übereinander, die Bahn wird höher
+    from pipeline import prozessbild
+    punkte = [{"nr": i, "date": "2026-04-28", "bahn": "mobil", "art": "entschieden", "reference": f"VO/{i:04d}/26",
+               "name": "Testvorlage", "stand": "entschieden", "gremium": "Ausschuss für Verkehr"} for i in range(1, 6)]
+    punkte.append({**punkte[0], "nr": 6, "date": "2026-10-01"})
+    d = {"heute": "2026-11-30", "punkte": punkte, "sitzungen": [], "phasen": [], "meta": {"seit": T.seit}}
+    reihe, hoehe, anzahl = prozessbild.stapeln(T, d, prozessbild.Achse(T))
+    assert [reihe[i] for i in range(1, 6)] == [0, 1, 2, 3, 4] and reihe[6] == 0
+    assert anzahl["mobil"] == 5 and hoehe["mobil"] > prozessbild.BAHN and hoehe["rat"] == prozessbild.BAHN
+    svg = prozessbild.svg(T, d)
+    x = prozessbild.Achse(T).x("2026-04-28")
+    assert svg.count(f'cx="{x:.1f}"') == 5   # alle fünf am selben x, nicht nach rechts verschoben

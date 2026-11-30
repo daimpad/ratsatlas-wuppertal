@@ -70,6 +70,26 @@ def _zeile(t, b):
     return OBEN + [k for k, _ in t.bahnen].index(b) * BAHN
 
 
+ABSTAND = 20   # senkrechter Abstand gestapelter Punkte; Mindestabstand waagrecht für dieselbe Reihe: 19 px
+
+
+def stapeln(t, d, a):
+    """Reihe je Punkt (Nummer → Reihe) und Höhe je Bahn. Jeder Punkt bleibt an seinem Datum; liegen Punkte derselben
+    Bahn waagrecht näher als 19 px beieinander, kommen sie in die nächste Reihe, und die Bahn wird so hoch wie nötig
+    (Entscheidung 30.11.2026: in Wuppertal bis zu 13 Beschlüsse des Ausschusses für Verkehr am selben Tag; das
+    Bonner Ausweichen nach rechts verschob Punkte um Monate)."""
+    reihe, letzte = {}, {}
+    for p in sorted((p for p in d["punkte"] if p["date"]), key=lambda p: (a.x(p["date"]), p["nr"])):
+        x, reihen = a.x(p["date"]), letzte.setdefault(p["bahn"], [])
+        r = next((i for i, bx in enumerate(reihen) if x - bx >= 19), len(reihen))
+        if r == len(reihen):
+            reihen.append(x)
+        reihen[r] = x
+        reihe[p["nr"]] = r
+    anzahl = {k: max(1, len(letzte.get(k, ()))) for k, _ in t.bahnen}
+    return reihe, {k: max(BAHN, n * ABSTAND + 12) for k, n in anzahl.items()}, anzahl
+
+
 def _ziel(href, titel, inneres, kennung=""):
     """Element mit Kurztext; mit Adresse als Link (Name für Screenreader aus dem Kurztext), sonst als Gruppe.
     kennung: Attribute für das Detailfeld (data-ziel, data-strang)."""
@@ -83,7 +103,14 @@ def svg(t, d, root=None):
     """Zeitleiste mit Bahnen als SVG-Zeichenkette; mit root (Pfad zur Startseite) sind die Elemente Links."""
     heute, a = d["heute"], Achse(t)
     _x = a.x
-    h_bahnen = len(t.bahnen) * BAHN
+    reihe, hb, anzahl = stapeln(t, d, a)
+    oben, y = {}, OBEN
+    for k, _ in t.bahnen:
+        oben[k], y = y, y + hb[k]
+
+    def _zeile(_t, b):   # obere Kante der Bahn (Bahnen unterschiedlich hoch)
+        return oben[b]
+    h_bahnen = sum(hb.values())
     hoehe = OBEN + h_bahnen + 66
     # mit Links ohne role="img" (Standardrolle graphics-document): Kinder eines Bildes wären für Screenreader
     # nicht erreichbar
@@ -101,8 +128,8 @@ def svg(t, d, root=None):
     # Bahnen
     for i, (key, label) in enumerate(t.bahnen):
         y = _zeile(t, key)
-        out.append(f'<rect x="0" y="{y}" width="{W}" height="{BAHN}" fill="{"#f7f5ff" if i % 2 == 0 else "#ffffff"}"/>')
-        out.append(f'<text x="10" y="{y + BAHN / 2 + 4.5}" font-size="13" font-weight="600" fill="{TEXT}">'
+        out.append(f'<rect x="0" y="{y}" width="{W}" height="{hb[key]}" fill="{"#f7f5ff" if i % 2 == 0 else "#ffffff"}"/>')
+        out.append(f'<text x="10" y="{y + hb[key] / 2 + 4.5}" font-size="13" font-weight="600" fill="{TEXT}">'
                    f'{escape(label)}</text>')
     # Monate
     m = date(a.t0.year, a.t0.month, 1)
@@ -121,7 +148,7 @@ def svg(t, d, root=None):
     if fenster:
         von, bis = max(heute, min(p["von"] for p in fenster)), max(p["bis"] for p in fenster)
         if von < bis:
-            y0, y1 = _zeile(t, gremien[0]), _zeile(t, gremien[-1]) + BAHN
+            y0, y1 = _zeile(t, gremien[0]), _zeile(t, gremien[-1]) + hb[gremien[-1]]
             out.append(f'<rect x="{_x(von):.1f}" y="{y0}" width="{_x(bis) - _x(von):.1f}" height="{y1 - y0}" '
                        f'fill="{BERNSTEIN}" fill-opacity="0.16" stroke="{BERNSTEIN}" stroke-opacity="0.7"/>')
     # Phasen (geplant laut Terminplan)
@@ -145,9 +172,9 @@ def svg(t, d, root=None):
         x = _x(s["date"])
         # dicht folgende Sitzungen derselben Bahn abwechselnd oben und unten
         vorher = zuletzt.get(s["bahn"])
-        oben = bool(vorher) and x - vorher[0] < 26 and not vorher[1]
-        zuletzt[s["bahn"]] = (x, oben)
-        yc = _zeile(t, s["bahn"]) + BAHN / 2 + (-11 if oben else 0)
+        hoch = bool(vorher) and x - vorher[0] < 26 and not vorher[1]
+        zuletzt[s["bahn"]] = (x, hoch)
+        yc = _zeile(t, s["bahn"]) + hb[s["bahn"]] / 2 + (-11 if hoch else 0)
         if (s.get("frist") or "") >= heute:
             xf, yf = _x(s["frist"]), yc + 14
             out.append(f'<line x1="{xf:.1f}" y1="{yf:.1f}" x2="{x:.1f}" y2="{yf:.1f}" stroke="{BERNSTEIN}" '
@@ -163,20 +190,12 @@ def svg(t, d, root=None):
                          f'<use href="#pb-hand" x="{x - 7:.1f}" y="{yc - 7:.1f}" width="14" height="14" fill="none" '
                          f'stroke="{TEXT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
                          f' data-ziel="sitzung-{i}"'))
-    # Beschlüsse und Anträge
-    belegt = {}
+    # Beschlüsse und Anträge: am Datum, gestapelt (stapeln); Reihen mittig in der Bahn
     for p in d["punkte"]:
         if not p["date"]:
             continue
-        x, y = _x(p["date"]), _zeile(t, p["bahn"]) + BAHN / 2
-        for dy in (0, -11, 11, -5, 5):
-            if all(abs(x - bx) > 18 or abs(y + dy - by) > 17 for bx, by in belegt.get(p["bahn"], [])):
-                break
-        else:
-            dy = 0
-            while any(abs(x - bx) <= 18 and abs(y - by) <= 17 for bx, by in belegt.get(p["bahn"], [])):
-                x += 6
-        belegt.setdefault(p["bahn"], []).append((x, y + dy))
+        x, dy, b = _x(p["date"]), 0, p["bahn"]
+        y = _zeile(t, b) + (hb[b] - anzahl[b] * ABSTAND) / 2 + ABSTAND / 2 + reihe[p["nr"]] * ABSTAND
         fill, stroke, farbe = {"entschieden": (LILA, LILA, "#fff"), "beraten": (LILA_HELL, LILA, TEXT),
                                "offen": ("#fff", LILA, TEXT)}[p["art"]]
         ziel = None if root is None else dossier._map(root, p.get("gebiet"), p["reference"]) or p.get("web")
@@ -396,7 +415,7 @@ def abschnitt(t, d, root):
     a, name = Achse(t), bild_name(t)
     phasen = f" Phasen geplant laut Terminplan {escape(t.terminplan)}." if d["phasen"] else ""
     return f"""    <h2>Auf einen Blick</h2>
-    <p class="meta">Wo steht das Verfahren, was ist entschieden, wo kann man sich einbringen? Lage der Punkte nach der letzten Beratung mit Ergebnis, sonst nach der nächsten (abgeleitet).{phasen} Die Monate ab {a.monat(a.knick)} sind breiter gezeichnet. {"Punkte, Sitzungen und Phasen" if d["phasen"] else "Punkte und Sitzungen"} lassen sich anklicken, auch mit der Tabulatortaste.</p>
+    <p class="meta">Wo steht das Verfahren, was ist entschieden, wo kann man sich einbringen? Lage der Punkte nach der letzten Beratung mit Ergebnis, sonst nach der nächsten (abgeleitet); Punkte am selben oder an nahen Tagen stehen übereinander.{phasen} Die Monate ab {a.monat(a.knick)} sind breiter gezeichnet. {"Punkte, Sitzungen und Phasen" if d["phasen"] else "Punkte und Sitzungen"} lassen sich anklicken, auch mit der Tabulatortaste.</p>
 {schalter(t, d)}
     <div class="pb-rahmen pb-breit" tabindex="0" role="region" aria-label="Zeitleiste, waagerecht verschiebbar" data-start="{a.x(d["heute"]) / W:.3f}">
       {svg(t, d, root)}
