@@ -11,7 +11,11 @@ Regeln: Die Regeln 1–4 sind die Regeltabelle aus Phase 1 (`explore/paperType_r
 Politik) ist eine **Annahme** aus dem Wortlaut. Die erste passende Regel gilt; das Muster muss den ganzen Wert treffen.
 Kürzel nach der Ebene (z. B. „AU“, „OB“) bleiben als `zusatz` stehen; ihre Bedeutung ist offen (CLAUDE.md 8).
 """
+import csv
 import re
+from pathlib import Path
+
+from . import config
 
 VERWALTUNG, POLITIK = "verwaltung", "politik"
 
@@ -43,18 +47,22 @@ REGELN = [
 _KOMPILIERT = [(nr, re.compile(muster), art, ein, eb, zu, kat, beleg)
                for nr, muster, art, ein, eb, zu, kat, beleg in REGELN]
 
-# Einreichende laut paperType → Anzeigename wie actors.PARTIES (für Suche und Filter); was hier fehlt, bleibt wörtlich.
-NAMEN = {
-    "CDU": "CDU",
-    "SPD": "SPD",
-    "B90/Grüne": "Grüne",
-    "B90/Gr": "Grüne",
-    "die Linke": "Die Linke",
-    "DIE LINKE.": "Die Linke",
-    "AfD": "AfD",
-    "B 90/Die GRÜNEN": "Grüne",
-    "FDP": "FDP",
-}
+# Einreichende laut paperType → einheitlicher Name (Kurzform wie actors.PARTIES, für Suche und Filter): Tabelle
+# pipeline/fraktionen_wuppertal.tsv (Entscheidung 30.11.2026, CLAUDE.md 9) mit Langname, Art, Wahlperioden, Anzahl,
+# Beleg und Vermerk „Annahme“. Die Schnittstelle führt keine Fraktionen als Organisationen; die Liste stammt allein aus
+# den Vorlagenarten. Was hier fehlt, bleibt wörtlich.
+TABELLE = Path(__file__).with_name("fraktionen_wuppertal.tsv")
+
+
+def _tabelle():
+    with open(TABELLE, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
+FRAKTIONEN = _tabelle()
+# ohne Schalter (config.FRAKTIONEN_WUPPERTAL) nur die belegten Schreibweisen, die Annahmen erst nach der Prüfung von Hand
+NAMEN = {z["schreibweise"]: z["name"] for z in FRAKTIONEN if z["annahme"] == "nein" or config.FRAKTIONEN_WUPPERTAL}
+LANGNAMEN = {z["name"]: z["langname"] for z in FRAKTIONEN}
 # Mehrere Einreichende sind durch „ / “ (mit Leerzeichen) getrennt; Schrägstriche ohne Leerzeichen gehören zum Namen
 # („B 90/Die GRÜNEN“). Ausnahme: gemeinsame Fraktionen, deren Name selbst „ / “ enthält.
 ZUSAMMEN = ("FDP / WfW",)
