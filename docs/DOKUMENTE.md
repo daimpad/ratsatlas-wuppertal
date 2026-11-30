@@ -39,6 +39,16 @@ python3 -m pipeline amtskopf
 - schreibt `data/export/audit_amtskopf.tsv` (je Vorlage Kennungen, Kategorien, Zeilennummern und Zählungen; keine Textauszüge, Dateinamen, Namen, Telefonnummern oder E-Mail-Adressen) und `data/raw/amtskopf.json` (nur eindeutige Stellen; `build` übernimmt sie als Federführung mit `method` „pdf_kopf“ und der Fundstelle als Beleg);
 - gibt die Quoten aus wie Stufe 6 (je abgerufene Datei, je Jahr, nach dem Bestand je Jahr gewichtet, solange der Dokumentabruf unvollständig ist) und die Abdeckung der Federführung ab 2020. Jeder Treffer zählt als richtig, bis eine manuelle Kontrolle vorliegt.
 
+## Wöchentliche Nachlieferung (seit 1.12.2026)
+
+Der erste Lauf endete am 25.11.2026 mit allen 15.777 Dateien. Seitdem holt die Arbeitsumgebung einmal pro Woche nur neue oder geänderte Anlagen (Freigabe des Auftraggebers vom 30.11.2026, CLAUDE.md 9):
+
+1. Nacht Montag auf Dienstag, 0:15 Uhr: `RATSATLAS_STADT_INFORMIERT=ja python3 -m pipeline fetch` und `python3 -m pipeline aenderungen` aus der Arbeitsumgebung, inkrementell über `modified_since` (lokaler Abrufzustand), erst nach dem Ende des nächtlichen Laufs von `pages.yml`, damit nie zwei Abrufe gleichzeitig laufen.
+2. Dienstag ab 6:05 Uhr: `python3 -m pipeline dokumente` mit denselben Regeln wie zuletzt (6–23 Uhr, mindestens 10 s, höchstens 2.000 Dateien am Tag); unveränderte Dateien werden ohne Anfrage übersprungen.
+3. Danach `amtskopf` und `build`; ändert sich `data/volltext/orte_volltext.json`, geht die Datei als Pull Request ein.
+
+Bei einem Abbruch (außer Nachtruhe, Vorrang, Tagesgrenze) wird angehalten und der Auftraggeber gefragt. Fehlen die lokalen Rohdaten, Texte oder Zustände (etwa in einer neuen Arbeitsumgebung), wird nichts neu geladen, sondern ebenfalls gefragt.
+
 ## GitHub Actions
 
 Erst nach der schriftlichen Bestätigung der Stadt einschließlich der Abrufe aus GitHub-Netzen. Der Job braucht pypdf, `RATSATLAS_DOKUMENTE_MAX_SEKUNDEN` unter der Laufzeitgrenze des Jobs, und `data/raw/texte/` sowie `data/raw/zustand_dokumente.json` im Zwischenspeicher (nicht als Artefakt, nicht im Datenpaket), ohne den Arbeitsordner `data/raw/texte/_arbeit/` (dort liegt kurz das PDF in Bearbeitung; nach SIGKILL bleibt es bis zum nächsten Start liegen). Die Abrufprotokolle gehören nicht ungeprüft ins Datenpaket. Noch kein Workflow.
