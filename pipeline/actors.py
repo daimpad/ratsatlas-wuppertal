@@ -47,11 +47,20 @@ POLITIK_TYPES = {
 PARTIES = [
     ("CDU", r"CDU", r"^CDU"),
     ("SPD", r"SPD", r"^SPD"),
-    ("Grüne", r"(?<![\w.])(?:Grüne|GRÜNE|Bündnis 90)", r"GRÜNE|Grüne"),
+    ("Grüne", r"(?<![\w.])(?:Grüne|GRÜNE|Bündnis 90)" + (r"|(?<!\w)B ?90/G(?:r)?(?!\w)" if config.FRAKTIONEN_WUPPERTAL else ""),
+     r"GRÜNE|Grüne"),
     ("FDP", r"FDP", r"^FDP"),
     ("Die Linke", r"(?<!\w)(?:Linke|LINKE)", r"Linke"),
     ("AfD", r"(?<!\w)AfD(?!\w)", r"^AfD|^Alternative für Deutschland"),
 ]
+# Wuppertal (pipeline/fraktionen_wuppertal.tsv, 30.11.2026): in den Vorlagenarten belegte Fraktionen und Gruppen, auch
+# im Titel gesucht; erst mit dem Schalter config.FRAKTIONEN_WUPPERTAL (nach der Prüfung von Hand)
+if config.FRAKTIONEN_WUPPERTAL:
+    PARTIES += [
+        ("Freie Wähler", r"Freie Wähler", r"Freie Wähler"),
+        ("BSW", r"(?<!\w)BSW(?!\w)", r"BSW"),
+        ("LokalPatrioten", r"LokalPatrioten", r"LokalPatrioten"),
+    ]
 GROUPS = [
     ("Koalition", r"[Kk]oalition"),
     ("interfraktionell", r"[Ii]nterfraktionell"),
@@ -67,7 +76,9 @@ def _segments(title):
     if sep and len(head) <= 100:
         yield head
     for m in KEYWORD.finditer(title):
-        yield title[max(0, m.start() - 40): m.end() + 25]
+        # Wuppertal (Schalter config.FRAKTIONEN_WUPPERTAL): 60 statt 25 Zeichen hinter dem Stichwort, damit
+        # gemeinsame Anträge alle Genannten erfassen („Antrag von SPD, Freie Wähler und LINKE“)
+        yield title[max(0, m.start() - 40): m.end() + (60 if config.FRAKTIONEN_WUPPERTAL else 25)]
 
 
 def _active(org, date):
