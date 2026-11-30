@@ -18,6 +18,11 @@ Schreibt nur <ziel>/haushalt: wie voll, aber mit eingeschaltetem Zusatzthema `ha
 erfundenen Haushaltsdaten (`testhaushalt`: drei Testbereiche, eine Test-Bezirksvertretung mit allen drei Fallgruppen,
 zwei verortete Testmaßnahmen am selben Punkt, eine davon mit einer Einnahmezeile, und eine weitere im Testgebiet). Keine Zahlen aus dem Haushaltsplan.
 
+Aufruf: python3 tests/browser/testseite.py --themen <ziel> [<adresse>]
+Schreibt nur <ziel>/themen: wie voll, aber mit eingeschaltetem Zusatzthema `themenseiten` und der Wuppertaler
+Themenzuordnung (topics.WUPPERTAL; Plan vom 30.11.2026) und erfundenen Verkehrsvorlagen (`TestDatenThemen`: Radweg,
+Haltestelle, Tempo 30 in der laufenden Wahlperiode, Parkplätze aus 2021 im eingeklappten Abschnitt).
+
 Aufruf: python3 tests/browser/testseite.py --gebietskarte <ziel> [<adresse>]
 Schreibt <ziel>/gebiete: die Gebietskarte ohne Ratsdaten, gebaut mit tools/seite_bauen.py wie im Workflow pages.yml
 (kein Gesamtexport, noindex), aus erfundenen Flächen (`testgebiete`: zwei Stadtbezirke, drei Quartiere, drei
@@ -214,6 +219,21 @@ class TestDaten(Daten):
         p["modified"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+class TestDatenThemen(TestDaten):
+    """Erfundene Verkehrsvorlagen für die Themenseite (Titel als Testtitel erkennbar); Vorlage 5 aus der Wahlperiode
+    2020–2025 (eingeklappter Abschnitt)."""
+    TITEL = {2: "Neuer Radweg an der Teststraße (Testvorlage)", 3: "Haltestelle Testplatz barrierefrei (Testvorlage)",
+             4: "Tempo 30 vor der Testschule (Testvorlage)", 5: "Parkplätze im Testquartier (Testvorlage)"}
+
+    def paper(self, i, *a, **k):
+        p = super().paper(i, *a, **k)
+        if i in self.TITEL:
+            p["name"] = self.TITEL[i]
+        if i == 5:
+            p["date"] = "2021-05-10"
+        return p
+
+
 class _NurTestadressen:
     """Hülle um einen modulweiten Öffner: Anfragen an andere Hosts als Testadressen brechen die Erzeugung ab."""
 
@@ -231,12 +251,14 @@ class _NurTestadressen:
         return getattr(self._oeffner, name)
 
 
-def erzeugen(ziel, adresse=ADRESSE, haushalt=False):
+def erzeugen(ziel, adresse=ADRESSE, haushalt=False, themen=False):
     """Erzeugt <ziel>/voll und <ziel>/leer (siehe oben); vorhandene Fassungen werden ersetzt. Liefert beide Pfade.
     Mit haushalt=True nur <ziel>/haushalt (Zusatzthema `haushalt` an, erfundene Haushaltsdaten)."""
     from pipeline import abruf, aenderungen, build, config, export, flaechen, haushaltsseite_wuppertal, net, seo, sessionnet
+    from pipeline import topics
     ziel = Path(ziel)
-    voll, leer = (ziel / "haushalt", None) if haushalt else (ziel / "voll", ziel / "leer")
+    voll, leer = ((ziel / "haushalt", None) if haushalt else (ziel / "themen", None) if themen
+                  else (ziel / "voll", ziel / "leer"))
     alt = []
 
     def setze(obj, name, wert):
@@ -244,7 +266,7 @@ def erzeugen(ziel, adresse=ADRESSE, haushalt=False):
         setattr(obj, name, wert)
 
     umgebung = {k: os.environ.pop(k) for k in ("RATSATLAS_STADT_INFORMIERT", "RATSATLAS_VOLLABRUF") if k in os.environ}
-    server, daten = oparl_server_starten(TestDaten)
+    server, daten = oparl_server_starten(TestDatenThemen if themen else TestDaten)
     try:
         with tempfile.TemporaryDirectory(prefix="ratsatlas-testseite-") as tmp:
             pfade_umlenken(Path(tmp), daten.b, setze, GEO_NAMEN)
@@ -253,6 +275,9 @@ def erzeugen(ziel, adresse=ADRESSE, haushalt=False):
             if haushalt:
                 setze(config, "ZUSATZTHEMEN", {**config.ZUSATZTHEMEN, "haushalt": True})
                 setze(haushaltsseite_wuppertal, "DATEN", testhaushalt(Path(tmp) / "haushalt"))
+            if themen:
+                setze(config, "ZUSATZTHEMEN", {**config.ZUSATZTHEMEN, "themenseiten": True})
+                setze(topics, "WUPPERTAL", True)
             sessionnet.fetch_all()
             aenderungen.protokollieren()
             daten.nachreichen()
@@ -282,7 +307,7 @@ def erzeugen(ziel, adresse=ADRESSE, haushalt=False):
             setattr(obj, name, wert)
         abruf.sperre_freigeben()
         os.environ.update(umgebung)
-    if haushalt:
+    if haushalt or themen:
         return (voll,)
     shutil.copytree(ROOT / "site", leer)
     return voll, leer
@@ -293,7 +318,8 @@ if __name__ == "__main__":
         print(gebietskarte(*sys.argv[2:]))
         sys.exit(0)
     mit_haushalt = len(sys.argv) in (3, 4) and sys.argv[1] == "--haushalt"
-    if mit_haushalt:
+    mit_themen = len(sys.argv) in (3, 4) and sys.argv[1] == "--themen"
+    if mit_haushalt or mit_themen:
         sys.argv.pop(1)
     if len(sys.argv) not in (2, 3):
         sys.exit(__doc__.split("\n\n")[1].splitlines()[0])
@@ -302,7 +328,7 @@ if __name__ == "__main__":
     if sperre:
         os.environ["RATSATLAS_SPERRE"] = sperre
     try:
-        for pfad in erzeugen(sys.argv[1], *sys.argv[2:], haushalt=mit_haushalt):
+        for pfad in erzeugen(sys.argv[1], *sys.argv[2:], haushalt=mit_haushalt, themen=mit_themen):
             print(pfad)
     finally:
         if sperre:

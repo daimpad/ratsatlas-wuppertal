@@ -103,6 +103,24 @@ export async function startenHaushalt() {
   };
 }
 
+// Themenseite „Verkehr und Mobilität“ mit erfundenen Verkehrsvorlagen (testseite.py --themen; Plan vom 30.11.2026)
+export async function startenThemen() {
+  const ordner = mkdtempSync(join(tmpdir(), "ratsatlas-themen-"));
+  const themen = await ausliefernNach(ordner, "themen");
+  const py = process.env.PYTHON || "python3";
+  const lauf = spawnSync(py, [join(HIER, "testseite.py"), "--themen", ordner, themen.url], { encoding: "utf8", timeout: 120000 });
+  assert.equal(lauf.status, 0, `Testseite mit Themenseite nicht erzeugt:\n${lauf.stdout}\n${lauf.stderr}`);
+  const browser = await (BROWSER === "firefox" ? firefox : chromium).launch();
+  return {
+    browser, themen: themen.url,
+    async stoppen() {
+      await browser.close();
+      themen.server.close();
+      rmSync(ordner, { recursive: true, force: true });
+    },
+  };
+}
+
 async function ausliefernNach(ordner, name) {
   const server = await ausliefern(join(ordner, name));
   return { server, url: `http://127.0.0.1:${server.address().port}/` };
