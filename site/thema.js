@@ -90,13 +90,14 @@ document.querySelectorAll(".pb-rahmen[data-start]").forEach((el) => {
       teile.titel = s.gremium;
       teile.ansage = `${s.gremium}, ${datum(s.date)}, öffentliche Sitzung`;
       zeile(dl, "Datum", datum(s.date) + (s.time ? `, ${s.time} Uhr` : ""));
-      zeile(dl, "Frist für Anträge und Fragen",
-        `${datum(s.frist)} (${s.frist >= daten.heute ? "noch offen" : "abgelaufen"}; 21 Tage vorher, berechnet)`, true);
+      // Frist nur, wo sie belegt ist (Bonn: 21 Tage; Wuppertal: keine berechnete Frist, daten.frist_tage leer)
+      if (s.frist && daten.frist_tage) zeile(dl, "Frist für Anträge und Fragen",
+        `${datum(s.frist)} (${s.frist >= daten.heute ? "noch offen" : "abgelaufen"}; ${daten.frist_tage} Tage vorher, berechnet)`, true);
       zeile(dl, "Tagesordnung", s.web ? "veröffentlicht" : "noch nicht veröffentlicht (erscheint etwa zwei Wochen vorher)");
       teile.knoten.push(dl);
       if (s.web) aktionen.append(link(s.web, "Tagesordnung", true));
       aktionen.append(link(daten.kalender, "Kalender (.ics)"), link("#sitzungen", "Alle Termine"),
-        link(daten.mitmachen, "Wege und Fristen zum Mitwirken"));
+        link(daten.mitmachen, "Wege zum Mitwirken"));
     } else if (art === "phase") {
       const ph = daten.phasen[n];
       if (!ph) return null;

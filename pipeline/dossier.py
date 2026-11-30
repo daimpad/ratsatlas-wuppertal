@@ -4,7 +4,15 @@ Wegen zum Mitwirken. Die Beschreibung je Thema (Regeln, Bahnen, Texte) steht in 
 Die Zuordnung der Vorlagen zu den Strängen ist abgeleitet: feste Regeln aus Amt, Gremium, Titel und
 Drucksachennummer, je Vorlage mit Grund. Keine Bewertung, keine Zitate aus den Dokumenten; Beträge nur je Produktbereich
 aus den Haushaltsplänen (pipeline/haushaltsplan.py), nicht je Vorlage.
-Ausgabe: export/bonn/dossiers/<key>.json (export_all) und die statische Seite (seo-Schritt)."""
+Ausgabe: export/<stadt>/dossiers/<key>.json (export_all) und die statische Seite (seo-Schritt).
+
+Wuppertal (Pilot „Verkehr und Mobilität“, Plan freigegeben 30.11.2026, CLAUDE.md 9): Pfade, Stadtname und Quelle aus
+config statt „Bonn“; keine berechnete Antragsfrist (FRIST_TAGE None: die Bonner 21 Tage nach GeschO §§ 26, 27 sind für
+Wuppertal nicht belegt, Entscheidung 18.11.2026); kein OParl-Lite (Sitzungen aus derselben OParl-API); Bezirksvertretungen
+heißen „BV …“, der Rat „Rat der Stadt Wuppertal“; Haushalt nur als Link auf die Wuppertaler Haushaltsseite (Zusatzthema
+haushalt), Gremienbesetzung entfällt (Zusatzthema besetzung aus). Neu: `frueher_ab` – Vorlagen vor Beginn des Zeitraums
+(`seit`) ab diesem Tag stehen je Strang in einem eingeklappten Abschnitt („frueher“), ohne Punkte im Bild und ohne
+Zählung in Kachel, Balken und Feed. Abweichung von Bonn für den gemeinsamen Kern."""
 import csv
 import json
 import random
@@ -17,7 +25,25 @@ from urllib.parse import quote
 
 from . import begriffsseite, besetzung, config, haushaltsplan, maske, process as proc
 
-FRIST_TAGE = 21  # Anträge, Bürgeranträge und Einwohnerfragen spätestens 21 Tage vor der Sitzung (GeschO §§ 26, 27)
+# Bonn: 21 Tage (GeschO §§ 26, 27). Wuppertal: nicht belegt (Entscheidung 18.11.2026), daher keine berechnete Frist
+FRIST_TAGE = None
+PFAD = f"data/export/{config.STADT}/dossiers"   # relativ zur Seite
+QUELLE_TEXT = (f"Quelle: OParl-API der Stadt {config.STADT_NAME}, Ratsinformationssystem (Vorlagen, Beratungen, "
+               f"Sitzungen und Ergebnisse); {config.LIZENZ_OPARL.split(';')[0]}")
+RIS = "https://ris.wuppertal.de/"
+TERMINE_LUECKE = ("Die Schnittstelle der Stadt liefert die Sitzungen nicht nach Datum geordnet; einzelne kommende "
+                  "Sitzungen können fehlen.")
+
+
+def ist_bv(gremium):
+    """Bezirksvertretung: in Bonn „Bezirksvertretung …“, in Wuppertal „BV …“."""
+    return (gremium or "").startswith(("Bezirksvertretung", "BV "))
+
+
+RAT = ("Hauptausschuss", "Haupt- und Personalausschuss", "Rat", f"Rat der Stadt {config.STADT_NAME}")
+FINANZ = ("Ausschuss für Finanzen, Beteiligungen und Vergabe",   # Bonn
+          "Ausschuss für Finanzen, Beteiligungssteuerung und Betriebsausschuss WAW",   # Wuppertal bis 2025
+          "Ausschuss für Finanzen, Beteiligungssteuerung und Controlling & Betriebsausschuss WAW")   # ab 2025
 PUNKT_ARTEN = ("Beschlussvorlage", "Antrag", "Dringlichkeitsantrag")  # Punkte: Beschlüsse und Anträge
 
 
@@ -106,6 +132,9 @@ class Thema:
     produktbereich: str = None  # Haushalt: Produktbereich mit Ist und Plan (Entscheidung 27.10.2026: je Thema einer)
     # Kasten „Wer berät mit“: Besetzung des Fachausschusses (Fraktion abgeleitet); ein Name oder ein Tupel von Namen
     fachausschuss: object = None
+    # frühere Vorlagen (ab diesem Tag bis vor `seit`) je Strang eingeklappt; None: keine (Bonn)
+    frueher_ab: str = None
+    frueher_text: str = "Frühere Vorlagen"
 
     @property
     def stichprobe_pfad(self):
@@ -173,7 +202,7 @@ def zuordnen(t, p, verfahren=None):
     for r in t.regeln:
         if r.stammnummer and _stamm(p["reference"]) == r.stammnummer:
             return r.strang, f"Folgevorlage zu {r.stammnummer}" if p["reference"] != r.stammnummer else "Stammvorlage"
-    if (p.get("date") or "") < t.seit:
+    if (p.get("date") or "") < (t.frueher_ab or t.seit):
         return None
     if _stamm(p["reference"]) in (verfahren or {}):
         return verfahren[_stamm(p["reference"])]
@@ -227,11 +256,11 @@ def bahn(t, gremium):
     for key, gremien in t.bahn_gremien.items():
         if g in gremien:
             return key
-    if g.startswith("Bezirksvertretung"):
+    if ist_bv(g):
         return "bv"
-    if g == "Ausschuss für Finanzen, Beteiligungen und Vergabe":
+    if g in FINANZ:
         return "finanz"
-    if g in ("Hauptausschuss", "Rat"):
+    if g in RAT:
         return "rat"
     return "fach"
 
@@ -258,7 +287,7 @@ def _punkt(t, p, e, strang):
 
 
 def _frist(datum):
-    return (date.fromisoformat(datum) - timedelta(days=FRIST_TAGE)).isoformat()
+    return (date.fromisoformat(datum) - timedelta(days=FRIST_TAGE)).isoformat() if FRIST_TAGE else None
 
 
 def bezirk(p):
@@ -271,12 +300,13 @@ def bezirk(p):
 
 def sitzung_im_thema(t, gremium):
     """Sitzungen der Themenseite: die Gremien des Themas und alle Bezirksvertretungen (Kalender, Liste)."""
-    return gremium in t.sitzungen or gremium.startswith("Bezirksvertretung")
+    return gremium in t.sitzungen or ist_bv(gremium)
 
 
 def daten(t, cache, home, meetings, today, meta):
     """Inhalt der Themenseite aus den Vorlagen des Exports (cache: id → Vorgang, home: id → Gebiet)."""
     straenge = {k: [] for k, _, _ in t.straenge}
+    frueher = {k: [] for k, _, _ in t.straenge}
     verfahren = _verfahren(t, cache)
     for pid, p in cache.items():
         hit = zuordnen(t, p, verfahren)
@@ -284,21 +314,20 @@ def daten(t, cache, home, meetings, today, meta):
             eintrag = {**_eintrag(p, home.get(pid), today), "grund": hit[1], "_pid": pid}
             if hit[0] in t.nach_bezirk:
                 eintrag["bezirk"] = bezirk(p)
-            straenge[hit[0]].append(eintrag)
+            (straenge if (p.get("date") or "") >= t.seit else frueher)[hit[0]].append(eintrag)
     im_bild = lambda p: not t.punkt_gremien or any(s.get("gremium") in t.punkt_gremien for s in p["process"])
     punkte = sorted((_punkt(t, cache[r["_pid"]], r, k) for k in t.punkt_straenge for r in straenge[k]
                      if r["paper_type"] in PUNKT_ARTEN and im_bild(cache[r["_pid"]])),
                     key=lambda x: (x["date"] or "", x["reference"]))
     for i, x in enumerate(punkte, 1):
         x["nr"] = i
-    for rows in straenge.values():
+    for rows in (*straenge.values(), *frueher.values()):
         for r in rows:
             del r["_pid"]
-    for rows in straenge.values():
         rows.sort(key=lambda r: (r["date"] or "", r["reference"]), reverse=True)
     termine, je = [], {}
     for m in meetings:
-        bv = m["gremium"].startswith("Bezirksvertretung")
+        bv = ist_bv(m["gremium"])
         if m["date"] >= today and not m["cancelled"] and sitzung_im_thema(t, m["gremium"]):
             if je.get(m["gremium"], 0) < (1 if bv else t.sitzungen_je_gremium):
                 je[m["gremium"]] = je.get(m["gremium"], 0) + 1
@@ -313,9 +342,10 @@ def daten(t, cache, home, meetings, today, meta):
         **({"haushalt_betraege": betraege} if betraege else {}),
         # ein Ausschuss: "fachausschuss" (wie bisher), mehrere: "fachausschuesse" (Liste)
         **({("fachausschuesse" if isinstance(ausschuss, list) else "fachausschuss"): ausschuss} if ausschuss else {}),
-        "meta": {**meta, "seit": t.seit, "hinweis": t.hinweis},
-        "straenge": [{"key": k, "titel": ti, "regel": r, "eingeklappt": k in t.eingeklappt, "vorlagen": straenge[k]}
-                     for k, ti, r in t.straenge if straenge[k] or k not in t.leer_ausblenden],
+        "meta": {**meta, "seit": t.seit, "hinweis": t.hinweis, **({"frueher_ab": t.frueher_ab} if t.frueher_ab else {})},
+        "straenge": [{"key": k, "titel": ti, "regel": r, "eingeklappt": k in t.eingeklappt, "vorlagen": straenge[k],
+                      **({"frueher": frueher[k]} if t.frueher_ab else {})}
+                     for k, ti, r in t.straenge if straenge[k] or frueher[k] or k not in t.leer_ausblenden],
         "heute": today,
         "sitzungen": termine,
         "punkte": punkte,
@@ -485,9 +515,17 @@ def _haushalt(d, root=""):
 {rows}
       </tbody>
     </table>
-    <p class="meta">Ausgelesen aus den Haushaltsplänen{" und dem Jahresabschluss 2024" if ja in h["ausgaben"] else ""} der Stadt Bonn (PDF: {quellen}; Abruf {_date(h["abruf"])}); die Summe aller Produktbereiche trifft je Spalte den Gesamtergebnisplan. Der Produktbereich deckt sich nicht genau mit dem Thema dieser Seite; interne Leistungen und Umgliederungen verschieben Beträge. Die Finanzplanung ab 2027 ist nicht übernommen; der Entwurf des Haushalts 2027/2028 ist noch nicht eingebracht. Zu einzelnen Vorlagen nennt die Seite keine Beträge.</p>
+    <p class="meta">Ausgelesen aus den Haushaltsplänen{" und dem Jahresabschluss 2024" if ja in h["ausgaben"] else ""} der Stadt {escape(config.STADT_NAME)} (PDF: {quellen}; Abruf {_date(h["abruf"])}); die Summe aller Produktbereiche trifft je Spalte den Gesamtergebnisplan. Der Produktbereich deckt sich nicht genau mit dem Thema dieser Seite; interne Leistungen und Umgliederungen verschieben Beträge. Die Finanzplanung ab 2027 ist nicht übernommen; der Entwurf des Haushalts 2027/2028 ist noch nicht eingebracht. Zu einzelnen Vorlagen nennt die Seite keine Beträge.</p>
     <p><a href="{root}haushalt/#{"zoom" if haushaltsplan.EBENEN_FREIGEGEBEN else "pb"}-{escape(h["produktbereich"])}">Produktgruppen dieses Bereichs und alle Produktbereiche im Vergleich: Haushalt auf einen Blick</a></p>
 """
+
+
+def _haushalt_link(root):
+    """Wuppertal: ohne Bonner Haushaltszeilen nur ein Link auf die Haushaltsseite, wenn das Zusatzthema an ist."""
+    if not config.ZUSATZTHEMEN.get("haushalt"):
+        return ""
+    return (f'    <p>Beträge stehen nicht je Vorlage in den Daten des Ratsinformationssystems. Den Haushalt der Stadt nach '
+            f'Produktbereichen zeigt die Seite <a href="{root}haushalt/">Haushalt auf einen Blick</a>.</p>\n')
 
 
 ZAHLWORT = {2: "zwei", 3: "drei", 4: "vier"}
@@ -526,7 +564,7 @@ def _kasten(a, root, h, anker, ueberschrift):
     <ul>
 {sitze}{ohne}
     </ul>
-    <p class="meta">Laufende Mitgliedschaften laut OParl-API der Stadt Bonn (CC0), Stand {_date(a["stichtag"])}. <a href="{root}?prozesse=gremien&amp;gremium={escape(a["id"])}">Alle Mitglieder mit Namen im Reiter „Prozesse“</a></p>
+    <p class="meta">Laufende Mitgliedschaften laut OParl-API der Stadt {escape(config.STADT_NAME)}, Stand {_date(a["stichtag"])}. <a href="{root}?prozesse=gremien&amp;gremium={escape(a["id"])}">Alle Mitglieder mit Namen im Reiter „Prozesse“</a></p>
 """
 
 
@@ -537,7 +575,7 @@ def body(t, d, root):
     sitzungen = "\n".join(
         f'      <li>{_date(m["date"])}{(", " + m["time"] + " Uhr") if m.get("time") else ""}: {escape(m["gremium"])}'
         + (f' (<a href="{escape(m["web"])}">Tagesordnung</a>)' if m.get("web") else "")
-        + (f' <small>– Frist für Anträge und Fragen: {_date(m["frist"])}</small>' if m.get("frist", "") >= d["heute"]
+        + (f' <small>– Frist für Anträge und Fragen: {_date(m["frist"])}</small>' if (m.get("frist") or "") >= d["heute"]
            else "") + "</li>"
         for m in d["sitzungen"]) or "      <li>Keine Sitzungen eingetragen.</li>"
     straenge = []
@@ -549,6 +587,12 @@ def body(t, d, root):
         elif rows and s.get("eingeklappt"):
             tabelle = (f"    <details>\n      <summary>Alle {len(s['vorlagen'])} Vorlagen anzeigen</summary>\n"
                        f"{tabelle}\n    </details>")
+        if s.get("frueher"):
+            alt = s["frueher"]
+            inhalt_alt = (_nach_bezirk(root, alt) if any("bezirk" in r for r in alt)
+                          else _tabelle("\n".join(_row(root, r) for r in alt)))
+            tabelle += (f"\n    <details class=\"thema-frueher\">\n      <summary>{escape(t.frueher_text)} "
+                        f"({len(alt)})</summary>\n{inhalt_alt}\n    </details>")
         straenge.append(f"""    <h3 id="{s['key']}">{escape(s['titel'])} ({len(s['vorlagen'])})</h3>
     <p class="meta">Regel (abgeleitet): {escape(s['regel'].rstrip('.'))}.</p>
 """ + tabelle)
@@ -560,7 +604,7 @@ def body(t, d, root):
     sprung = " · ".join(f'<a href="#{k}">{x}</a>' for k, x in ziele)
     nicht = "\n".join(f"      <li>{x}</li>" for x in t.nicht_gezeigt)
     # Akkordeon „Begriffe auf dieser Seite“ (Entscheidung 02.11.2026): Vorlagenarten, Stände und Ergebnisse der Seite
-    texte = [x for s in d["straenge"] for r in s["vorlagen"]
+    texte = [x for s in d["straenge"] for r in s["vorlagen"] + s.get("frueher", [])
              for x in (r.get("paper_type"), r.get("stand"), (r.get("letzte_beratung") or {}).get("result"))]
     texte += [b.get("result") for p in d.get("punkte") or [] for b in p.get("beratungen") or []]
     begriffe = begriffsseite.akkordeon(texte, root)
@@ -573,17 +617,17 @@ def body(t, d, root):
     <p class="meta">Die Seite beschreibt Verfahren; sie bewertet keine Entscheidungen. Maßgeblich sind die Originale im Ratsinformationssystem.</p>
     <nav class="thema-sprung" aria-label="Auf dieser Seite"><span>Auf dieser Seite:</span> {sprung}</nav>
 {prozessbild.abschnitt(t, d, root)}
-{_schritte(t, d, root)}{_haushalt(d, root)}{vergleich}{_ausschuss(d, root)}    <h2 id="sitzungen">Nächste Sitzungen</h2>
-    <p>Sitzungen sind in der Regel öffentlich. Die Tagesordnung erscheint etwa zwei Wochen vorher. Die Frist (21 Tage vorher, GeschO §§ 26, 27) ist berechnet.</p>
+{_schritte(t, d, root)}{_haushalt(d, root) or _haushalt_link(root)}{vergleich}{_ausschuss(d, root)}    <h2 id="sitzungen">Nächste Sitzungen</h2>
+    <p>Sitzungen sind in der Regel öffentlich. Die Tagesordnung erscheint etwa zwei Wochen vorher.{" Die Frist (" + str(FRIST_TAGE) + " Tage vorher, GeschO §§ 26, 27) ist berechnet." if FRIST_TAGE else " " + TERMINE_LUECKE + f' Alle Termine im <a href="{RIS}">Ratsinformationssystem der Stadt</a>.'}</p>
     <ul>
 {sitzungen}
     </ul>
     <h2 id="mitwirken">Mitwirken</h2>
     <ul>
       <li><strong>Sitzungen besuchen:</strong> Rat und Ausschüsse tagen in der Regel öffentlich (§ 48 GO NRW).</li>
-      <li><strong>Einwohnerfragestunde:</strong> In den Bezirksvertretungen können Einwohnerinnen und Einwohner bis zu zwei Fragen stellen, eingereicht spätestens 21 Tage vor der Sitzung (GeschO § 26).</li>
-      <li><strong>Anregungen und Beschwerden (§ 24 GO NRW):</strong> Jede Person kann sich schriftlich an den Rat oder eine Bezirksvertretung wenden. <a href="https://www.bonn.de/vv/produkte/buergerantrag-anregungen-und-beschwerden-gemaess-24-gemeindeordnung-nrw.php">Bürgerantrag bei der Stadt Bonn</a></li>
-      <li><a href="{root}?mitmachen=1">Alle Wege, Fristen und Sitzungen je Stadtbezirk auf der Karte</a></li>
+      <li><strong>Einwohnerfragestunde:</strong> Einwohnerinnen und Einwohner können in Sitzungen Fragen stellen; Einzelheiten regelt die Geschäftsordnung.</li>
+      <li><strong>Anregungen und Beschwerden (§ 24 GO NRW):</strong> Jede Person kann sich schriftlich mit Anregungen oder Beschwerden an den Rat wenden; in Wuppertal behandelt sie der Hauptausschuss (Hauptsatzung).</li>
+      <li><a href="{root}?mitmachen=1">Alle Wege{", Fristen" if FRIST_TAGE else ""} und Sitzungen je Stadtbezirk auf der Karte</a></li>
     </ul>
     <h2 id="vorlagen">Vorlagen nach Strang</h2>
     <p>{inhalt}</p>
@@ -593,33 +637,33 @@ def body(t, d, root):
     <ul>
 {nicht}
     </ul>
-    <p class="meta">Quelle: OParl-API der Stadt Bonn (CC0), Sitzungen und Ergebnisse aus OParl-Lite (CC BY 4.0). Die Daten als JSON: <a href="{root}data/export/bonn/dossiers/{t.key}.json">{t.key}.json</a>.</p>"""
+    <p class="meta">{escape(QUELLE_TEXT)}. Die Daten als JSON: <a href="{root}{PFAD}/{t.key}.json">{t.key}.json</a>.</p>"""
 
 
 def write(t, site, site_url, page):
     """Schreibt die Themenseite nach site; gibt die Pfade relativ zu site_url zurück (für die Sitemap)."""
-    src = site / "data" / "export" / "bonn" / "dossiers" / f"{t.key}.json"
+    src = site / PFAD / f"{t.key}.json"
     if not src.exists():
         return []
     d = json.loads(src.read_text(encoding="utf-8"))
     n = sum(len(s["vorlagen"]) for s in d["straenge"])
     out = site / t.pfad / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    titel = f"{t.titel} – Ratsatlas Bonn"
+    titel = f"{t.titel} – {config.SEITENNAME}"
     text = t.seo_text.format(n=n)
     head = ""
-    png = site / "data" / "export" / "bonn" / "dossiers" / f"{t.key}-zeitleiste.png"
+    png = site / PFAD / f"{t.key}-zeitleiste.png"
     if png.exists():  # Vorschaubild beim Teilen: die Zeitleiste
-        bild = f"{site_url}data/export/bonn/dossiers/{t.key}-zeitleiste.png"
+        bild = f"{site_url}{PFAD}/{t.key}-zeitleiste.png"
         head = "".join(f'\n  <meta property="{k}" content="{escape(v)}">' for k, v in (
-            ("og:type", "article"), ("og:site_name", "Ratsatlas Bonn"), ("og:locale", "de_DE"), ("og:title", titel),
+            ("og:type", "article"), ("og:site_name", config.SEITENNAME), ("og:locale", "de_DE"), ("og:title", titel),
             ("og:description", text), ("og:url", site_url + t.pfad), ("og:image", bild),
             ("og:image:alt", t.bild_titel)))
         head += '\n  <meta name="twitter:card" content="summary_large_image">'
     root = "../" * t.pfad.rstrip("/").count("/") + "../"
-    # Feed-Erkennung: Feed der Themenseite (der Feed über ganz Bonn kommt aus dem Seitenrahmen)
-    head += (f'\n  <link rel="alternate" type="application/atom+xml" title="{escape("Ratsatlas Bonn – " + t.titel)}" '
-             f'href="{root}data/export/bonn/dossiers/{t.key}.xml">')
+    # Feed-Erkennung: Feed der Themenseite (der Feed über die ganze Stadt kommt aus dem Seitenrahmen)
+    head += (f'\n  <link rel="alternate" type="application/atom+xml" title="{escape(config.SEITENNAME + " – " + t.titel)}" '
+             f'href="{root}{PFAD}/{t.key}.xml">')
     out.write_text(page(site_url, t.pfad, titel, text, body(t, d, root), root, head), encoding="utf-8")
     for alt in t.alte_pfade:  # geteilte Links auf die frühere Adresse führen weiter
         ziel = site / alt / "index.html"
@@ -637,7 +681,7 @@ def weiterleitung(t, site_url):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{escape(t.titel)} – Ratsatlas Bonn</title>
+  <title>{escape(t.titel)} – {escape(config.SEITENNAME)}</title>
   <meta name="robots" content="noindex">
   <link rel="canonical" href="{neu}">
   <meta http-equiv="refresh" content="0; url={neu}">
@@ -674,8 +718,8 @@ def _kachel(t, d):
                     and (m.get("date") or "") >= heute), None)
     if sitzung:
         tag = WOCHENTAG[date.fromisoformat(sitzung["date"]).weekday()]
-        frist = (f' · Anregungen bis {_date(sitzung["frist"])}' if (sitzung.get("frist") or "") >= heute
-                 and sitzung.get("frist") else "")  # abgelaufene Fristen nicht zeigen
+        frist = (f' · Anregungen bis {_date(sitzung["frist"])}' if sitzung.get("frist")
+                 and sitzung["frist"] >= heute else "")  # abgelaufene oder fehlende Fristen nicht zeigen
         termin = (f'<p class="kachel-sitzung">{_svg(HAND, "kachel-hand")}<span>Nächste Sitzung: {escape(t.sitzungen[0])}, '
                   f'<time datetime="{sitzung["date"]}">{tag} {_date(sitzung["date"])}</time>{frist}</span></p>')
     else:
@@ -701,7 +745,7 @@ def uebersicht(themen, site, site_url, page):
     Sitzung); gibt den Pfad für die Sitemap zurück, ohne Themenseiten keinen."""
     kacheln, refs, stand = [], set(), ""
     for t in themen:
-        src = site / "data" / "export" / "bonn" / "dossiers" / f"{t.key}.json"
+        src = site / PFAD / f"{t.key}.json"
         if not (site / t.pfad / "index.html").exists() or not src.exists():
             continue
         d = json.loads(src.read_text(encoding="utf-8"))
@@ -712,7 +756,7 @@ def uebersicht(themen, site, site_url, page):
         return []
     body = f"""    <div class="themen-kopf">
     <h1>Themen</h1>
-    <p class="lead">Themenseiten ordnen Vorlagen aus dem Ratsinformationssystem der Stadt Bonn nach Strängen und zeigen, wo ein Verfahren steht, was entschieden ist und wo man sich einbringen kann. Die meisten Seiten nennen dazu die Aufwendungen des passenden Produktbereichs aus den Haushaltsplänen der Stadt (Abschnitt „Haushalt“).</p>
+    <p class="lead">Themenseiten ordnen Vorlagen aus dem Ratsinformationssystem der Stadt {escape(config.STADT_NAME)} nach Strängen und zeigen, wo ein Verfahren steht, was entschieden ist und wo man sich einbringen kann.</p>
     <ul class="themen-zahlen" aria-label="Auf einen Blick">
       <li><strong>{len(refs)}</strong> Vorlagen seit Beginn der Wahlperiode</li>
       <li><strong>{len(kacheln)}</strong> Themen</li>
@@ -726,9 +770,9 @@ def uebersicht(themen, site, site_url, page):
     <p><a href="../">Zur Karte</a></p>"""
     out = site / UEBERSICHT / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(page(site_url, UEBERSICHT, "Themen – Ratsatlas Bonn",
-                        "Themenseiten des Ratsatlas Bonn: Vorlagen und Verfahren je Thema mit Prozessbild, Sitzungen und "
-                        "Wegen zum Mitwirken.", body, "../"), encoding="utf-8")
+    out.write_text(page(site_url, UEBERSICHT, f"Themen – {config.SEITENNAME}",
+                        f"Themenseiten des {config.SEITENNAME}: Vorlagen und Verfahren je Thema mit Prozessbild, Sitzungen "
+                        "und Wegen zum Mitwirken.", body, "../"), encoding="utf-8")
     return [UEBERSICHT]
 
 
@@ -740,7 +784,8 @@ def entwurf(t, db_path=None):
     from .export import _paper_detail
     db = sqlite3.connect(db_path or config.DB)
     db.row_factory = sqlite3.Row
-    cache = {pid: _paper_detail(db, pid) for (pid,) in db.execute("SELECT id FROM paper WHERE date >= ?", (t.seit,))}
+    cache = {pid: _paper_detail(db, pid) for (pid,) in db.execute("SELECT id FROM paper WHERE date >= ?",
+                                                                    (t.frueher_ab or t.seit,))}
     for r in t.regeln:  # Stammnummern gelten auch vor Beginn des Zeitraums
         if r.stammnummer:
             for (pid,) in db.execute("SELECT id FROM paper WHERE reference = ? OR reference LIKE ? OR reference LIKE ?",
@@ -757,7 +802,7 @@ def stichprobe(t, src=None, out=None, seed=2026, db_path=None):
     if out.exists():
         print(f"Stichprobe vorhanden, unverändert: {out}")
         return
-    src = src or config.EXPORT / "bonn" / "dossiers" / f"{t.key}.json"
+    src = src or config.EXPORT / config.STADT / "dossiers" / f"{t.key}.json"
     d = json.loads(src.read_text(encoding="utf-8")) if src.exists() else entwurf(t, db_path)
     rnd = random.Random(seed)
     rows = []

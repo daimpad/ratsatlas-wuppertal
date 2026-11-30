@@ -4,8 +4,9 @@ Balken und Aufrufe zum Mitwirken. Grundlage sind dossier.daten() und die Beschre
 
 Beschlüsse und Anträge erscheinen als nummerierte Punkte (entschieden, beraten, offen), Phasen eines Verfahrens
 als Balken (geplant laut Terminplan des Themas, abgeleitet; bei Kultur 261064), kommende öffentliche Sitzungen
-mit Hand-Symbol und der Frist 21 Tage vorher (GeschO §§ 26, 27). Die nummerierte Liste unter dem Bild ist die
-Textfassung.
+mit Hand-Symbol und, wo belegt, der Frist (Bonn: 21 Tage vorher, GeschO §§ 26, 27; Wuppertal: keine berechnete Frist,
+dossier.FRIST_TAGE). Die nummerierte Liste unter dem Bild ist die Textfassung. Stadtname, Pfade und Quelle aus config
+bzw. dossier (Wuppertal, 30.11.2026).
 Auf der Seite sind Punkte, Sitzungen und Phasen Links (Vorgang auf der Karte, Tagesordnung, Terminplan); mit
 Skript (site/thema.js) öffnet ein Klick stattdessen das Detailfeld unter dem Bild, Schalter blenden Stränge aus.
 Das Bild zum Teilen bleibt ohne Links."""
@@ -14,7 +15,7 @@ from datetime import date, timedelta
 from html import escape
 from urllib.parse import quote
 
-from . import dossier
+from . import config, dossier
 
 W, LINKS, RECHTS, OBEN, BAHN = 1100, 170, 16, 62, 52
 MONATE = "Jan Feb Mär Apr Mai Jun Jul Aug Sep Okt Nov Dez".split()
@@ -147,7 +148,7 @@ def svg(t, d, root=None):
         oben = bool(vorher) and x - vorher[0] < 26 and not vorher[1]
         zuletzt[s["bahn"]] = (x, oben)
         yc = _zeile(t, s["bahn"]) + BAHN / 2 + (-11 if oben else 0)
-        if s["frist"] >= heute:
+        if (s.get("frist") or "") >= heute:
             xf, yf = _x(s["frist"]), yc + 14
             out.append(f'<line x1="{xf:.1f}" y1="{yf:.1f}" x2="{x:.1f}" y2="{yf:.1f}" stroke="{BERNSTEIN}" '
                        f'stroke-width="2" stroke-dasharray="2 3"/>')
@@ -194,8 +195,9 @@ def svg(t, d, root=None):
     # Legende
     y = OBEN + h_bahnen + 24
     eintraege = [("punkt", "entschieden", LILA, LILA), ("punkt", "beraten, ohne Entscheidung", LILA_HELL, LILA),
-                 ("punkt", "offen", "#fff", LILA), ("hand", "öffentliche Sitzung: hier einbringen", "", ""),
-                 ("frist", "Frist 21 Tage vorher", "", "")]
+                 ("punkt", "offen", "#fff", LILA), ("hand", "öffentliche Sitzung: hier einbringen", "", "")]
+    if dossier.FRIST_TAGE:
+        eintraege += [("frist", f"Frist {dossier.FRIST_TAGE} Tage vorher", "", "")]
     if d["phasen"]:
         eintraege += [("phase", "geplant laut Terminplan", "", "")]
         if any(p["intern"] for p in d["phasen"]):
@@ -247,19 +249,19 @@ def bild(t, d, seiten_url):
     innen = innen.replace("<svg ", f'<svg x="0" y="{kopf}" width="{breite}" height="{hoehe_innen}" ', 1)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {breite} {hoehe}" width="{breite}" height="{hoehe}" '
             f'font-family="Inter, system-ui, sans-serif">'
-            f'<title id="pbb-titel">{escape(t.titel)} in Bonn: Zeitleiste der Beratungen</title>'
+            f'<title id="pbb-titel">{escape(t.titel)} in {escape(config.STADT_NAME)}: Zeitleiste der Beratungen</title>'
             f'<desc id="pbb-text">{escape(_beschreibung(t, d))} Nummern und Vorlagen: {escape(seiten_url)}</desc>'
             f'<rect width="{breite}" height="{hoehe}" fill="#ffffff"/>'
-            f'<text x="16" y="34" font-size="22" font-weight="700" fill="{TEXT}">{escape(t.titel)} in Bonn: '
+            f'<text x="16" y="34" font-size="22" font-weight="700" fill="{TEXT}">{escape(t.titel)} in {escape(config.STADT_NAME)}: '
             f'Wo steht das Verfahren, wo kann man sich einbringen?</text>'
             f'<text x="16" y="58" font-size="13" fill="{GRAU}">Datenstand {_datum(d["heute"])} · Beschlüsse und Anträge '
             f'seit {_datum(d["meta"]["seit"])} · {abgeleitet}</text>'
             f'{innen}'
-            f'<text x="16" y="{kopf + hoehe_innen + 22}" font-size="12" fill="{TEXT}">Nummern, Vorlagen und Fristen: '
+            f'<text x="16" y="{kopf + hoehe_innen + 22}" font-size="12" fill="{TEXT}">Nummern und Vorlagen: '
             f'{escape(seiten_url)}</text>'
-            f'<text x="16" y="{kopf + hoehe_innen + 40}" font-size="11" fill="{GRAU}">Ratsatlas Bonn · Daten: OParl-API '
-            f'der Stadt Bonn (CC0), Sitzungen und Ergebnisse OParl-Lite (CC BY 4.0) · maßgeblich sind die Originale im '
-            f'Ratsinformationssystem</text></svg>\n')
+            f'<text x="16" y="{kopf + hoehe_innen + 40}" font-size="11" fill="{GRAU}">{escape(config.SEITENNAME)} · Daten: '
+            f'OParl-API der Stadt {escape(config.STADT_NAME)}, Nutzung zugesagt, Lizenz ausstehend · maßgeblich sind die '
+            f'Originale im Ratsinformationssystem</text></svg>\n')
 
 
 def schreibe_bild(t, d, ordner, seiten_url):
@@ -314,31 +316,31 @@ def _karte(icon, titel, text, aktionen):
 
 def aufrufe(t, d, root):
     heute = d["heute"]
-    offen = sorted((s for s in d["sitzungen"] if s["frist"] >= heute), key=lambda s: s["frist"])
+    offen = sorted((s for s in d["sitzungen"] if (s.get("frist") or "") >= heute), key=lambda s: s["frist"])
     naechste = d["sitzungen"][0] if d["sitzungen"] else None
-    frist = (f"Nächste offene Frist: {_datum(offen[0]['frist'])} für {escape(offen[0]['gremium'])} "
+    frist = ("" if not dossier.FRIST_TAGE else
+             f"Nächste offene Frist: {_datum(offen[0]['frist'])} für {escape(offen[0]['gremium'])} "
              f"am {_datum(offen[0]['date'])} (berechnet, abgeleitet)." if offen else
              "Für die eingetragenen Sitzungen sind die Fristen abgelaufen.")
     bv = next((s for s in offen if s["bahn"] == "bv"), None)
     karten = [
         _karte("calendar", "Termine in den Kalender",
                "Die Sitzungen dieser Seite als Kalenderdatei, mit Link zur Tagesordnung, sobald sie erscheint.",
-               f'<a class="pb-knopf" href="{root}data/export/bonn/dossiers/{t.key}.ics" download>Kalender (.ics)</a>'),
+               f'<a class="pb-knopf" href="{root}{dossier.PFAD}/{t.key}.ics" download>Kalender (.ics)</a>'),
         _karte("rss", "Informiert bleiben",
                f"Neue Vorlagen und Beratungsergebnisse {escape(t.feed_text)} im Feed-Reader.",
-               f'<a class="pb-knopf" href="{root}data/export/bonn/dossiers/{t.key}.xml">Feed abonnieren</a>'),
+               f'<a class="pb-knopf" href="{root}{dossier.PFAD}/{t.key}.xml">Feed abonnieren</a>'),
         _karte("people", "Sitzung besuchen",
-               "Rat, Ausschüsse und Bezirksvertretungen tagen in der Regel öffentlich; Ratssitzungen werden live "
-               "übertragen." + (f" Nächste Sitzung: {escape(naechste['gremium'])} am {_datum(naechste['date'])}."
+               "Rat, Ausschüsse und Bezirksvertretungen tagen in der Regel öffentlich." + (f" Nächste Sitzung: {escape(naechste['gremium'])} am {_datum(naechste['date'])}."
                                 if naechste else ""),
                '<a class="pb-knopf" href="#sitzungen">Alle Termine</a>'),
         _karte("hand", "Frage oder Anregung einreichen",
-               "Einwohnerfrage in einer Bezirksvertretung (GeschO § 26) oder Bürgerantrag an Rat oder "
-               "Bezirksvertretung (§ 24 GO NRW), spätestens 21 Tage vor der Sitzung. " + frist
-               + (f" Für Fragen: {escape(bv['gremium'])} bis {_datum(bv['frist'])}." if bv and bv is not offen[0] else ""),
-               '<a class="pb-knopf" href="https://www.bonn.de/vv/produkte/buergerantrag-anregungen-und-beschwerden-'
-               'gemaess-24-gemeindeordnung-nrw.php">Bürgerantrag bei der Stadt</a> '
-               f'<a class="pb-knopf pb-knopf-leise" href="{root}?mitmachen=1">Alle Wege und Fristen</a>'),
+               "Einwohnerfrage in einer Sitzung (Einzelheiten regelt die Geschäftsordnung) oder Anregung und "
+               "Beschwerde an den Rat (§ 24 GO NRW; in Wuppertal behandelt sie der Hauptausschuss)."
+               + (" " + frist if frist else "")
+               + (f" Für Fragen: {escape(bv['gremium'])} bis {_datum(bv['frist'])}." if bv and offen and bv is not offen[0]
+                  else ""),
+               f'<a class="pb-knopf pb-knopf-leise" href="{root}?mitmachen=1">Alle Wege zum Mitwirken</a>'),
     ]
     return '    <div class="pb-karten">\n' + "\n".join(karten) + "\n    </div>"
 
@@ -372,7 +374,8 @@ def detaildaten(t, d, root):
     tp = d.get("terminplan")
     daten = {
         "heute": d["heute"],
-        "kalender": f"{root}data/export/bonn/dossiers/{t.key}.ics",
+        "kalender": f"{root}{dossier.PFAD}/{t.key}.ics",
+        "frist_tage": dossier.FRIST_TAGE,
         "mitmachen": f"{root}?mitmachen=1",
         "terminplan": tp and {"reference": tp["reference"], "karte": dossier._map(root, tp.get("gebiet"), tp["reference"]),
                               "web": tp.get("web")},
@@ -393,7 +396,7 @@ def abschnitt(t, d, root):
     a, name = Achse(t), bild_name(t)
     phasen = f" Phasen geplant laut Terminplan {escape(t.terminplan)}." if d["phasen"] else ""
     return f"""    <h2>Auf einen Blick</h2>
-    <p class="meta">Wo steht das Verfahren, was ist entschieden, wo kann man sich einbringen? Lage der Punkte nach der letzten Beratung mit Ergebnis, sonst nach der nächsten (abgeleitet);{phasen} Die Monate ab {a.monat(a.knick)} sind breiter gezeichnet. {"Punkte, Sitzungen und Phasen" if d["phasen"] else "Punkte und Sitzungen"} lassen sich anklicken, auch mit der Tabulatortaste.</p>
+    <p class="meta">Wo steht das Verfahren, was ist entschieden, wo kann man sich einbringen? Lage der Punkte nach der letzten Beratung mit Ergebnis, sonst nach der nächsten (abgeleitet).{phasen} Die Monate ab {a.monat(a.knick)} sind breiter gezeichnet. {"Punkte, Sitzungen und Phasen" if d["phasen"] else "Punkte und Sitzungen"} lassen sich anklicken, auch mit der Tabulatortaste.</p>
 {schalter(t, d)}
     <div class="pb-rahmen pb-breit" tabindex="0" role="region" aria-label="Zeitleiste, waagerecht verschiebbar" data-start="{a.x(d["heute"]) / W:.3f}">
       {svg(t, d, root)}
@@ -401,7 +404,7 @@ def abschnitt(t, d, root):
     <div class="pb-detail" id="pb-detail" role="region" aria-label="Angaben zur Auswahl im Bild" hidden></div>
     <p class="pb-sr" id="pb-ansage" aria-live="polite"></p>
     <script type="application/json" id="pb-daten">{detaildaten(t, d, root)}</script>
-    <p class="meta">Bild zum Teilen (täglich aktualisiert): <a href="{root}data/export/bonn/dossiers/{name}.png">PNG</a> · <a href="{root}data/export/bonn/dossiers/{name}.svg">SVG</a></p>
+    <p class="meta">Bild zum Teilen (täglich aktualisiert): <a href="{root}{dossier.PFAD}/{name}.png">PNG</a> · <a href="{root}{dossier.PFAD}/{name}.svg">SVG</a></p>
 {liste(d, root)}
 {aufrufe(t, d, root)}
     <h3>Stand der Vorlagen je Strang</h3>

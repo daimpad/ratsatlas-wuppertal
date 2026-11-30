@@ -6,7 +6,7 @@ import sys
 # (Bonner Quelle bzw. später Phase) oder Zusatzthema in config.ZUSATZTHEMEN aus. Nicht übernommen: geo-koeln,
 # bplan-koeln, ebenen, ebenen-laden, verify-bonn (Kölner Module bzw. Bonner Verifikation; Inventur Phase 0, Abschnitt 4).
 from . import aenderungen, amtskopf, anliegen, dokumente, paket, verifikation, baustellen, besetzung, build, check, config, dossier, export, kandidaten, kontext, haushaltsplan, haushalt_wuppertal, kurzfassung, seo, sessionnet, soll, wahlen
-from .themenseiten import digital, kinder, klima, kultur, schule, sicherheit, soziales, verkehr, wirtschaft, wohnen
+from .themenseiten import digital, kinder, klima, kultur, schule, sicherheit, soziales, verkehr_wuppertal, wirtschaft, wohnen
 
 
 def _ersetzt(durch):
@@ -71,7 +71,7 @@ STEPS = {
     "fetch-haltestellen": kontext.fetch_haltestellen,  # monatlich: Haltestellen (VRS-GTFS)
     "kontext": kontext.write,  # Kontextdaten je Ortsteil (nach export)
     "kultur-stichprobe": lambda: dossier.stichprobe(kultur.THEMA),  # einmalig: Prüfbogen zur Themenseite (nach export)
-    "verkehr-stichprobe": lambda: dossier.stichprobe(verkehr.THEMA),  # einmalig: Prüfbogen (Entwurf, aus der Datenbank)
+    "verkehr-stichprobe": lambda: dossier.stichprobe(verkehr_wuppertal.THEMA),  # einmalig: Prüfbogen (Wuppertal, 30.11.2026)
     "schule-stichprobe": lambda: dossier.stichprobe(schule.THEMA),  # einmalig: Prüfbogen (Entwurf, aus der Datenbank)
     "wohnen-stichprobe": lambda: dossier.stichprobe(wohnen.THEMA),  # einmalig: Prüfbogen (Entwurf, aus der Datenbank)
     "klima-stichprobe": lambda: dossier.stichprobe(klima.THEMA),  # einmalig: Prüfbogen (Entwurf, aus der Datenbank)

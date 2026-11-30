@@ -38,3 +38,23 @@ Ohne Thema bleiben vor allem Vorlagen mit Federführung des Büros OB (rund 900)
 - Gleichstellung und Digitalisierung haben kein eigenes Thema in der Liste der zehn Themen. Sollen sie eines bekommen?
 - Die 22 Annahmen in der Tabelle, etwa GMW → Bauen, ESW → Sicherheit, WAW → Umwelt, Zoo → Kultur, BUGA → Bauen.
 - Freischaltung auf der Seite (`RATSATLAS_THEMEN_WUPPERTAL=ja` in `pages.yml`) erst nach der Prüfung von Hand.
+
+## Schritt 2: Pilotseite „Verkehr und Mobilität“ (Plan freigegeben 30.11.2026)
+
+- **Gerüst** (`pipeline/dossier.py`, `prozessbild.py`, `site/thema.js`): Pfade, Stadtname und Quelle aus `config`. Es entfallen die berechnete Frist (`FRIST_TAGE` None), OParl-Lite, der Bonner Bürgerantrag-Link, die Bonner Haushaltszeilen und die Gremienbesetzung. Bezirksvertretungen „BV …“, Rat „Rat der Stadt Wuppertal“, Wuppertaler Finanzausschuss. Neu ist `frueher_ab`: Vorlagen der Wahlperiode 2020–2025 stehen je Strang eingeklappt; sie zählen nicht in Bild, Kachel, Balken und Feed.
+- **Seite** (`pipeline/themenseiten/verkehr_wuppertal.py`): sechs Stränge – Schwebebahn, Bus und Bahn; Parken; Rad- und Fußverkehr; Tempo, Verkehrsregeln und Sicherheit; Straßen und Brücken; Weitere (nach Stadtbezirk). Grundlage ist die Themenzuordnung aus Schritt 1, dazu Vorlagen des Straßenverkehrsamts (405) mit einem Verkehrswort im Titel. Ausgeschlossen sind Formalia der Ausschüsse (Schriftführung, Besetzung, Sitzungstermine). Die Bonner Themenseiten bleiben im Code (`themenseiten.BONN`) und erscheinen nicht.
+- **Umfang mit den lokalen Daten:**
+
+  | Strang | seit 01.11.2025 | 2020–2025 |
+  |---|---|---|
+  | Schwebebahn, Bus und Bahn | 41 | 183 |
+  | Parken | 20 | 174 |
+  | Rad- und Fußverkehr | 68 | 506 |
+  | Tempo, Verkehrsregeln und Sicherheit | 32 | 209 |
+  | Straßen und Brücken | 33 | 208 |
+  | Weitere | 93 | 547 |
+
+- **Prüfbogen** `inventur/themen_verkehr_pruefbogen.tsv`: 36 Vorlagen, je 5 je Strang, dazu eine Gegenprobe von 6 nicht zugeordneten Vorlagen mit Verkehrswort im Titel. Spalte „urteil“: passend / teilweise / unpassend, bei der Gegenprobe fehlt / richtig ausgelassen.
+- **Bekannte Lücke:** Das Stichwort „Bewohnerparken“ fehlt in der Themenzuordnung. Gefunden werden nur „Anwohnerpark…“ und „Parken“ als eigenes Wort. Solche Vorlagen kommen bisher nur über den Ausschuss für Verkehr oder das Amt ins Thema. Die Ergänzung folgt mit der Auswertung der Prüfbögen.
+- **Prüfung:** `tests/test_themenseite_verkehr.py`; Browser-Prüfung `tests/browser/themen.test.mjs` mit erfundenen Vorlagen (axe bei 1440, 1024 und 390 px ohne Befund).
+- **Sichtbar** erst nach der Prüfung von Hand: Dafür sind `RATSATLAS_THEMEN_WUPPERTAL=ja` und das Zusatzthema `themenseiten` in `pages.yml` nötig.
