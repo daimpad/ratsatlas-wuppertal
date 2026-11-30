@@ -20,7 +20,7 @@ Vorab habe ich die Schnittstelle `oparl.wuppertal.de` in fünf Nächten vom 9. b
 Außerdem bitte ich um Auskunft zu vier Fragen:
 
 - **HTTP 401:** Seite 250 der Vorlagenliste antwortete am 11.11.2026 um 23:09 Uhr mit HTTP 401 ohne Inhalt (Seite 240 war gefüllt). Liegt die Seite hinter dem Listenende, oder ist das eine Zugangsbeschränkung? Seiten in diesem Bereich frage ich nicht mehr ab.
-- **Kürzel „AU“ und „OB“:** Was bedeuten „AU“ in Vorlagenarten wie „Antrag FDP / WfW Rat AU“ und „OB“, und gibt es eine Liste der Vorlagenarten und Kürzel?
+- **Vorlagenarten:** Gibt es eine Liste der Vorlagenarten und ihrer Kürzel? Ich gehe davon aus, dass „AU“ (etwa in „Antrag FDP / WfW Rat AU“) für Ausschussberatung und „OB“ für Oberbürgermeister*in steht.
 - **Organisationsliste:** Wie sind „Jobcenter Wuppertal“, „Regionalbüro“, „UWG“, „BEG“, „AWG“, „DIE GRAUEN - Graue Panther-“, „Klinikum Wuppertal“ und „Stadthalle Wuppertal“ einzuordnen: als Dienststelle der Stadt, als Beteiligung bzw. eigene Einrichtung oder als Gruppe im Rat? Wofür stehen die drei Kürzel?
 - **Bebauungspläne:** Auf offenedaten-wuppertal.de stehen die Bebauungspläne unter CC BY-ND 4.0, Open.NRW nennt „Andere geschlossene Lizenz“. Welche Angabe gilt? Die Geometrien würde ich nur unverändert anzeigen.
 

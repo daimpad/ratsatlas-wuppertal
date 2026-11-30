@@ -197,13 +197,15 @@ def test_keine_bonner_begriffe_neu():
         f = begriffe[b]["fundstelle"]
         assert "Feld „paperType“" in f and "abgerufen am 13.11.2026" in f, b
         assert "Bonn" not in begriffe[b]["erklaerung"] + f
-    assert begriffe["AU"]["gruppe"] == "kuerzel" and "offen" in begriffe["AU"]["erklaerung"]
-    assert "offen" in begriffe["Ebene in der Vorlagenart"]["erklaerung"]
+    # Bedeutung seit 30.11.2026 geklärt (Auskunft des Auftraggebers, CLAUDE.md 9)
+    assert begriffe["AU"]["gruppe"] == "kuerzel" and begriffe["AU"]["erklaerung"].startswith("Ausschussberatung")
+    assert "Auskunft" in begriffe["AU"]["fundstelle"] and "Oberbürgermeister" in begriffe["OB"]["erklaerung"]
+    assert "Ausschussberatung" in begriffe["Ebene in der Vorlagenart"]["erklaerung"]
     for k in ("„Rat“", "„BV“", "„AU“", "„OB“"):
         assert k in begriffe["Ebene in der Vorlagenart"]["erklaerung"], k
     assert "aus der Vorlagenart abgeleitet" in begriffe["Einreichende (aus der Vorlagenart abgeleitet)"]["erklaerung"]
     # „OB“ in der Vorlagenart wird nicht als Oberbürgermeister gedeutet
-    assert "Bedeutung offen" in begriffe["OB"]["erklaerung"]
+    assert "Vorlagenart" in begriffe["OB"]["erklaerung"] and "Auskunft" in begriffe["OB"]["fundstelle"]
     # Gegenprobe: die Prüfung findet einen Bonner Begriff, wenn er hinzukäme
     assert (set(begriffe) | {"Informationsbrief"}) - BESTAND != NEU_ARTEN | NEU_HINWEISE
 

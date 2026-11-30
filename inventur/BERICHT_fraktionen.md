@@ -44,5 +44,4 @@ Die Tabelle selbst mit 16 Zeilen; besonders die Annahmen:
 
 ## Offen
 
-- Bedeutung der Kürzel „OB“ und „AU“ hinter der Ebene in der Vorlagenart (CLAUDE.md 8).
 - Ob „FDP“ und „FDP / WfW“ dieselbe Fraktion sind.
