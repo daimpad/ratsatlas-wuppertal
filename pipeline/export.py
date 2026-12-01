@@ -637,7 +637,10 @@ def _meetings(db):
         time = m["start"][11:16] if len(m["start"]) > 10 and m["start"][11:16] != "00:00" else None
         gremium = gremium_der_sitzung(m, names, bekannt)
         out.append({"date": proc.local_day(m["start"]), "time": time, "gremium": gremium,
-                    "name": m.get("name"), "cancelled": bool(m.get("cancelled")), "state": m.get("meetingState"),
+                    "name": m.get("name"), "cancelled": bool(m.get("cancelled")),
+                    # Wuppertal: Absage aus dem Sitzungsnamen abgeleitet (sessionnet.absage), sonst „belegt“
+                    "cancelled_quelle": m.get("cancelled_quelle") or ("belegt" if m.get("cancelled") else None),
+                    "state": m.get("meetingState"),
                     "web": m.get("web"), "invitation": m.get("invitation"),
                     "agenda_items": m.get("agenda_items") or 0, "start": m["start"], "end": m.get("end"),
                     "source_object": m["id"]})

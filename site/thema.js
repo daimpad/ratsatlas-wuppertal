@@ -75,7 +75,9 @@ document.querySelectorAll(".pb-rahmen[data-start]").forEach((el) => {
         for (const b of p.beratungen) {
           const li = el("li");
           li.append(el("span", datum(b.date), "pb-folge-datum"), " ", el("strong", b.gremium), ": ");
-          li.append(b.cancelled ? "abgesetzt" : b.result ? el("q", b.result) : "noch ohne Ergebnis");
+          // abgesagte Sitzung: Ergebnis trotzdem wörtlich, falls vorhanden (Wuppertal 2020–2022: Entgegennahme ohne Sitzung)
+          if (b.cancelled) li.append("Sitzung abgesagt", b.result ? "; " : "");
+          li.append(b.result ? el("q", b.result) : b.cancelled ? "" : "noch ohne Ergebnis");
           ol.append(li);
         }
         teile.knoten.push(ol, el("p", "Ergebnisse wörtlich aus dem Ratsinformationssystem.", "pb-hinweis"));

@@ -14,10 +14,12 @@
 
 export function gruppe(ergebnis) {
   const e = ergebnis || "";
-  if (/vertagt|nicht aufgenommen|nicht behandelt/i.test(e)) return "vertagt";
+  // Wuppertaler Wortlaute (process.py SCHLEIFE und KEIN_BESCHLUSS, Messung 01.12.2026): „vertagen“, „zurückgestellt“,
+  // „abgesetzt“ wie vertagt; „Entgegennahme ohne Beschluss“ wie zur Kenntnis genommen
+  if (/vertagt|vertagen|zurückgestellt|abgesetzt|nicht aufgenommen|nicht behandelt/i.test(e)) return "vertagt";
   if (/abgelehnt/i.test(e)) return "abgelehnt";
   if (/beschlossen|zugestimmt/i.test(e)) return "beschlossen";
-  if (/Kenntnis/i.test(e)) return "zur Kenntnis";
+  if (/Kenntnis|Entgegennahme/i.test(e)) return "zur Kenntnis";
   if (/erledigt|zurückgezogen|beantwortet/i.test(e)) return "erledigt";
   return "offen";
 }
@@ -44,6 +46,9 @@ export function kontext(p, today) {
     const g = gruppe((dec.length ? dec[dec.length - 1] : results[results.length - 1])?.result);
     status = "abgeschlossen";
     abschluss = g === "offen" || g === "vertagt" ? null : g;
+  } else if (p.stand === "zurückgezogen") {
+    status = "abgeschlossen";
+    abschluss = "erledigt";
   } else if (p.stand === "beraten, ohne Entscheidung") {
     if (last === "vertagt") status = "vertagt";
   } else if (p.stand === "in Beratung" || p.stand === "offen") {
