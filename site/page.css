@@ -103,6 +103,7 @@ a { color: var(--accent-ink); }
 .pb-s2 { background: #7c3aed; color: #fff; }
 .pb-s3 { background: #c4b5fd; color: var(--text); }
 .pb-s4 { background: #fff; color: var(--text); }
+.pb-s5 { background: repeating-linear-gradient(135deg, #fff 0 4px, #ddd6fe 4px 8px); color: var(--text); }
 .pb-legende { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
 .pb-legende span { display: inline-flex; align-items: center; gap: 6px; }
 .pb-legende i { display: inline-block; width: 14px; height: 14px; min-width: 0; border: 1px solid var(--accent-ink); }

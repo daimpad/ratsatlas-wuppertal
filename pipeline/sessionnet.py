@@ -112,6 +112,7 @@ import csv
 import json
 import math
 import os
+import re
 import sys
 import urllib.parse
 from collections import Counter
@@ -1102,7 +1103,8 @@ def fetch_meetings(body, papers):
         meetings = [m for m in cache.values() if not m.get("deleted")]
         keep = ("id", "name", "meetingState", "cancelled", "start", "end", "organization", "web")
         _write(config.MEETINGS, json.dumps(
-            [{**{k: m.get(k) for k in keep}, "invitation": _einladung(m),
+            [{**{k: m.get(k) for k in keep}, "cancelled": bool(absage(m)), "cancelled_quelle": absage(m),
+              "invitation": _einladung(m),
               "agenda_items": len(m.get("agendaItem") or [])} for m in meetings], ensure_ascii=False))
         terms = body.get("legislativeTerm") or []
         terms = [t for t in terms if isinstance(t, dict)]
@@ -1146,6 +1148,23 @@ def fetch_papers(body):
     _stamp("papers")
     print(f"{len(papers)} Vorlagen → {config.PAPERS}")
     return papers
+
+
+# Absage im Namen der Sitzung: Wuppertal setzt `cancelled` nie (Messung 01.12.2026, 1.427 Sitzungen), schreibt die
+# Absage aber in den Namen, z. B. „Absage öffentliche/nicht öffentliche Sitzung …“, „Die Sitzung … entfällt!“,
+# „DIE SITZUNG FÄLLT AUS!“, „… Die Präsenzsitzung wird abgesagt! …“ (54 Sitzungen, vor allem 2020–2022). Abweichung für
+# den gemeinsamen Kern: Köln und Bonn lesen nur `cancelled`.
+ABSAGE_IM_NAMEN = re.compile(r"\babsage\b|\bentf[äa]llt\b|\bf[äa]llt\b.{0,80}?\baus\b|\babgesagt\b", re.I | re.S)
+
+
+def absage(m):
+    """Woher die Absage einer Sitzung stammt: „belegt“ (Feld `cancelled`), „sitzungsname“ (aus dem Namen abgeleitet,
+    ABSAGE_IM_NAMEN) oder None (nicht abgesagt)."""
+    if not isinstance(m, dict):
+        return None
+    if m.get("cancelled"):
+        return "belegt"
+    return "sitzungsname" if ABSAGE_IM_NAMEN.search(m.get("name") or "") else None
 
 
 def beratung_schluessel(consultations):
@@ -1192,7 +1211,7 @@ def beratungen(papers, meetings):
             zeilen.append({
                 "uri": schluessel,
                 "meeting": {"uri": m["id"], "name": m.get("name"), "startDate": m.get("start"),
-                            "cancelled": bool(m.get("cancelled"))} if m else None,
+                            "cancelled": bool(absage(m)), "cancelled_quelle": absage(m)} if m else None,
                 "agendaItem": {"uri": t["id"], "number": t.get("number"), "name": t.get("name"),
                                "result": t.get("result"), "public": t.get("public")} if t else None,
             })

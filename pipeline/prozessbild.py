@@ -312,7 +312,7 @@ def stand_balken(d):
     """Stand je Strang als gestapelte Balken in HTML (skaliert mit der Seite; Zahlen sichtbar, Wörter für Screenreader)."""
     teile = [("entschieden", "entschieden", "pb-s1"), ("in Beratung", "in Beratung", "pb-s2"),
              ("beraten, ohne Entscheidung", "zur Kenntnis genommen oder ohne Votum", "pb-s3"),
-             ("offen", "offen", "pb-s4")]
+             ("zurückgezogen", "zurückgezogen", "pb-s5"), ("offen", "offen", "pb-s4")]
     groesste = max((len(s["vorlagen"]) for s in d["straenge"]), default=1) or 1
     zeilen = []
     for s in d["straenge"]:

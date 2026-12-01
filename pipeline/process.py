@@ -25,10 +25,16 @@ SONDER_TYPES = {
     "Eilentscheidung HA": "Eilentscheidung im Hauptausschuss",
 }
 NICHTOEFFENTLICH_TYPE = "Tagesordnungspunkte in nichtöffentlicher Sitzung"
-SCHLEIFE = ("vertagt", "verwiesen", "nicht aufgenommen", "weitere Lesung")
+# Ergebnisse, nach denen die Vorlage erneut beraten wird. Wuppertaler Wortlaute (Messung 01.12.2026, 17.878 TOPs ab
+# 2020): „vertagen“ (792), „zurückgestellt“ (65), „abgesetzt“ (92) galten mit den Bonner und Kölner Wortlauten als
+# abschließend, bei einer entscheidenden Beratung als Entscheidung. Abweichung für den gemeinsamen Kern: dort fehlen sie.
+SCHLEIFE = ("vertagt", "verwiesen", "nicht aufgenommen", "weitere Lesung", "vertagen", "zurückgestellt", "abgesetzt")
 # Ergebnisse, die eine Beratung abschließen, ohne dass das Gremium entschieden hat (Code-Prüfung 24.10.2026:
-# „nicht abgestimmt“ einer entscheidenden Beratung galt als Entscheidung, 326 Vorlagen)
-KEIN_BESCHLUSS = ("nicht abgestimmt", "ohne Votum")
+# „nicht abgestimmt“ einer entscheidenden Beratung galt als Entscheidung, 326 Vorlagen). Wuppertal: „Entgegennahme
+# ohne Beschluss“ (4.340 TOPs) und „zurückgezogen“ (105 TOPs, eigener Stand ZURUECKGEZOGEN).
+KEIN_BESCHLUSS = ("nicht abgestimmt", "ohne Votum", "ohne Beschluss", "zurückgezogen")
+# Ergebnis, das die Vorlage beendet, ohne dass entschieden wurde (Entscheidung des Auftraggebers 01.12.2026)
+ZURUECKGEZOGEN = "zurückgezogen"
 VOLLZUG = ("beschlossen",)
 
 # Erläuterungen; in den Exporten steht nur der Schlüssel (`note`), die Texte stehen in der Seite.
@@ -167,12 +173,14 @@ def steps(p):
     return head + mid + tail
 
 
-STAENDE = ("entschieden", "beraten, ohne Entscheidung", "in Beratung", "offen", "ohne Beratungsfolge")
+STAENDE = ("entschieden", "zurückgezogen", "beraten, ohne Entscheidung", "in Beratung", "offen", "ohne Beratungsfolge")
 
 
 def stand(p):
     """Stand des Verfahrens (STAENDE):
     - entschieden: eine entscheidende Beratung hat ein abschließendes Ergebnis
+    - zurückgezogen: eine Beratung hat das Ergebnis „zurückgezogen“ und keine hat entschieden; ausstehende
+      Beratungen zählen nicht mehr (Wuppertal, Entscheidung des Auftraggebers 01.12.2026)
     - beraten, ohne Entscheidung: alle Beratungen abgeschlossen, keine davon entscheidend
       (z. B. Mitteilungen und Stellungnahmen, die zur Kenntnis genommen wurden)
     - in Beratung: mindestens eine Beratung hat ein Ergebnis, andere stehen aus oder wurden vertagt
@@ -183,6 +191,8 @@ def stand(p):
     if any(x["authoritative"] and is_final(x["result"]) and not any(k in x["result"] for k in KEIN_BESCHLUSS)
            for x in s):
         return "entschieden"
+    if any(x["result"] and ZURUECKGEZOGEN in x["result"] for x in s):
+        return "zurückgezogen"
     if not any(x["result"] for x in s):
         return "offen"
     if any(not is_final(x["result"]) for x in s):

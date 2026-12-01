@@ -189,6 +189,9 @@ EVIDENZ = {  # Wortlaut wie in der Legende der Seite
 
 STAENDE = {
     "entschieden": "Eine entscheidende Beratung hat ein abschließendes Ergebnis.",
+    # Wuppertal (process.ZURUECKGEZOGEN, Entscheidung 01.12.2026)
+    "zurückgezogen": "Die Vorlage wurde in einer Beratung zurückgezogen, ohne dass ein Gremium entschieden hat; "
+                     "weitere Beratungen finden nicht mehr statt.",
     "beraten, ohne Entscheidung": "Alle Beratungen sind abgeschlossen, keine davon war entscheidend "
                                   "(z. B. Mitteilungen, die zur Kenntnis genommen wurden).",
     "in Beratung": "Mindestens eine Beratung hat ein Ergebnis, andere stehen aus oder wurden vertagt.",
