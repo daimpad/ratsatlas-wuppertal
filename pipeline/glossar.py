@@ -35,7 +35,9 @@ Beschlussergebnisse (CLAUDE.md 9, 13.11.2026 (4)): Die vier in Messstufe 4 beoba
 OParl-Lite) und sind in Wuppertal noch nicht beobachtet; sie bleiben für spätere Messungen stehen und tragen in
 glossar.json und auf begriffe/ den Hinweis UEBERNOMMEN. Der Abgleich im Frontend ist wörtlich (site/app.js
 `glossKeys`: Ergebnis an „ - “ geteilt, Teile getrimmt, exakter Schlüssel), deshalb stehen die Schlüssel genau wie in
-der Quelle."""
+der Quelle. Seit 01.12.2026 zusätzlich eine Zählung über alle Tagesordnungspunkte des Abrufs vom 30.11.2026
+(ERGEBNISSE_AB2020, explore/top_ergebnisse.py): elf weitere Wuppertaler Ergebnisse sind damit beobachtet und allgemein
+erklärt (OFFEN: Geschäftsordnung nicht geprüft; „nur Rat“ als Annahme)."""
 import re
 
 from . import config, process as proc, topics, vorlagenart
@@ -52,6 +54,23 @@ ERGEBNISSE = {
     # zusammenhängen, ist nicht gemessen
     "Entgegennahme ohne Beschluss": "Das Gremium hat die Vorlage entgegengenommen, also zur Kenntnis erhalten, und dazu "
                                     "keinen Beschluss gefasst.",
+    # in Wuppertal beobachtet in allen Tagesordnungspunkten des Abrufs vom 30.11.2026 (ERGEBNISSE_AB2020,
+    # explore/top_ergebnisse.py, Entscheidung 01.12.2026); allgemein formuliert, Geschäftsordnung nicht geprüft (OFFEN)
+    "vertagen": "Die Beratung wurde auf eine spätere Sitzung verschoben.",
+    "zur Beratung und Entscheidung verwiesen": "Die Vorlage wurde an ein anderes Gremium weitergegeben, das über sie "
+                                               "berät und entscheidet.",
+    "abgesetzt": "Der Punkt wurde von der Tagesordnung genommen und in dieser Sitzung nicht beraten.",
+    "zur Vorberatung verwiesen": "Die Vorlage wurde an ein anderes Gremium weitergegeben, das sie vorab berät.",
+    "vertagt auf Rat": "Die Beratung wurde verschoben; dem Wortlaut nach befasst sich als Nächstes der Rat mit der "
+                       "Vorlage.",
+    "in der Sache erledigt": "Das Anliegen der Vorlage gilt als erledigt; einen eigenen Beschluss zu ihr nennt die "
+                             "Quelle nicht.",
+    "erledigt durch Beschluss zu einem anderen TOP": "Über das Anliegen wurde bei einem anderen Tagesordnungspunkt "
+                                                     "mitentschieden; dieser Punkt gilt damit als erledigt.",
+    "zurückgestellt": "Die Beratung wurde zurückgestellt, also auf einen späteren Zeitpunkt verschoben.",
+    "nur Rat": "Wortlaut der Quelle ohne Erläuterung; gemeint ist vermutlich, dass allein der Rat über die Vorlage "
+               "berät.",
+    "zur Entscheidung verwiesen": "Die Vorlage wurde an ein anderes Gremium weitergegeben, das über sie entscheidet.",
     # aus Bonn übernommen, in Wuppertal noch nicht beobachtet (UEBERNOMMEN); „zur Kenntnis genommen“ ist inhaltlich nah
     # an „Entgegennahme ohne Beschluss“, aber ein anderer Wortlaut und bleibt deshalb eigener Schlüssel
     "zur Kenntnis genommen": "Das Gremium wurde informiert; über einen Beschluss wurde nicht abgestimmt.",
@@ -106,8 +125,25 @@ BEOBACHTET = ("Ratsinformationssystem der Stadt {stadt} (OParl-API), Ergebnis ei
               "„result“); so beobachtet bei Tagesordnungspunkten aus Sitzungen seit Juni 2026 (abgerufen am 12.11.2026)")
 UEBERNOMMEN = ("in {stadt} bisher nicht beobachtet; Wortlaut aus dem Ratsinformationssystem einer anderen Stadt "
                "übernommen, Erklärung allgemein")
-OFFEN = {"Entgegennahme ohne Beschluss": "Erklärung allgemein; ob die Geschäftsordnung des Rates den Begriff näher "
-                                         "bestimmt, ist noch nicht geprüft"}
+# Zweite, umfassendere Zählung (Entscheidung 01.12.2026): alle Tagesordnungspunkte der 1.427 Sitzungen des Abrufs vom
+# 30.11.2026 (Sitzungen mit Vorlagen ab 2020 und die ersten Seiten der Sitzungsliste), explore/top_ergebnisse.py →
+# explore/ergebnisse/top_ergebnisse_ab2020.tsv; tests/test_glossar.py vergleicht die Zahlen mit der TSV. Die vier Werte
+# aus Messstufe 4 behalten ihren ersten Beleg.
+ERGEBNISSE_AB2020 = {"ungeändert beschlossen": 8851, "Entgegennahme ohne Beschluss": 4626, "vertagen": 923,
+                     "geändert beschlossen": 820, "abgelehnt": 414, "zur Beratung und Entscheidung verwiesen": 376,
+                     "zurückgezogen": 158, "abgesetzt": 129, "zur Vorberatung verwiesen": 118, "vertagt auf Rat": 113,
+                     "in der Sache erledigt": 94, "erledigt durch Beschluss zu einem anderen TOP": 84,
+                     "zurückgestellt": 76, "nur Rat": 7, "zur Entscheidung verwiesen": 1}
+MESSUNG_AB2020 = {"zaehlung": "explore/top_ergebnisse.py", "datum": "2026-11-30",
+                  "datei": "explore/ergebnisse/top_ergebnisse_ab2020.tsv", "feld": "agendaItem.result",
+                  "tops_mit_ergebnis": 16790, "tops_insgesamt": 26149, "sitzungen": 1427}
+BEOBACHTET_AB2020 = ("Ratsinformationssystem der Stadt {stadt} (OParl-API), Ergebnis eines Tagesordnungspunkts (Feld "
+                     "„result“); so beobachtet bei Tagesordnungspunkten aus Sitzungen seit 2020 (abgerufen am "
+                     "30.11.2026)")
+_NICHT_GEPRUEFT = "Erklärung allgemein; ob die Geschäftsordnung des Rates den Begriff näher bestimmt, ist noch nicht geprüft"
+OFFEN = {"Entgegennahme ohne Beschluss": _NICHT_GEPRUEFT,
+         **{k: _NICHT_GEPRUEFT for k in ERGEBNISSE_AB2020 if k not in ERGEBNISSE_GEMESSEN and k != "nur Rat"},
+         "nur Rat": "Bedeutung in der Quelle nicht erläutert; die Erklärung ist eine Annahme"}
 
 
 def ergebnis_beleg(ergebnis):
@@ -119,6 +155,12 @@ def ergebnis_beleg(ergebnis):
             fund += "; " + OFFEN[ergebnis]
         return {"gemessen": True, "beschriftung": "Fundstelle", "fundstelle": fund,
                 "messung": {**MESSUNG_ERGEBNISSE, "anzahl": ERGEBNISSE_GEMESSEN[ergebnis]}}
+    if ergebnis in ERGEBNISSE_AB2020:
+        fund = BEOBACHTET_AB2020.format(stadt=config.STADT_NAME)
+        if ergebnis in OFFEN:
+            fund += "; " + OFFEN[ergebnis]
+        return {"gemessen": True, "beschriftung": "Fundstelle", "fundstelle": fund,
+                "messung": {**MESSUNG_AB2020, "anzahl": ERGEBNISSE_AB2020[ergebnis]}}
     return {"gemessen": False, "beschriftung": "Herkunft", "fundstelle": UEBERNOMMEN.format(stadt=config.STADT_NAME)}
 
 

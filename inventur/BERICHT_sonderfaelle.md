@@ -34,5 +34,10 @@ Der neue Stand „zurückgezogen“ nimmt davon die Vorlagen mit diesem Ergebnis
 
 ## Offen
 
-- Bedeutung von „abgesetzt“, „zurückgestellt“ und „erledigt …“ nach der Wuppertaler Geschäftsordnung (nicht geprüft); Glossareinträge für die 2026 gemessenen Ergebnisse außer den vier aus Messstufe 4 fehlen noch.
+- Bedeutung von „abgesetzt“, „zurückgestellt“, „erledigt …“ und „nur Rat“ nach der Wuppertaler Geschäftsordnung (nicht geprüft). Glossareinträge für alle beobachteten Ergebnisse seit 01.12.2026 (Nachtrag unten), allgemein formuliert.
+- „in der Sache erledigt“ bei einer entscheidenden Beratung zählt weiter als „entschieden“; ob das zutrifft, hängt von der Geschäftsordnung ab.
 - Abweichung für den gemeinsamen Kern: Köln und Bonn kennen diese Wortlaute und Absagen im Namen nicht.
+
+## Nachtrag: Glossar der Ergebnisse (01.12.2026)
+
+Zählung über alle 26.149 Tagesordnungspunkte der 1.427 Sitzungen des Abrufs vom 30.11.2026 (`explore/top_ergebnisse.py` → `explore/ergebnisse/top_ergebnisse_ab2020.tsv`): 16.790 mit Ergebnis, 15 verschiedene Werte. Neu im Glossar sind zehn Werte: „vertagen“, „zur Beratung und Entscheidung verwiesen“, „abgesetzt“, „zur Vorberatung verwiesen“, „vertagt auf Rat“, „in der Sache erledigt“, „erledigt durch Beschluss zu einem anderen TOP“, „zurückgestellt“, „nur Rat“ (Annahme) und „zur Entscheidung verwiesen“. „zurückgezogen“ stand schon im Glossar und ist jetzt als beobachtet belegt. Alle Erklärungen sind allgemein gehalten und tragen den Hinweis, dass die Geschäftsordnung nicht geprüft ist.
