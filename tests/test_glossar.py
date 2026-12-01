@@ -100,7 +100,8 @@ def test_gemessene_zuerst_und_nichts_geloescht():
               *glossar.ROLLEN):
         assert k in glossar.ERGEBNISSE, k
     # 23 bis Stufe 5, dazu die Rollen „Entgegennahme o. B.“ und „Empfehlung/Anhörung“ (tests/test_glossar_rollen.py)
-    assert len(glossar.ERGEBNISSE) == 25
+    # und 10 Wuppertaler Ergebnisse aus der Zählung ab 2020 (01.12.2026; „zurückgezogen“ stand schon im Glossar)
+    assert len(glossar.ERGEBNISSE) == 35
 
 
 def test_erklaerungen_sachlich():
@@ -125,9 +126,11 @@ def test_begriffsseite_zeigt_ergebnisse_mit_fundstelle(tmp_path):
     assert [b for _, b in dts][:4] == ["ungeändert beschlossen", "geändert beschlossen", "abgelehnt",
                                        "Entgegennahme ohne Beschluss"]
     assert ("entgegennahme-ohne-beschluss", "Entgegennahme ohne Beschluss") in dts
-    assert abschnitt.count("Fundstelle: Ratsinformationssystem der Stadt Wuppertal") == 4
+    # 4 aus Messstufe 4, 11 aus der Zählung ab 2020 (ohne die vier aus Stufe 4)
+    assert abschnitt.count("Fundstelle: Ratsinformationssystem der Stadt Wuppertal") == 15
     assert abschnitt.count("so beobachtet bei Tagesordnungspunkten aus Sitzungen seit Juni 2026") == 4
-    assert abschnitt.count("Herkunft: in Wuppertal bisher nicht beobachtet") == len(dts) - 4
+    assert abschnitt.count("so beobachtet bei Tagesordnungspunkten aus Sitzungen seit 2020") == 11
+    assert abschnitt.count("Herkunft: in Wuppertal bisher nicht beobachtet") == len(dts) - 15
     # Gegenproben: keine Zählwerte der Messung auf der Seite, kein „Fundstelle:“ vor „bisher nicht beobachtet“
     assert "von 22 Tagesordnungspunkten" not in html and "Stichprobe vom 12.11.2026" not in html
     assert "Fundstelle: in Wuppertal bisher nicht beobachtet" not in html
@@ -136,6 +139,45 @@ def test_begriffsseite_zeigt_ergebnisse_mit_fundstelle(tmp_path):
     # Gegenprobe: Rollen stehen nicht im Abschnitt Ergebnisse
     assert "Eilentscheidung" not in [b for _, b in dts]
     assert "Bonn" not in html and " ST?" not in html
+
+
+def test_zaehlung_ab2020_passt_zur_tsv():
+    """Zweite Zählung (Entscheidung 01.12.2026): Werte und Kennzahlen wie in top_ergebnisse_ab2020.tsv."""
+    zeilen = {z["result"]: z["anzahl"] for z in _tsv("top_ergebnisse_ab2020.tsv")}
+    kennzahlen = {"(leer)", "TOPs mit result", "TOPs insgesamt", "Sitzungen insgesamt", "Sitzungen mit TOPs",
+                  "Sitzungen von", "Sitzungen bis", "abgerufen am"}
+    werte = {k: int(v) for k, v in zeilen.items() if k not in kennzahlen}
+    assert glossar.ERGEBNISSE_AB2020 == werte
+    m = glossar.MESSUNG_AB2020
+    assert m["tops_mit_ergebnis"] == int(zeilen["TOPs mit result"]) == sum(werte.values())
+    assert m["tops_insgesamt"] == int(zeilen["TOPs insgesamt"]) and m["sitzungen"] == int(zeilen["Sitzungen insgesamt"])
+    assert m["datum"] == zeilen["abgerufen am"] == "2026-11-30"
+    # jeder beobachtete Wert hat einen Glossareintrag und einen Beleg als Fundstelle
+    belege = glossar.glossar()["ergebnisse_belege"]
+    for wert, n in werte.items():
+        assert glossar.ERGEBNISSE[wert].strip(), wert
+        assert belege[wert]["gemessen"] and belege[wert]["beschriftung"] == "Fundstelle"
+        if wert not in glossar.ERGEBNISSE_GEMESSEN:
+            assert belege[wert]["messung"]["anzahl"] == n
+            assert "seit 2020 (abgerufen am 30.11.2026)" in belege[wert]["fundstelle"]
+            assert "nicht geprüft" in belege[wert]["fundstelle"] or "Annahme" in belege[wert]["fundstelle"]
+            assert not re.search(r"\d+ von \d+", belege[wert]["fundstelle"])
+    # Gegenprobe: Werte aus Stufe 4 behalten ihren ersten Beleg
+    assert belege["abgelehnt"]["messung"]["messlauf"] == 5
+    assert "nur Rat" in glossar.OFFEN and "Annahme" in glossar.OFFEN["nur Rat"]
+
+
+def test_zaehlung_ab2020_ohne_netz():
+    """explore/top_ergebnisse.zaehlen an erfundenen Sitzungen (keine Daten der Stadt)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("top_ergebnisse", ROOT / "explore" / "top_ergebnisse.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    z = mod.zaehlen([{"start": "2021-03-02T17:00:00+01:00", "agendaItem": [{"result": "vertagen"}, {"result": None}]},
+                     {"start": "2020-05-05T17:00:00+02:00"},
+                     {"start": "2026-01-10T17:00:00+01:00", "agendaItem": [{"result": "vertagen"}]}])
+    assert z["ergebnisse"] == {"vertagen": 2} and z["tops"] == 3 and z["tops_mit_result"] == 2
+    assert (z["sitzungen"], z["sitzungen_mit_tops"], z["von"], z["bis"]) == (3, 2, "2021-03-02", "2026-01-10")
 
 
 def test_akkordeon_trifft_gemessene_ergebnisse():
