@@ -45,3 +45,7 @@ Die Tabelle selbst mit 16 Zeilen; besonders die Annahmen:
 ## Offen
 
 - Ob „FDP“ und „FDP / WfW“ dieselbe Fraktion sind.
+
+## Prüfung (01.12.2026)
+
+Der Auftraggeber hat die Tabelle bestätigt, einschließlich der vier Annahmen: „Gr“ = Grüne, „FW“ = Freie Wähler, Langname von „FDP / WfW“ und LokalPatrioten als Gruppe (Art weiter nicht belegt). `RATSATLAS_FRAKTIONEN_WUPPERTAL=ja` ist in `pages.yml` gesetzt.

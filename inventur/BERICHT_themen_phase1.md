@@ -59,3 +59,31 @@ Ohne Thema bleiben vor allem Vorlagen mit Federführung des Büros OB (rund 900)
 - **Prüfung:** `tests/test_themenseite_verkehr.py`; Browser-Prüfung `tests/browser/themen.test.mjs` mit erfundenen Vorlagen (axe bei 1440, 1024 und 390 px ohne Befund).
 - **Zeitleiste:** Punkte bleiben an ihrem Datum und werden übereinander gestapelt (bis zu 13 Beschlüsse des Ausschusses für Verkehr am selben Tag). Das Bonner Verfahren schob sie stattdessen nach rechts, bis zu mehreren Monaten.
 - **Sichtbar** erst nach der Prüfung von Hand: Dafür sind `RATSATLAS_THEMEN_WUPPERTAL=ja` und das Zusatzthema `themenseiten` in `pages.yml` nötig.
+
+## Ergebnis der Prüfung (01.12.2026)
+
+Die Urteile hat Claude vorgeschlagen (Spalten `vorschlag_*` in beiden Prüfbögen); der Auftraggeber hat sie übernommen.
+
+| Prüfbogen | Ergebnis |
+|---|---|
+| Themen (50 Vorlagen) | 34 richtig, 7 teilweise, 8 falsch, 1 nicht prüfbar; Präzision 0,69, mit Teiltreffern 0,84 |
+| Verkehr (30 zugeordnet, 6 Gegenprobe) | 24 passend, 4 teilweise, 2 unpassend; Gegenprobe 4 richtig ausgelassen, 2 fehlend |
+
+Korrekturen (Auswahl des Auftraggebers), nur mit `RATSATLAS_THEMEN_WUPPERTAL=ja`:
+
+- **Stichwörter:** Trassen, Radfreigabe, Bürgersteig, Schulweg (auch Verkehr), Fußgängerbrücke, Parkregelung, Parkverbot, Bewohnerparken; GFG-Mittel, Schlüsselzuweisungen; Veranstaltungen; Inklusion.
+- **Fehltreffer:** Formalia der Gremien (Schriftführung, Besetzung, Sitzungstermine) erhalten kein Thema über das Gremium. „Gymnasium“, „Ampel“ und „Kreuzung“ zählen nicht nach einer Ortsangabe („am …-Gymnasium“, „im Bereich von Ampelkreuzungen“). Bebauungs- und Flächennutzungspläne erhalten Verkehr nicht über ein Wort im Titel.
+- **§ 24 GO NRW:** Bürgeranträge und Bürgeranregungen erhalten zusätzlich „Beteiligung, Integration und Internationales“. Die Regel ist enger als `maske.EINWOHNER_TITEL` und erfasst kein „Einwohnermeldeamt“.
+- **Tabelle:** Die 22 Annahmen sind bestätigt. Gleichstellungsstelle und Ausschuss für Gleichstellung gehören zu „Soziales, Wohnen und Gesundheit“.
+- **Verkehrsseite:** Beleuchtung und Brücken gehen zu „Straßen und Brücken“, die Bahnhofs-Mall zu „Weitere“, Parkregelung zu „Parken“.
+
+Wirkung (lokaler Lauf vom 30.11.2026, 8.669 Vorlagen, `inventur/themen_messung.tsv`):
+
+- ohne Thema 1.325 statt 1.443 Vorlagen;
+- Beteiligung 804 statt 390 (§ 24 GO);
+- Kultur 592 statt 511 (Veranstaltungen);
+- Stränge der Verkehrsseite seit 01.11.2025: Bus und Bahn 41, Parken 22, Rad- und Fußverkehr 72, Tempo 33, Straßen und Brücken 40, Weitere 103.
+
+Die Korrekturen sind an derselben Stichprobe entwickelt; eine neue, unabhängige Stichprobe steht aus.
+
+Freigeschaltet in `pages.yml`: `RATSATLAS_THEMEN_WUPPERTAL`, `RATSATLAS_FRAKTIONEN_WUPPERTAL` und das Zusatzthema `themenseiten` (Kachel „Verkehr und Mobilität“ im Menü „Themen“).

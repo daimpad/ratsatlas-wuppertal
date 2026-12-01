@@ -84,6 +84,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=50)
     ap.add_argument("--seed", type=int, default=20261201)
+    ap.add_argument("--nur-messung", action="store_true",
+                    help="nur inventur/themen_messung.tsv neu schreiben; der geprüfte Prüfbogen bleibt (ab 01.12.2026)")
     a = ap.parse_args(argv)
     with sqlite3.connect(config.DB) as db:
         topics.WUPPERTAL = False
@@ -92,6 +94,13 @@ def main(argv=None):
         papers = vorlagen(db)
         db.row_factory = None
         titel_maske = maske.aus_db(db)  # Hausnummern wie auf der Seite ausblenden (pipeline/maske.py)
+    if a.nur_messung:
+        with open(MESSUNG, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, delimiter="\t", lineterminator="\n")
+            w.writerow(["gruppe", "wert", "bisher", "wuppertal"])
+            w.writerows([g, wert, b, n] for (g, wert, b), (_, _, n) in zip(bisher, messung(papers)))
+        print(f"Messung → {MESSUNG}")
+        return
     ids = sorted(papers)
     auswahl = random.Random(a.seed).sample(ids, min(a.n, len(ids)))
     with open(PRUEFBOGEN, "w", encoding="utf-8", newline="") as f:

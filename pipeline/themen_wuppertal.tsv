@@ -1,6 +1,6 @@
 art	name	thema	grund	annahme
 amt	Ressort 000 - Büro OB		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
-amt	Ressort 102 - Vermessung, Katasteramt und Geodaten	bauen	Vermessung und Kataster gehören zum Geschäftsbereich Stadtentwicklung, Bauen und Mobilität	ja
+amt	Ressort 102 - Vermessung, Katasteramt und Geodaten	bauen	Vermessung und Kataster gehören zum Geschäftsbereich Stadtentwicklung, Bauen und Mobilität (bestätigt 01.12.2026)	ja
 amt	Ressort 103 - Umwelt, Grünflächen und Forsten	umwelt	Name: Umwelt, Grünflächen, Forsten	nein
 amt	Ressort 101 - Stadtentwicklung und Stadtplanung	bauen	Name: Stadtentwicklung und Stadtplanung	nein
 amt	Ressort 104 - Straßen und Verkehr	verkehr	Name: Straßen und Verkehr	nein
@@ -17,15 +17,15 @@ amt	Stadtbetrieb 210 - Fuhlrott-Museum	kultur	Name: Museum	nein
 amt	Stadtbetrieb 211 - Orchester & Konzerte	kultur	Name: Orchester und Konzerte	nein
 amt	Stadtbetrieb 212 - Bergische Musikschule	kultur	Name: Musikschule	nein
 amt	Stadtbetrieb 213 - Historisches Zentrum	kultur	Name: Historisches Zentrum (Museum)	nein
-amt	Ressort 301 - Einwohnermelde- und  Standesamt		Bürgerdienste, kein Fachthema der Liste	ja
+amt	Ressort 301 - Einwohnermelde- und  Standesamt		Bürgerdienste, kein Fachthema der Liste (bestätigt 01.12.2026)	ja
 amt	Ressort 302 - Ordnungsaufgaben	sicherheit	Name: Ordnungsaufgaben	nein
-amt	Stadtbetrieb 303 - Chemisches Untersuchungsinstitut	sicherheit	Lebensmittel- und Verbraucherschutz als Ordnungsaufgabe	ja
+amt	Stadtbetrieb 303 - Chemisches Untersuchungsinstitut	sicherheit	Lebensmittel- und Verbraucherschutz als Ordnungsaufgabe (bestätigt 01.12.2026)	ja
 amt	Stadtbetrieb 304 - Feuerwehr	sicherheit	Name: Feuerwehr	nein
 amt	214 - Stadtbibliothek	kultur	Name: Stadtbibliothek	nein
-amt	Stadtbetrieb 215 - Zoologischer Garten	kultur	Zoo als Kultur- und Freizeiteinrichtung	ja
+amt	Stadtbetrieb 215 - Zoologischer Garten	kultur	Zoo als Kultur- und Freizeiteinrichtung (bestätigt 01.12.2026)	ja
 amt	Stadtbetrieb 216 - Von der Heydt-Museum	kultur	Name: Museum	nein
 amt	Ressort 401 - Allgemeine Dienste		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
-amt	402 - Amt für Informationstechnik und Digitalisierung		Interne IT; kein Thema Digitalisierung in der Liste	ja
+amt	402 - Amt für Informationstechnik und Digitalisierung		Interne IT; kein Thema Digitalisierung in der Liste (bestätigt 01.12.2026)	ja
 amt	Ressort 403 - Finanzen	wirtschaft	Name: Finanzen	nein
 amt	404 - Haupt- und Personalamt		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
 amt	Geschäftsbereich 1.1 - Umwelt, Grünflächen und Bauen		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
@@ -37,12 +37,12 @@ amt	400.2 Zentrale Revision		Querschnitt: Leitung, Steuerung oder interne Dienst
 amt	Geschäftsbereich 0 - Leitung der Verwaltung		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
 amt	Ressort 001 - Presseamt		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
 amt	Ressort 002 - Rechnungsprüfungsamt		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
-amt	Gleichstellungsstelle für Frau und Mann		Gleichstellung hat kein eigenes Thema in der Liste	ja
+amt	Gleichstellungsstelle für Frau und Mann	soziales	Gleichstellung zu Soziales, Wohnen und Gesundheit (Entscheidung des Auftraggebers 01.12.2026)	ja
 amt	Regionalbüro		Klasse offen (Ämterliste)	nein
 amt	Gesamtpersonalrat		Klasse sonstig (Ämterliste)	nein
 amt	Eigenbetrieb APH (Alten-u. Altenpflegeheime)	soziales	Name: Altenpflegeheime	nein
-amt	Eigenbetrieb GMW (Gebäudemanagement Wuppertal)	bauen	Städtische Gebäude: Neubau, Sanierung, Unterhalt	ja
-amt	Eigenbetrieb ESW (Eigenbetrieb Straßenreinigung Wuppertal)	sicherheit	Sauberkeit; Fachausschuss „Ordnung, Sicherheit und Sauberkeit“ ist Betriebsausschuss ESW	ja
+amt	Eigenbetrieb GMW (Gebäudemanagement Wuppertal)	bauen	Städtische Gebäude: Neubau, Sanierung, Unterhalt (bestätigt 01.12.2026)	ja
+amt	Eigenbetrieb ESW (Eigenbetrieb Straßenreinigung Wuppertal)	sicherheit	Sauberkeit; Fachausschuss „Ordnung, Sicherheit und Sauberkeit“ ist Betriebsausschuss ESW (bestätigt 01.12.2026)	ja
 amt	Eigenbetrieb KIJU (Kinder-und Jugendwohngruppen)	kinder	Name: Kinder- und Jugendwohngruppen	nein
 amt	AWG		Klasse offen (Ämterliste)	nein
 amt	BEG		Klasse offen (Ämterliste)	nein
@@ -74,23 +74,23 @@ amt	Geschäftsbereich 1.1 - Grünflächen und Gesundheit		Querschnitt: Leitung, 
 amt	Geschäftsbereich 1.1 - Grünanlagen, Forsten, Gesundheit und Feuerwehr		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
 amt	306 - Vergabewesen, Digitalisierungsrecht und Datenschutz		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
 amt	Ressort 403 - Beteiligungsmanagement	wirtschaft	Steuerung der städtischen Beteiligungen (Wirtschaftspläne, Abschlüsse)	nein
-amt	Ressort 003 - Bürgeramt		Bürgerdienste, kein Fachthema der Liste	ja
+amt	Ressort 003 - Bürgeramt		Bürgerdienste, kein Fachthema der Liste (bestätigt 01.12.2026)	ja
 amt	Ordnungsamt	sicherheit	Name: Ordnungsamt	nein
 amt	Jobcenter Wuppertal		Klasse offen (Ämterliste)	nein
-amt	Eigenbetrieb WAW (Wasser und Abwasser Wuppertal)	umwelt	Wasser und Abwasser; Bonner Stichwortliste ordnet Abwasser und Hochwasser der Umwelt zu	ja
+amt	Eigenbetrieb WAW (Wasser und Abwasser Wuppertal)	umwelt	Wasser und Abwasser; Bonner Stichwortliste ordnet Abwasser und Hochwasser der Umwelt zu (bestätigt 01.12.2026)	ja
 amt	001.11 Bürgerbeteiligung und Bürgerengagement	beteiligung	Name: Bürgerbeteiligung	nein
 amt	403.5 Beteiligungsmanagement	wirtschaft	Steuerung der städtischen Beteiligungen (Wirtschaftspläne, Abschlüsse)	nein
 amt	Ressort 401 Zentrales Fördermanagement		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
 amt	300.3 Bürgerbeteiligung	beteiligung	Name: Bürgerbeteiligung	nein
 amt	101 Stadtentwicklung und Städtebau	bauen	Name: Stadtentwicklung und Städtebau	nein
-amt	405 Stadtbetrieb ServiceCenter und Straßenverkehrsamt	verkehr	Straßenverkehrsamt; ServiceCenter ohne Fachthema	ja
+amt	405 Stadtbetrieb ServiceCenter und Straßenverkehrsamt	verkehr	Straßenverkehrsamt; ServiceCenter ohne Fachthema (bestätigt 01.12.2026)	ja
 amt	Ressort 307 - Klima und Nachhaltigkeit	umwelt	Name: Klima	nein
 amt	213 Zentrum für Stadtgeschichte und Industriekultur	kultur	Name: Stadtgeschichte und Industriekultur	nein
 amt	004 Rechtsamt		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
 amt	400.4 Europaförderung		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
-amt	500.2 Gesundheit und Arbeitssicherheit		Arbeitsschutz der Verwaltung, intern	ja
+amt	500.2 Gesundheit und Arbeitssicherheit		Arbeitsschutz der Verwaltung, intern (bestätigt 01.12.2026)	ja
 amt	500.1 Geschäftbereichsbüro GB 5		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
-amt	Projektbüro BUGA	bauen	Bundesgartenschau als Projekt der Stadtentwicklung	ja
+amt	Projektbüro BUGA	bauen	Bundesgartenschau als Projekt der Stadtentwicklung (bestätigt 01.12.2026)	ja
 amt	Ratsgruppe BSW		politische Gruppe	nein
 amt	200.4 Projektbüro Pina Bausch Zentrum	kultur	Name: Pina Bausch Zentrum	nein
 gremium	Rat der Stadt Wuppertal		Rat: alle Themen	nein
@@ -100,11 +100,11 @@ gremium	Ausschuss für Finanzen, Beteiligungssteuerung und Betriebsausschuss WAW
 gremium	Ausschuss für Finanzen, Beteiligungssteuerung und Controlling & Betriebsausschuss WAW		Finanzausschuss berät Vorlagen aller Themen mit Kosten (Entscheidung 30.11.2026)	nein
 gremium	Ausschuss für Verkehr	verkehr	Name: Verkehr	nein
 gremium	Ausschuss für Stadtentwicklung und Bauen	bauen	Name: Stadtentwicklung und Bauen	nein
-gremium	Ausschuss für Stadtentwicklung, Wirtschaft, Bauen und Standortmarketing	bauen	Name: Stadtentwicklung, Bauen (Wirtschaft als zweiter Teil)	ja
-gremium	Ausschuss für Stadtentwicklung, Wirtschaft und Bauen	bauen	Name: Stadtentwicklung, Bauen (Wirtschaft als zweiter Teil)	ja
+gremium	Ausschuss für Stadtentwicklung, Wirtschaft, Bauen und Standortmarketing	bauen	Name: Stadtentwicklung, Bauen (Wirtschaft als zweiter Teil) (bestätigt 01.12.2026)	ja
+gremium	Ausschuss für Stadtentwicklung, Wirtschaft und Bauen	bauen	Name: Stadtentwicklung, Bauen (Wirtschaft als zweiter Teil) (bestätigt 01.12.2026)	ja
 gremium	Ausschuss für Ordnung, Sicherheit und Sauberkeit und Betriebsausschuss ESW	sicherheit	Name: Ordnung, Sicherheit	nein
 gremium	Ausschuss für öffentliche Ordnung, Bürgerservice und Digitalisierung & Betriebsausschuss ESW	sicherheit	Name: öffentliche Ordnung	nein
-gremium	Betriebsausschuss Gebäudemanagement	bauen	Betriebsausschuss des GMW (städtische Gebäude)	ja
+gremium	Betriebsausschuss Gebäudemanagement	bauen	Betriebsausschuss des GMW (städtische Gebäude) (bestätigt 01.12.2026)	ja
 gremium	Ausschuss für Schule und Bildung	bildung	Name: Schule und Bildung	nein
 gremium	Ausschuss für Umwelt	umwelt	Name: Umwelt	nein
 gremium	Ausschuss für Umwelt, Gesundheit, Klima, Verbraucherschutz und Nachhaltigkeit	umwelt	Name: Umwelt, Klima	nein
@@ -115,16 +115,16 @@ gremium	Ausschuss für Chancengerechtigkeit und Integration	beteiligung	Name: In
 gremium	Ausschuss für Soziales, Familie und Gesundheit	soziales	Name: Soziales, Gesundheit	nein
 gremium	Ausschuss für Soziales, Gleichstellung und Inklusion	soziales	Name: Soziales, Inklusion	nein
 gremium	Ausschuss für Wirtschaft, Arbeit und Nachhaltigkeit	wirtschaft	Name: Wirtschaft, Arbeit	nein
-gremium	Betriebsausschuss APH und KIJU	soziales	Betriebsausschuss der Altenheime (APH) und der Kinder- und Jugendwohngruppen (KIJU); Kinder über das Amt	ja
+gremium	Betriebsausschuss APH und KIJU	soziales	Betriebsausschuss der Altenheime (APH) und der Kinder- und Jugendwohngruppen (KIJU); Kinder über das Amt (bestätigt 01.12.2026)	ja
 gremium	Ausschuss für Kultur	kultur	Name: Kultur	nein
 gremium	Sportausschuss	kultur	Name: Sport	nein
-gremium	Ausschuss für Gleichstellung und Antidiskriminierung		Gleichstellung hat kein eigenes Thema in der Liste	ja
+gremium	Ausschuss für Gleichstellung und Antidiskriminierung	soziales	Gleichstellung zu Soziales, Wohnen und Gesundheit (Entscheidung des Auftraggebers 01.12.2026)	ja
 gremium	Rechnungsprüfungsausschuss		Prüfung der Verwaltung, kein Fachthema	nein
 gremium	Seniorenbeirat	soziales	Name: Senioren	nein
-gremium	Unterausschuss Digitalisierung		kein Thema Digitalisierung in der Liste	ja
-gremium	Beirat der Menschen mit Behinderung	soziales	Inklusion	ja
-gremium	Planungsbeirat Bundesgartenschau - BUGA	bauen	Bundesgartenschau als Projekt der Stadtentwicklung	ja
-gremium	Planungsbeirat BUGA	bauen	Bundesgartenschau als Projekt der Stadtentwicklung	ja
+gremium	Unterausschuss Digitalisierung		kein Thema Digitalisierung in der Liste (bestätigt 01.12.2026)	ja
+gremium	Beirat der Menschen mit Behinderung	soziales	Inklusion (bestätigt 01.12.2026)	ja
+gremium	Planungsbeirat Bundesgartenschau - BUGA	bauen	Bundesgartenschau als Projekt der Stadtentwicklung (bestätigt 01.12.2026)	ja
+gremium	Planungsbeirat BUGA	bauen	Bundesgartenschau als Projekt der Stadtentwicklung (bestätigt 01.12.2026)	ja
 gremium	Gesundheits-, Alters- und Pflegekonferenz	soziales	Name: Gesundheit, Pflege	nein
 gremium	Beirat bei der Unteren Naturschutzbehörde	umwelt	Name: Naturschutz	nein
 gremium	Beirat bei der unteren Naturschutzbehörde	umwelt	Name: Naturschutz	nein

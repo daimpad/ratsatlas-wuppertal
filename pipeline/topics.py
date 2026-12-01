@@ -94,14 +94,33 @@ KEYWORDS = {
 # Wuppertaler Ergänzungen und Berichtigungen (30.11.2026), nur mit WUPPERTAL: „Tempo-30“ mit Bindestrich; Schwebebahn,
 # Bahntrassen-Radwege, Seilbahn, Radabstellanlagen, Fahrpläne, Markierungen, „autofrei“, Autobahn, P+R; Döppersberg und
 # Bundesgartenschau; Pina Bausch Zentrum; Löschwasser und Hydranten
+# Nach der Prüfung (01.12.2026, inventur/themen_pruefbogen.tsv und themen_verkehr_pruefbogen.tsv, Auswahl des
+# Auftraggebers): Trassen (Langerfeldtrasse u. a.), Radfreigabe, Bürgersteig, Schulweg auch als Verkehr,
+# Fußgängerbrücke, Parkregelung, Parkverbot, Bewohnerparken; GFG-Mittel und Schlüsselzuweisungen; Veranstaltungen;
+# Inklusion
 KEYWORDS_WUPPERTAL = {
     "verkehr": KEYWORDS["verkehr"].replace("tempo ?30", "tempo[ -]?30") +
                r"|schwebebahn|nordbahntrasse|bahntrasse|seilbahn|radabstell|abstellanlage|fahrplan|markierung|autofrei|"
-               r"autobahn|p\+r\b|park ?(?:and|&|\+) ?ride",
+               r"autobahn|p\+r\b|park ?(?:and|&|\+) ?ride|\w*trasse\b|radfreigabe|bürgersteig|gehsteig|schulweg|"
+               r"fußgängerbrücke|parkregelung|parkverbot|bewohnerpark",
     "bauen": KEYWORDS["bauen"] + r"|döppersberg|bundesgartenschau|\bbuga\b",
-    "kultur": KEYWORDS["kultur"] + r"|pina bausch",
+    "kultur": KEYWORDS["kultur"] + r"|pina bausch|veranstaltung",
+    "wirtschaft": KEYWORDS["wirtschaft"] + r"|\bgfg\b|schlüsselzuweisung",
+    "soziales": KEYWORDS["soziales"] + r"|inklusion",
     "sicherheit": KEYWORDS["sicherheit"] + r"|löschwasser|hydrant",
 }
+# Fehltreffer (Prüfung 01.12.2026), nur mit WUPPERTAL:
+# - Formalia der Gremien (Schriftführung, Besetzung, Sitzungstermine): kein Thema über das beratende Gremium
+FORMALIA = re.compile(r"schriftführ|sitzungstermin|sitzungskalender|besetzung (?:des|der|von) ")
+# - Wörter, die nur einen Ort benennen („am Wilhelm-Dörpfeld-Gymnasium“, „im Bereich von Ampelkreuzungen“): zählen
+#   nicht als Stichwort, wenn das ganze Wort (auch zusammengesetzt) hinter einer Ortsangabe steht
+ORTSWORT = re.compile(r"gymnasium|ampel|kreuzung")
+ORT_DAVOR = re.compile(r"\b(?:am|an der|an den|im bereich (?:von|der)|in höhe|nahe)\s+(?:[\w.]+\s+){0,2}$")
+# - Bebauungs- und Flächennutzungspläne erhalten Verkehr nicht über ein Wort im Titel
+PLAN = re.compile(r"bebauungsplan|flächennutzungsplan")
+# Bürgeranträge und Bürgeranregungen nach § 24 GO NRW: zusätzlich „Beteiligung“ (Entscheidung 01.12.2026). Enger als
+# maske.EINWOHNER_TITEL, das auch „Einwohnermeldeamt“ und jede „Anregung“ trifft
+PARAGRAPH_24 = re.compile(r"§ ?24 go|bürgerantrag|bürgeranregung|anregungen? und beschwerden?")
 KEYWORD_RX = {k: re.compile(v) for k, v in KEYWORDS.items()}
 KEYWORD_RX_WUPPERTAL = {k: re.compile(KEYWORDS_WUPPERTAL.get(k, v)) for k, v in KEYWORDS.items()}
 
@@ -131,6 +150,17 @@ def _gremium_theme(name):
     return next((t for rx, t in GREMIUM if re.search(rx, name)), None)
 
 
+def _nur_ort(title, m, thema):
+    """Stichworttreffer, der nur einen Ort benennt (ORTSWORT nach Bindestrich oder Ortsangabe) oder ein Verkehrswort im
+    Titel eines Bebauungs- oder Flächennutzungsplans (Prüfung 01.12.2026)."""
+    if thema == "verkehr" and PLAN.search(title):
+        return True
+    anfang = max(title.rfind(" ", 0, m.start()) + 1, 0)          # Anfang des ganzen Worts („ampelkreuzungen“)
+    ende = title.find(" ", m.end())
+    wort = title[anfang:None if ende < 0 else ende]
+    return bool(ORTSWORT.search(wort) and ORT_DAVOR.search(title[:anfang]))
+
+
 def themes(p):
     """Themen einer exportierten Vorlage: [{theme, method, evidence, confidence}], je Thema der stärkste Hinweis."""
     hints = []
@@ -139,15 +169,20 @@ def themes(p):
         if t:
             unit = (r.get("name") or "")[:4] in AMT_UNIT
             hints.append((t, "amt", r["name"] if unit else r["label"], "mittel"))
+    title = (p["name"] or "").lower()
+    formalie = WUPPERTAL and FORMALIA.search(title)
     for s in p["process"]:
         t = _gremium_theme(s.get("gremium"))
-        if t:
+        if t and not formalie:
             hints.append((t, "gremium", s["gremium"], "mittel"))
-    title = (p["name"] or "").lower()
     for t, rx in (KEYWORD_RX_WUPPERTAL if WUPPERTAL else KEYWORD_RX).items():
-        m = rx.search(title)
+        m = next((m for m in rx.finditer(title) if not (WUPPERTAL and _nur_ort(title, m, t))), None)
         if m:
             hints.append((t, "stichwort", m.group(0).strip(), "niedrig"))
+    if WUPPERTAL:
+        m = PARAGRAPH_24.search(title)
+        if m:
+            hints.append(("beteiligung", "stichwort", m.group(0).strip(), "niedrig"))
     best = {}
     for t, method, evidence, conf in hints:
         if t not in best or RANK[conf] > RANK[best[t]["confidence"]]:
