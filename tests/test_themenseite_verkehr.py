@@ -50,6 +50,11 @@ def test_keine_berechnete_frist():
     ("Tempo-30-Strecken im Testbezirk", "tempo"),
     ("Instandsetzung der Testbrücke", "strassen"),
     ("Verkehrskonzept Testquartier", "weitere"),
+    # Prüfung 01.12.2026 (inventur/themen_verkehr_pruefbogen.tsv)
+    ("Verbesserung der Straßen-, Haltestellen- und Parkbeleuchtung", "strassen"),
+    ("Wiederherstellung der Fußgängerbrücke Teststraße über die Bahn", "strassen"),
+    ("Bürgeranregung nach § 24 GO, Parkregelung Am Testhof", "parken"),
+    ("Situation der Bahnhofs-Mall am Testhauptbahnhof", "weitere"),
 ])
 def test_straenge(titel, strang):
     p = vorlage(titel, amt="Ressort 104 - Straßen und Verkehr")

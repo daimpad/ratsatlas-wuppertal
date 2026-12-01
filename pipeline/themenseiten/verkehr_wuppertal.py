@@ -20,7 +20,7 @@ AUSSCHLUSS = re.compile(r"Verkehrsgrün|Straßenbegleitgrün|Landschaftsgärtner
 BUS_BAHN = re.compile(r"Schwebebahn|ÖPNV|ÖSPV|Nahverkehr|\bNVP\b|\bBus(?!iness)|Busse|Haltestelle|Seilbahn|S-Bahn|"
                       r"Regionalbahn|Bahnhof|Schienen|Fahrplan|\bTakt|\bLinie|Ticket|Rufbus|On-Demand|\bWSW\b", re.I)
 # wie Bonn: Parken vor Bus und Bahn und vor Rad und Fuß, aber nicht Fahrradparken und nicht Fahrradstellplätze
-PARKEN = re.compile(r"(?<!fahrrad)(?<!rad)park(?:en|platz|plätz|raum|haus|häus|gebühr|schein|verbot|druck|situation|"
+PARKEN = re.compile(r"(?<!fahrrad)(?<!rad)park(?:en|platz|plätz|raum|haus|häus|gebühr|schein|verbot|druck|situation|regelung|"
                     r"möglichkeit|zone)|\bPark- |Park ?(?:&|\+|and) ?Ride|\bP\+R\b|Bewohnerpark|Anwohnerpark|Halteverbot|"
                     r"(?<!rad)(?<!rad-)(?<!ab)Stellpl(?:atz|ätz)|Ladezone|Lieferzone|(?<!rad)(?<!rad-)(?<!auf)Stellfläch|"
                     r"Taxi", re.I)
@@ -34,6 +34,11 @@ TEMPO = re.compile(r"Tempo[- ]?(?:\d|limit|zone|reduz|beschränk)|Geschwindigkei
 STRASSEN = re.compile(r"Brücke|Fahrbahn|Straßenausbau|Straßenbau|Ausbau|Sanierung|Instandsetz|Erneuerung|Widmung|"
                       r"Erschließung|Stützmauer|Treppe|Kreisverkehr|Knotenpunkt|Kreuzung|Umbau|Baustelle|Sperrung|"
                       r"Straßenbeleuchtung", re.I)
+# Prüfung 01.12.2026: Beleuchtung und Brücken gehen vor Bus und Bahn sowie Rad- und Fußverkehr („Straßen-, Haltestellen-
+# und Parkbeleuchtung“, „Fußgängerbrücke … über die Bahn“)
+VOR_STRASSEN = re.compile(r"beleuchtung|brücke", re.I)
+# Einkaufs- und Aufenthaltsbereiche am Bahnhof gehören nicht zu Bus und Bahn (Prüfung 01.12.2026: „Bahnhofs-Mall“)
+MALL = re.compile(r"\bmall\b|einkaufs", re.I)
 ZUSATZ = re.compile(r"Verkehrsführung|Fahrstreifen|Autobahn|Carsharing|Mobilitätsstation|Ladesäule|Ladeinfrastruktur",
                     re.I)
 # Straßenverkehrsamt (405) nur mit Verkehrswort im Titel (wie Bonn 33-1, Entscheidung dort 02.11.2026)
@@ -77,6 +82,8 @@ THEMA = Thema(
     ],
     regeln=[
         Regel("parken", thema="verkehr", titel=PARKEN),
+        Regel("strassen", thema="verkehr", titel=VOR_STRASSEN),
+        Regel("weitere", thema="verkehr", titel=MALL),
         Regel("bus_bahn", thema="verkehr", titel=BUS_BAHN),
         Regel("rad_fuss", thema="verkehr", titel=RAD_FUSS),
         Regel("tempo", thema="verkehr", titel=TEMPO),
@@ -105,7 +112,8 @@ THEMA = Thema(
             "Vorlage mit Grund)",
     bild_titel="Zeitleiste: Verkehr und Mobilität in Rat, Hauptausschuss und Ausschuss für Verkehr",
     feed_text="zu Verkehr und Mobilität",
-    pruefung_text="Die Zuordnung wird an einer Stichprobe von Hand geprüft; das Ergebnis steht hier, sobald es vorliegt.",
+    pruefung_text="Geprüft an 36 zufällig gezogenen Vorlagen (01.12.2026): 24 passend, 4 teilweise, 2 unpassend, in der "
+                  "Gegenprobe 2 von 6 fehlend; die Regeln sind danach berichtigt.",
     nicht_gezeigt=[
         "<strong>Beträge:</strong> Kosten von Maßnahmen stehen in den Dokumenten der Vorlagen und im Haushaltsplan "
         "der Stadt, nicht in den Daten des Ratsinformationssystems. Die Seite übernimmt keine Beträge je Vorlage.",
