@@ -300,6 +300,10 @@ THEMEN_WUPPERTAL = os.environ.get("RATSATLAS_THEMEN_WUPPERTAL") == "ja"
 # „Annahme“ (etwa „Gr“ → Grüne, „FW“ → Freie Wähler) und die Wuppertaler Muster im Titel (actors.PARTIES) wirken erst
 # nach der Prüfung von Hand; ohne Schalter gelten nur die belegten Schreibweisen (wie bisher)
 FRAKTIONEN_WUPPERTAL = os.environ.get("RATSATLAS_FRAKTIONEN_WUPPERTAL") == "ja"
+# Freigegebene Wuppertaler Themenseiten (Entscheidung 01.12.2026: Freigabe je Seite nach der Prüfung von Hand);
+# kommagetrennte Schlüssel aus themenseiten.WUPPERTAL, Vorgabe „verkehr“ (geprüft 01.12.2026). Die übrigen Seiten sind
+# Entwürfe: nur Prüfbogen (python -m pipeline themen-stichprobe), keine Seite und kein Export
+THEMENSEITEN = {k.strip() for k in os.environ.get("RATSATLAS_THEMENSEITEN", "verkehr").split(",") if k.strip()}
 
 # Archiv der Baustellen (Bonn, deaktiviert; Branch „archiv“, im Workflow nach _archiv ausgecheckt)
 BAUSTELLEN_ARCHIV = Path(os.environ.get("BAUSTELLEN_ARCHIV", ROOT / "_archiv"))

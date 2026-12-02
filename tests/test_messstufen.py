@@ -2169,6 +2169,9 @@ def test_sigterm_beendet_den_lauf_mit_vermerk_und_ohne_weitere_anfrage(tmp_path)
         while time.monotonic() < frist and p.poll() is None and not (
                 protokoll_datei.exists() and len(protokoll_datei.read_text(encoding="utf-8").splitlines()) >= 2):
             time.sleep(0.02)                                                # erste Antwort gelesen und vermerkt
+        # Die Zeile im Protokoll entsteht, bevor die Antwort ganz verarbeitet ist; auf einem langsamen Rechner traf das
+        # Signal sonst noch die erste Anfrage (CI 02.12.2026). Kurz warten, deutlich unter dem Abstand von 2 s
+        time.sleep(0.5)
         p.send_signal(signal.SIGTERM)
         _, fehler = p.communicate(timeout=30)
         n = len(stadt.anfragen)

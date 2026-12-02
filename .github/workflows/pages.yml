@@ -60,6 +60,8 @@ jobs:
       # Wuppertaler Themenzuordnung und Fraktionstabelle nach der Prüfung von Hand (Entscheidung 01.12.2026)
       RATSATLAS_THEMEN_WUPPERTAL: "ja"
       RATSATLAS_FRAKTIONEN_WUPPERTAL: "ja"
+      # freigegebene Themenseiten (Prüfung von Hand: Verkehr 01.12.2026, die übrigen neun 01.12.2026)
+      RATSATLAS_THEMENSEITEN: "verkehr,bauen,umwelt,bildung,kinder,soziales,kultur,wirtschaft,sicherheit,beteiligung"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
