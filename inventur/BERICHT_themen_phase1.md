@@ -159,3 +159,20 @@ Freigegeben sind alle neun Seiten (Auswahl des Auftraggebers, ohne zweite Prüfr
 
 Probebau mit den lokalen Daten: alle zehn Seiten und die Übersicht `thema/` gebaut; axe (WCAG 2.1 A und AA) ohne Befund bei 1440 und 390 px auf der Übersicht und sechs Themenseiten.
 
+
+## Zweite, unabhängige Stichprobe (02.12.2026)
+
+Gezogen mit `explore/themen_stichprobe_zwei.py` (Startwert 20261202) aus der lokalen Datenbank (Abruf vom 30.11.2026), ohne die 327 Vorlagen aller früheren Prüfbögen: `inventur/themen_<thema>_pruefbogen_2.tsv`, 261 Vorlagen. Die Spalten `vorschlag_*` enthalten Vorschläge von Claude; das Urteil trifft der Auftraggeber.
+
+| | passend | teilweise | unpassend | Gegenprobe fehlend |
+|---|---|---|---|---|
+| erste Runde (01.12.2026, vor den Korrekturen) | 159 | 63 | 25 | 6 von 51 |
+| zweite Runde (Vorschläge) | 159 | 39 | 17 | 7 von 46 |
+
+Präzision nach den Vorschlägen 0,74 (95-%-Intervall 0,68–0,79), mit Teiltreffern 0,92 (0,88–0,95); erste Runde 0,64 bzw. 0,90.
+
+Häufigste Fehlerarten in der zweiten Runde:
+- Formalia, die die Muster nicht abdecken: Neuberufung, Umbesetzung, Benennung eines Prüfers, Bestellung von Beiratsmitgliedern, Wahlprüfung.
+- Zu weite Wörter: „Veranstaltung“ (Kultur), „Bus“ in „Busch“, „finanz“ in Verordnungsnamen, „verbotszone“ beim Halteverbot, „Sicherheit“ bei Verkehrsthemen.
+- Zuordnung nur über eine Stelle oder einen gemeinsamen Ausschuss: Betriebsausschuss APH und KIJU, Stelle Bürgerbeteiligung, Ressort 104 bei Veranstaltungen, Umweltausschuss bei Gesundheit.
+- Fehlende Stichwörter: Anlehnbügel, Radring, Halteverbot, Stadtbad, Tageseinrichtungen für Kinder, Krise, Unternehmensnachfolge und -netzwerk, Nachhaltigkeitsstrategie, Einfriedung, Rettungswege.
