@@ -847,26 +847,30 @@ def entwurf(t, db_path=None):
     return daten(t, cache, {}, [], date.today().isoformat(), {})
 
 
-def stichprobe(t, src=None, out=None, seed=2026, db_path=None):
+def stichprobe(t, src=None, out=None, seed=2026, db_path=None, ohne_refs=frozenset(), d=None, spalten_zusatz=()):
     """Prüfbogen: je Strang einige zugeordnete Vorlagen (passt die Zuordnung?) und nicht zugeordnete Vorlagen mit
-    passenden Wörtern im Titel (fehlen sie?). Wird nur einmal gezogen; eine vorhandene Datei bleibt unverändert."""
+    passenden Wörtern im Titel (fehlen sie?). Wird nur einmal gezogen; eine vorhandene Datei bleibt unverändert.
+    - ohne_refs: Vorlagen, die nicht gezogen werden (z. B. schon geprüfte, für eine unabhängige zweite Stichprobe)
+    - d: Daten der Seite (sonst aus `src` oder `entwurf`); spalten_zusatz: weitere leere Spalten am Ende"""
     out = out or t.stichprobe_pfad
     if out.exists():
         print(f"Stichprobe vorhanden, unverändert: {out}")
         return
-    src = src or config.EXPORT / config.STADT / "dossiers" / f"{t.key}.json"
-    d = json.loads(src.read_text(encoding="utf-8")) if src.exists() else entwurf(t, db_path)
+    if d is None:
+        src = src or config.EXPORT / config.STADT / "dossiers" / f"{t.key}.json"
+        d = json.loads(src.read_text(encoding="utf-8")) if src.exists() else entwurf(t, db_path)
     rnd = random.Random(seed)
     rows = []
     for s in d["straenge"]:
-        for r in rnd.sample(s["vorlagen"], min(t.stichprobe_je_strang.get(s["key"], 0), len(s["vorlagen"]))):
+        kandidaten = [r for r in s["vorlagen"] if r["reference"] not in ohne_refs]
+        for r in rnd.sample(kandidaten, min(t.stichprobe_je_strang.get(s["key"], 0), len(kandidaten))):
             rows.append([r["reference"], r["date"], r["paper_type"], r["name"], r["web"] or "", s["titel"], r["grund"]])
     drin = {r["reference"] for s in d["straenge"] for r in s["vorlagen"]}
     db = sqlite3.connect(db_path or config.DB)
     m = maske.aus_db(db)
     ohne = [list(r) for r in db.execute("SELECT reference, date, paper_type, name, web FROM paper WHERE date >= ? "
                                         "ORDER BY reference", (t.seit,))
-            if t.kandidat and r[0] not in drin and t.kandidat.search(r[3] or "")
+            if t.kandidat and r[0] not in drin and r[0] not in ohne_refs and t.kandidat.search(r[3] or "")
             and not (t.ausschluss and t.ausschluss.search(r[3] or ""))]  # Ausgeschlossenes ist entschieden
     je_verfahren = {}  # eine Vorlage je Verfahren (Stammnummer), damit die Gegenprobe breiter streut
     for r in ohne:
@@ -880,7 +884,7 @@ def stichprobe(t, src=None, out=None, seed=2026, db_path=None):
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["nr", "drucksache", "datum", "vorlagenart", "titel", "link", "strang (laut Regel)", "grund",
                     "urteil (passend/teilweise/unpassend; bei „nicht zugeordnet“: fehlt/richtig ausgelassen)",
-                    "richtiger strang (falls abweichend)", "anmerkung"])
+                    "richtiger strang (falls abweichend)", "anmerkung", *spalten_zusatz])
         for i, r in enumerate(rows, 1):
-            w.writerow([i, *r, "", "", ""])
+            w.writerow([i, *r, "", "", "", *("" for _ in spalten_zusatz)])
     print(f"Stichprobe {t.titel}: {len(rows)} Vorlagen ({len(je_verfahren)} Verfahren ohne Zuordnung) → {out}")

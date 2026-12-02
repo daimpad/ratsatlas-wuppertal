@@ -110,3 +110,36 @@ def test_querschnitt_ohne_gremiumsthema():
         == [{"theme": "wirtschaft", "method": "stichwort", "evidence": "haushalt", "confidence": "niedrig"}]
     # Gegenprobe: drei Fachausschüsse vergeben ihr Thema weiter
     assert {x["theme"] for x in vorlage("Bericht", gremien=vier[:3])["themes"]} == {"kultur", "kinder"}
+
+
+def test_zweite_stichprobe_ohne_geprueftes(tmp_path):
+    """Zweite, unabhängige Stichprobe (explore/themen_stichprobe_zwei.py): schon geprüfte Vorlagen werden weder je
+    Strang noch in der Gegenprobe gezogen; zusätzliche Spalten für Vorschläge."""
+    import csv
+    import sqlite3
+    from pipeline import build
+    db_pfad = tmp_path / "t.sqlite"
+    db = sqlite3.connect(db_pfad)
+    db.executescript(build.SCHEMA)
+    spalten = {r[1] for r in db.execute("PRAGMA table_info(paper)")}
+    zeilen = [("VO/0001/26", "Ampel Musterstraße"), ("VO/0002/26", "Ampel Beispielweg"),
+              ("VO/0003/26", "Busspur Musterplatz"), ("VO/0004/26", "Busspur Beispielplatz")]
+    for i, (ref, name) in enumerate(zeilen, 1):
+        werte = {"id": f"p{i}", "reference": ref, "date": "2026-03-01", "name": name, "paper_type": "Antrag"}
+        werte = {k: v for k, v in werte.items() if k in spalten}
+        db.execute(f"INSERT INTO paper ({','.join(werte)}) VALUES ({','.join('?' * len(werte))})", list(werte.values()))
+    db.commit()
+    db.close()
+    t = SEITEN["verkehr"]
+    vorlage_ = {"reference": "VO/0001/26", "date": "2026-03-01", "paper_type": "Antrag", "name": "Ampel Musterstraße",
+                "web": None, "grund": "Titel"}
+    d = {"straenge": [{"key": t.straenge[0][0], "titel": "Strang", "vorlagen": [
+        vorlage_, {**vorlage_, "reference": "VO/0002/26", "name": "Ampel Beispielweg"}]}]}
+    out = tmp_path / "bogen.tsv"
+    dossier.stichprobe(t, out=out, seed=1, db_path=db_pfad, ohne_refs={"VO/0001/26", "VO/0003/26"}, d=d,
+                       spalten_zusatz=("vorschlag_urteil",))
+    with out.open(encoding="utf-8") as f:
+        bogen = list(csv.DictReader(f, delimiter="\t"))
+    refs = {z["drucksache"] for z in bogen}
+    assert "VO/0001/26" not in refs and "VO/0003/26" not in refs and "VO/0002/26" in refs
+    assert all("vorschlag_urteil" in z for z in bogen)
