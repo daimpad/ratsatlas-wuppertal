@@ -9,7 +9,7 @@ from .wuppertal import geprueft, thema
 
 KLIMASCHUTZ = re.compile(r"Klimaschutz|Klimaplan|Klimaneutral|Klimanotstand|Klimabeirat|CO2|CO₂|Treibhaus|Wärmeplan|"
                          r"Wärmewende|Solar|Photovoltaik|\bPV\b|Fernwärme|Windenergie|Windkraft|Energiewende|"
-                         r"Energieeinspar|Energiekonzept|Energieeffizien|Klimaschutzkonzept", re.I)
+                         r"Energieeinspar|Energiekonzept|Energieeffizien|Klimaschutzkonzept|Nachhaltigkeitsstrategie", re.I)
 ANPASSUNG = re.compile(r"Klimaanpassung|Hitze|Starkregen|Hochwasser|Überschwemm|Schwammstadt|Entsiegel|Trinkbrunnen|"
                        r"Trinkwasserbrunnen|Regenwasser|(?<!-)\bWupper\b|Wupperufer|Wupperverband|Talsperre|Gewässer", re.I)
 GRUEN = re.compile(r"\bBäume|\bBaum(?!aßnahme|arkt)|Fällgenehm|Fällung|Grünfläche|Grünanlage|Grünzug|Parkanlage|"

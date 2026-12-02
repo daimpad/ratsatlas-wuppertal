@@ -17,12 +17,14 @@ FRUEHER_AB = "2020-01-01"  # Zeitraum des Ratsatlas (CLAUDE.md 2)
 ACHSE = (date(2025, 11, 1), date(2027, 4, 1), date(2026, 12, 1), 0.7)
 RAT = ("Rat der Stadt Wuppertal", "Hauptausschuss", "Haupt- und Personalausschuss")
 # Formalia der Gremien (wie topics.FORMALIA, Prüfung 01.12.2026) und Sammellisten; „Nachbesetzung“ und die Wahl
-# sachkundiger Einwohnerinnen und Einwohner nach der Durchsicht der Verkehrsseite (01.12.2026)
-FORMALIA = (r"Schriftführ|Sitzungstermin|Sitzungskalender|Besetzung (?:des|der|von) |(?:Neu|Nach)besetzung|"
+# sachkundiger Einwohnerinnen und Einwohner nach der Durchsicht der Verkehrsseite (01.12.2026); Umbesetzung, Neuberufung,
+# Benennung eines Prüfers, Bestellung von Beiratsmitgliedern, Gültigkeit der Wahl (zweite Stichprobe, 02.12.2026)
+FORMALIA = (r"Schriftführ|Sitzungstermin|Sitzungskalender|Besetzung (?:des|der|von) |(?:Neu|Nach|Um)besetzung|"
+            r"Neuberufung|Gültigkeit der Wahl|Benennung (?:eines|einer|von|der|des) (?:\w+ )?Prüfer|"
             r"Gremienbesetzung|Besetzung (?:Beirat|Ausschuss)|Wahl der [Ss]achkundigen|sachkundige|"
             r"Wahl (?:des|der)[ /].{0,20}Vorsitz|stellvertretenden Vorsitz|Wahl (?:einer|eines|eine/)|"
             r"Verpflichtung (?:von|der) Mitglied|Abberufung|Bestellung (?:der|von|des|eines|einer) (?:Delegierten|"
-            r"Vertreter|Wirtschaftsprüfer|Abschlussprüfer|Mitglied)|Bildung (?:des|der|eines|einer) \w*(?:beirat|"
+            r"Vertreter|Wirtschaftsprüfer|Abschlussprüfer|\w*Mitglied)|Bildung (?:des|der|eines|einer) \w*(?:beirat|"
             r"ausschuss|kommission)|Wahl eines Beigeordneten|Tagesordnungspunkte? in nicht ?öffentlicher Sitzung")
 NICHT_GEZEIGT = [
     "<strong>Beträge:</strong> Kosten einzelner Vorlagen stehen in deren Dokumenten, nicht in den Daten des "

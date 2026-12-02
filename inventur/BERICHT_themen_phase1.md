@@ -176,3 +176,31 @@ Häufigste Fehlerarten in der zweiten Runde:
 - Zu weite Wörter: „Veranstaltung“ (Kultur), „Bus“ in „Busch“, „finanz“ in Verordnungsnamen, „verbotszone“ beim Halteverbot, „Sicherheit“ bei Verkehrsthemen.
 - Zuordnung nur über eine Stelle oder einen gemeinsamen Ausschuss: Betriebsausschuss APH und KIJU, Stelle Bürgerbeteiligung, Ressort 104 bei Veranstaltungen, Umweltausschuss bei Gesundheit.
 - Fehlende Stichwörter: Anlehnbügel, Radring, Halteverbot, Stadtbad, Tageseinrichtungen für Kinder, Krise, Unternehmensnachfolge und -netzwerk, Nachhaltigkeitsstrategie, Einfriedung, Rettungswege.
+
+### Ergebnis und Korrekturen (Auswahl des Auftraggebers 02.12.2026)
+
+Die Vorschläge gelten als Urteil. Umgesetzt (`pipeline/topics.py`, `pipeline/themen_wuppertal.tsv`, `pipeline/themenseiten/*_wuppertal.py`):
+
+- **Formalia:** zusätzlich Umbesetzung, Neuberufung, Benennung eines Prüfers, Bestellung von Beiratsmitgliedern, Gültigkeit der Wahl.
+- **Fehltreffer:**
+  - „Busch“ zählt nicht als Bus;
+  - „Veranstaltung“ zählt nicht bei Netzwerk-, Info- und Diskussionsveranstaltungen, Veranstaltungsreihen und „Bericht zur Veranstaltung“;
+  - „finanz“ in „Ausbildungsfinanzierung…“ und die Verbotszone beim Halteverbot zählen nicht;
+  - „Sicherheit“ in einem Titel über Verkehr zählt nicht für Sicherheit und Ordnung.
+- **Stichwörter:** Halteverbot, Anlehnbügel, Radring, Einfriedung, Nachhaltigkeitsstrategie, Stadtbad, Unternehmensnachfolge und -netzwerk, Krisensituation, „Tageseinrichtungen für Kinder“, Rettungsweg.
+- **Stellen ohne eigenes Thema:** Der Betriebsausschuss APH und KIJU und die Stelle 001.11 Bürgerbeteiligung vergeben ein Thema nur zusammen mit einem weiteren Hinweis (`topics.NUR_MIT_WEITEREM_HINWEIS`). Damit dabei keine richtigen Zuordnungen verloren gehen, sind zusätzliche Stichwörter aufgenommen: „APH“, Bürgerbudget, Jugendbudget, Vorhabenkarte.
+
+**Wirkung** (lokale Daten, Abruf 30.11.2026): 123 von 8.669 Vorlagen haben andere Themen. Überwiegend entfällt dabei ein Thema:
+- Soziales bei 61 Vorlagen, fast alle KIJU-Vorlagen;
+- Sicherheit bei 23 Vorlagen, Verkehrssicherheit;
+- Kultur bei 8 Vorlagen;
+- Wirtschaft bei 6 Vorlagen, Pflegesätze und Pflegeausbildung.
+
+Hinzu kommt ein Thema bei 26 Vorlagen.
+
+Keine der als passend oder richtig ausgelassen beurteilten Vorlagen der zweiten Stichprobe ändert ihren Strang. Von den 17 unpassenden Fällen bleiben 3, für die keine Korrektur ausgewählt wurde:
+- eine Veranstaltung, die nur über Ressort 104 bei Verkehr steht;
+- Stadttauben am Döppersberg;
+- „Gesund aufwachsen“ über den Umweltausschuss.
+
+Eine dritte Stichprobe ist nicht vorgesehen; die Präzision nach den Korrekturen ist nicht gemessen.

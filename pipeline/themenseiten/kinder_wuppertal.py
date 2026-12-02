@@ -6,7 +6,8 @@ from . import kinder as _bonn
 from .wuppertal import geprueft, thema
 
 KITA = re.compile(r"\bKita|Kindertages|Kindergarten|Kindergärten|KiBiz|Familienzentr|\bU3\b|Kinderbetreuung|"
-                  r"Betreuungs(?:lücke|zeiten|reduktion|angebot)|Tagespflege|Elternbeitr|vorschulisch", re.I)
+                  r"Betreuungs(?:lücke|zeiten|reduktion|angebot)|Tagespflege|Elternbeitr|vorschulisch|"
+                  r"Tageseinrichtung(?:en)? für Kinder", re.I)
 SPIEL = re.compile(r"Spielplatz|Spielplätze|Spielfläche|Bolzplatz|Skateanlage|Skatepark|Pumptrack|Kletter|Spielgerät|"
                    r"kinderfreundlich", re.I)
 # Beteiligung junger Menschen gehört zur Jugendarbeit (eigener Strang hätte 3 Vorlagen ab 2020, Zählung 01.12.2026)

@@ -8,14 +8,15 @@ from .wuppertal import geprueft, thema
 
 FEUERWEHR = re.compile(r"Feuerwehr|Feuerwache|Gerätehaus|Löschzug|Löschgruppe|Löschfahrzeug|Löschwasser|Hydrant|"
                        r"Drehleiter|Rettungsdienst|Rettungswache|Rettungswagen|\bRTW\b|Notarzt|Notärzt|Notfallsanität|"
-                       r"Krankentransport|Leitstelle|Brandschutzbedarf|Brandbekämpfung", re.I)
+                       r"Krankentransport|Leitstelle|Brandschutzbedarf|Brandbekämpfung|Rettungsweg", re.I)
 BEVOELKERUNG = re.compile(r"Bevölkerungsschutz|Katastroph|Zivilschutz|Zivilverteidigung|Krisenvorsorge|Krisenstab|"
+                          r"Krisensituation|"
                           r"Krisenmanagement|Resilienz|Sirene|Warnsystem|Warn-?App|Warntag|Notstrom|Blackout|Stromausfall|"
                           r"Notfalltreffpunkt|Leuchtt[uü]rm|Schutzr[aä]um|Bunker", re.I)
 ORDNUNG = re.compile(r"(?<![\w-])Sicherheit(?!s| der \w*[Vv]ersorgung)|Ordnungsdienst|Ordnungsamt|Ordnungspartnerschaft|"
                      r"ordnungsbehördlich|ordnungsrechtlich|Gefahrenabwehr|Sperrzeit|Kriminal|(?<![\w-])Polizei|"
                      r"Videoüberwach|Videobeobacht|Waffenverbot|Messerverbot|Alkoholverbot|Betteln|Fundtier|Tierschutz|"
-                     r"Hunde|Sauberkeit|Vermüllung|Angsträume|Feuerwerk|Verbotszone|Ranger", re.I)
+                     r"Hunde|Sauberkeit|Vermüllung|Angsträume|Feuerwerk|(?<!Halte)Verbotszone|Ranger", re.I)
 MAERKTE = re.compile(r"Wochenmarkt|Weihnachtsmarkt|Flohmarkt|Trödelmarkt|Märkte|Marktsatzung|Marktgebühr|Kirmes|"
                      r"Volksfest|Stadtfest|Straßenfest|Karneval|Großveranstaltung|Veranstaltungsfläche|"
                      r"Offenhalten von Verkaufsstellen|verkaufsoffen|Sondernutzung", re.I)
