@@ -1,0 +1,12 @@
+feld	wert
+Lauf	9 (abbruch (langsam) bei Seite 6: Antwortzeit 6,5 s, 1,5 MB); Auswertung der Seiten 1–5 nachträglich ohne Netz aus dem Cache
+Seiten	5
+Sitzungen insgesamt	500
+künftig	395
+künftig in 90 Tagen	35
+künftig, im Abruf vom 30.11.2026 vorhanden	190
+künftig in 90 Tagen, im Abruf vom 30.11.2026 vorhanden	18
+Sortierung nach created	nein (absteigend je Seite, 1 Seitenübergänge verletzt; 5 Seiten geprüft); der eine Übergang (Seite 2 vom 12.11., Seite 3 vom 02.12.) erklärt sich aus dem Alter des Caches
+Sortierung nach start	nein (je Seite: ungeordnet, ungeordnet, ungeordnet, ungeordnet, ungeordnet)
+test modified_since URL-kodiert	nicht gemessen (Lauf vorher abgebrochen)
+Zeitpunkt der Messung	2026-12-02T23:46:29+01:00
