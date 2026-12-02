@@ -253,6 +253,7 @@ def _sitzungen_einrichten(oparl, monkeypatch, verweise=None):
     """Sieben Sitzungen, neueste zuerst (Seiten 7, 6 | 5, 4 | 3, 2 | 1). Vorlagen ab 2020 verweisen auf 1 (zweimal), 2
     und 6; eine Vorlage von 2015 auf 3. Sitzung 1 liegt lange zurück, Sitzung 2 in der Zukunft."""
     monkeypatch.setattr(config, "ABRUF_SITZUNGSSEITEN", 2)
+    monkeypatch.setattr(config, "SITZUNG_NACHHOLEN_SEITEN", 0)   # Nachholen: eigene Tests
     oparl.form = "koeln"
     zukunft = (datetime.now(timezone.utc) + timedelta(days=10)).isoformat(timespec="seconds")
     starts = {1: "2020-05-04T17:00:00+02:00", 2: zukunft, 3: "2015-05-04T17:00:00+02:00"}
@@ -390,6 +391,73 @@ def test_kuenftige_sitzung_aus_der_liste_wird_erneuert(oparl, monkeypatch):
     oparl.anfragen.clear()
     sessionnet.fetch_all()
     assert sorted(_einzeln(oparl)) == ["/meetings/2", "/meetings/6"]   # nur verwiesene, keine aus der Liste
+
+
+# --- Nachholen der Sitzungsliste (Messstufe 7, Freigabe 02.12.2026) -------------------------------------------------
+
+def _nachholen_einrichten(oparl, monkeypatch, kuenftig, anzahl=11, seiten=12):
+    """`anzahl` Sitzungen, neueste zuerst, je Seite zwei; künftig sind die Sitzungen in `kuenftig`, die übrigen
+    vergangen. Nachholen bis höchstens `seiten` Seiten."""
+    _sitzungen_einrichten(oparl, monkeypatch)
+    monkeypatch.setattr(config, "SITZUNG_NACHHOLEN_SEITEN", seiten)
+    zukunft = (datetime.now(timezone.utc) + timedelta(days=30)).isoformat(timespec="seconds")
+    oparl.meetings = [_sitzung(oparl, n, zukunft if n in kuenftig else "2024-05-04T17:00:00+02:00")
+                      for n in range(1, anzahl + 1)]
+
+
+def test_sitzungsliste_einmal_nachholen_bis_zwei_seiten_ohne_kuenftige(oparl, monkeypatch):
+    """Seiten 11, 10 | 9, 8 künftig, 7, 6 | 5, 4 vergangen: Der erste Lauf liest über Seite 2 hinaus, endet nach zwei
+    Seiten ohne künftige Sitzung (nicht die ganze Liste) und vermerkt das Nachholen; der nächste liest nur Seite 1–2."""
+    _nachholen_einrichten(oparl, monkeypatch, kuenftig={8, 9, 10, 11})
+    sessionnet.fetch_all()
+    assert _seiten(oparl, "/meetings") == [None, "2", "3", "4"]
+    v = _zustand()["sitzungsliste_nachgeholt"]
+    assert (v["seiten"], v["kuenftig"], v["ende"]) == (4, 4, "Seiten ohne Treffer")
+    z = _statistik("meetings")[-1]
+    assert z["ergebnis"] == "ok" and "Nachholen bis höchstens Seite 12" in z["modus"]
+    oparl.anfragen.clear()
+    sessionnet.fetch_all()
+    assert _seiten(oparl, "/meetings") == [None, "2"] and "Nachholen" not in _statistik("meetings")[-1]["modus"]
+
+
+def test_sitzungsliste_nachholen_kuenftige_weiter_hinten_und_listenende(oparl, monkeypatch):
+    """Eine Seite ohne künftige Sitzung unterbricht das Nachholen nicht (Seite 3 vergangen, Seite 4 wieder künftig);
+    am Listenende endet es mit „Listenende“."""
+    _nachholen_einrichten(oparl, monkeypatch, kuenftig={11, 10, 9, 5}, anzahl=11)
+    sessionnet.fetch_all()
+    assert _seiten(oparl, "/meetings") == [None, "2", "3", "4", "5", "6"]
+    assert _zustand()["sitzungsliste_nachgeholt"]["ende"] == "Listenende"
+    ids = {m["id"].rsplit("/", 1)[1] for m in json.loads(config.MEETINGS.read_text(encoding="utf-8"))}
+    assert "5" in ids
+
+
+def test_sitzungsliste_nachholen_hoechstzahl(oparl, monkeypatch):
+    _nachholen_einrichten(oparl, monkeypatch, kuenftig=set(range(1, 12)), seiten=3)
+    sessionnet.fetch_all()
+    assert _seiten(oparl, "/meetings") == [None, "2", "3"]
+    assert _zustand()["sitzungsliste_nachgeholt"]["ende"] == "Höchstzahl"
+
+
+def test_sitzungsliste_nachholen_nach_abbruch_wiederholt(oparl, monkeypatch):
+    """Bricht der Lauf auf einer nachgeholten Seite ab, bleibt das Nachholen offen; Geholtes bleibt im Cache, die nächste
+    Nacht holt erneut nach."""
+    _nachholen_einrichten(oparl, monkeypatch, kuenftig=set(range(1, 12)))
+    monkeypatch.setattr(oparl, "stoerung", lambda pfad, q: 401 if pfad == "/meetings" and q.get("page") == "3" else False)
+    sessionnet.fetch_all()
+    assert "sitzungsliste_nachgeholt" not in _zustand() and "abruf_fehler" in _stand()
+    roh = {m["id"] for m in _jsonl(config.RAW / "meetings_roh.jsonl")}
+    assert {f"{oparl.b}/meetings/{n}" for n in (11, 10, 9, 8)} <= roh
+    monkeypatch.setattr(oparl, "stoerung", lambda pfad, q: False)
+    oparl.anfragen.clear()
+    sessionnet.fetch_all()
+    assert _seiten(oparl, "/meetings") == [None, "2", "3", "4", "5", "6"]
+    assert _zustand()["sitzungsliste_nachgeholt"]["ende"] == "Listenende"
+
+
+def test_sitzungsliste_nachholen_abgeschaltet(oparl, monkeypatch):
+    _nachholen_einrichten(oparl, monkeypatch, kuenftig=set(range(1, 12)), seiten=0)
+    sessionnet.fetch_all()
+    assert _seiten(oparl, "/meetings") == [None, "2"] and "sitzungsliste_nachgeholt" not in _zustand()
 
 
 def test_zeitfilter_vorlagen_ohne_datum_setzen_die_zaehlung_nicht_zurueck():

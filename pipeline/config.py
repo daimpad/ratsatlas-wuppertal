@@ -108,6 +108,14 @@ ABRUF_SICHERHEITSABSTAND = int(os.environ.get("RATSATLAS_SICHERHEITSABSTAND", "5
 # künftige Termine (Stufe 4: die Seiten 1 und 2 enthielten 188 künftige Sitzungen bis 09.09.2030; die Liste ist nicht
 # nach `start` sortiert). 0 = keine Seite der Liste
 ABRUF_SITZUNGSSEITEN = int(os.environ.get("RATSATLAS_SITZUNGSSEITEN", "2"))
+# Einmaliges Nachholen der Sitzungsliste (Freigabe 02.12.2026 nach Messstufe 7): Die Liste ist absteigend nach `created`
+# geordnet, neu angelegte Sitzungen stehen daher immer auf Seite 1; der früher angelegte Sitzungskalender (Seiten 3–5 am
+# 02.12.2026: 205 künftige Sitzungen, die im Abruf fehlten) liegt dahinter. Ein Lauf liest über die ersten
+# ABRUF_SITZUNGSSEITEN hinaus weiter, solange eine Seite künftige Sitzungen enthält, bis SITZUNG_NACHHOLEN_LEER Seiten in
+# Folge ohne künftige Sitzung, höchstens SITZUNG_NACHHOLEN_SEITEN Seiten insgesamt; danach vermerkt der Zustand
+# `sitzungsliste_nachgeholt` das Nachholen (Schlüssel löschen, um es zu wiederholen). 0 = kein Nachholen
+SITZUNG_NACHHOLEN_SEITEN = int(os.environ.get("RATSATLAS_SITZUNG_NACHHOLEN_SEITEN", "12"))
+SITZUNG_NACHHOLEN_LEER = 2
 # Schon geholte Sitzungen werden erneut einzeln abgerufen, solange ihr `start` in der Zukunft oder höchstens so viele Tage
 # zurück liegt (Ergebnisse der TOPs werden nach der Sitzung eingetragen). Annahme, nicht gemessen
 SITZUNG_NACHLAUF_TAGE = int(os.environ.get("RATSATLAS_SITZUNG_NACHLAUF", "60"))
