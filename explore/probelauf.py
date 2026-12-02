@@ -48,6 +48,7 @@ STUFEN = [
     ("4", "organisationen", ["--seiten", "5"], 6),
     ("4", "sitzungen", ["--seiten", "2"], 3),
     ("5", "stichprobe", ["--seiten", "8"], 9),
+    ("7", "sitzungsliste", ["--seiten", "10"], 9),
     ("6", "pdf-koepfe", ["--anzahl", "100"], 100),
 ]
 
