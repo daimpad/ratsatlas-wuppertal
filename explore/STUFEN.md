@@ -69,11 +69,12 @@ Bei Verbindungsabbruch, abgeschnittener oder unlesbarer Antwort (Art `sperre`), 
 | 4 | `organisationen --seiten 5` | 4 | 6 | 6 | 15–30 s |
 | 4 | `sitzungen --seiten 2` | 1 | 3 | 3 | unter 15 s |
 | 5 | `stichprobe --seiten 8` | 6 | 9 | 9 | 25–45 s |
+| 7 | `sitzungsliste --seiten 10` (kommende Sitzungen, Freigabe 02.12.2026) | 5 | 8 | 9 | unter 40 s |
 | 6 | `pdf-koepfe --anzahl 100` (vor der Anfrage, eigene Freigabe mit `RATSATLAS_PDF_FREIGEGEBEN=ja`) | höchstens 100 | höchstens 100 | 100 | 4–7 min (Annahme) |
 | G | `geodaten.py laden` (nicht im Probelauf; Höchstzahl `geodaten.geplante_anfragen()`, geprüft in `tests/test_messstufen.py`) | – | höchstens 10 | 10 | unter 1 min plus Ladezeit der Dateien |
 | – | `ortsnamen.py` (ohne Netz, nach Stufe 5 und G) | 0 | 0 | – | – |
 
-Zusammen höchstens 156 Anfragen über mindestens sieben Nächte, dazu die optionalen Ergänzungen in Stufe 4 (`organisationen` bis zum Ende der Liste, Gesamtzahl von `meeting` und `person`). Dauer: Anfragen × 2 s Abstand plus Antwortzeiten; die Antwortzeiten misst Stufe 1.
+Zusammen höchstens 156 Anfragen über mindestens sieben Nächte (ohne Stufe 7 mit höchstens 9), dazu die optionalen Ergänzungen in Stufe 4 (`organisationen` bis zum Ende der Liste, Gesamtzahl von `meeting` und `person`). Dauer: Anfragen × 2 s Abstand plus Antwortzeiten; die Antwortzeiten misst Stufe 1.
 
 ## Stufe 1 – Erreichbarkeit (ausgeführt 09.11.2026, 23:12 Uhr)
 
@@ -257,6 +258,18 @@ RATSATLAS_MESSUNG_FREIGEGEBEN=ja RATSATLAS_KONTAKT="contact@nozilla.de" RATSATLA
   - **Felder:** Namensfeld der Stadtbezirke und Quartiere `NAME` (alle Namen eindeutig); Adressen `STRSCHL`, `STRNAME`, `HAUSNR`, `ADR_ZUSATZ`; Plannummer der B-Pläne `VERFAHREN` (als Vorgabe gesetzt, die Regel erkannte das Feld nicht; 692 verschiedene Werte, Muster u. a. `999` 415, `9999` 92, `999A` 69, `99A` 39, `999_9` 14).
   - **Straße-zu-Quartier-Tabelle** (`strasse_quartier.tsv`): 2.165 Straßen (Schlüssel `STRSCHL`), davon 254 in mehreren Quartieren; 61.723 von 61.724 Adresspunkten liegen in einem Quartier, 1 außerhalb, 0 auf einer Grenze.
   - **Ortsnamen-Test** (`ortsnamen.py --anzahl 300`, Verzeichnis 93 Namen): 33 von 300 Titeln (11 %) mit Gebietsnamen (Quartier 21, Stadtbezirk 23, Teil eines Doppelnamens 5), Untergrenze für Stufe B ohne Straßen, Adressen und B-Plan-Nummern. Auffällig und vor Phase 3 an den Titeln zu prüfen: die Quartiersnamen „Höhe“ und „Zoo“ sowie der Namensteil „Allee“ (aus „Fr.-Engels-Allee“) sind auch allgemeine Wörter; mögliche Fehltreffer, Ausschlussregeln offen.
+
+## Stufe 7 – Sitzungsliste für kommende Sitzungen (Freigabe 02.12.2026, Ausführung 02.12.2026, 23:45 Uhr)
+
+Anlass: In den Daten fehlen kommende Sitzungen (CLAUDE.md 9, 18.11.2026). Im Zwischenspeicher lagen am 02.12.2026 193 künftige Sitzungen, davon nur 7 im Dezember 2026 und 5 im Januar 2027; fast alle künftigen wurden zwischen Mai und Oktober 2026 angelegt. Die ersten zwei Seiten der Sitzungsliste reichen von Juni 2026 bis 2030 und sind nicht nach `start` geordnet (Stufe 4). Vermutung: Die Liste ist nach `created` geordnet, neueste zuerst; der Sitzungskalender der nächsten Monate steht auf späteren Seiten.
+
+- Anfragen: Body und die Seiten 1–2 aus dem Cache der Stufe 4, die Seiten 3–10 ans Netz (8), danach eine Anfrage an die Sitzungsliste mit URL-kodiertem `modified_since` (Grenze aus der ungefilterten ersten Seite wie in Stufe 2). Höchstens 9 Anfragen ans Netz; Start nach dem Ende des nächtlichen Laufs von GitHub Actions (nie zwei Abrufe gleichzeitig).
+- Ausgewertet (`oparl_sitzungsliste.tsv`, `oparl_sitzungsliste_seiten.tsv`): je Seite Zahl, Zeitraum und Reihenfolge von `created` und `start`, künftige Sitzungen (gesamt und in 90 Tagen); Sortierung nach `created` über die Seiten; Wirkung von `modified_since` bei Sitzungen. Nur Kennzahlen, keine Namen.
+- Die Seiten 1–2 im Cache stammen vom 10. und 12.11.2026; seither neu angelegte Sitzungen verschieben die Liste um wenige Einträge (für die Frage nach der Ordnung unerheblich).
+
+```bash
+RATSATLAS_MESSUNG_FREIGEGEBEN=ja RATSATLAS_KONTAKT="contact@nozilla.de" RATSATLAS_WIEDERHOLUNGEN=0 RATSATLAS_MAX_DAUER=5 RATSATLAS_STUFE=7 RATSATLAS_MAX_ANFRAGEN=9 python3 explore/oparl_messung.py sitzungsliste --seiten 10
+```
 
 ## Ortsnamen in Titeln (ohne Netz, nach Stufe 5 und Stufe G)
 

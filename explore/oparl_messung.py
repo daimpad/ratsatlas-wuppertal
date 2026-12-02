@@ -127,7 +127,7 @@ SYSTEM = os.environ.get("RATSATLAS_OPARL_SYSTEM", "https://oparl.wuppertal.de/op
 BODY = os.environ.get("RATSATLAS_OPARL_BODY", "https://oparl.wuppertal.de/oparl/bodies/0001")
 ERG = Path(os.environ.get("RATSATLAS_ERGEBNISSE", Path(__file__).resolve().parent / "ergebnisse"))
 # Seitengrenze je Kommando, wenn --seiten fehlt (stichprobe: Zahl der verteilten Seiten; sonst Seiten der Liste)
-SEITEN_VORGABE = {"stichprobe": 8, "organisationen": 5, "sitzungen": 2}
+SEITEN_VORGABE = {"stichprobe": 8, "organisationen": 5, "sitzungen": 2, "sitzungsliste": 10}
 # Bereiche für die Bisektion in `umfang` (CLAUDE.md 3.1, Stichprobe 09.11.2026): Seite 240 gefüllt, Seite 250 leer;
 # Grenze 01.01.2020 (nach `created`, CLAUDE.md 9, 10.11.2026) geschätzt zwischen Seite 50 und 150. Beide Bereiche
 # werden zuerst an ihren Enden geprüft.
@@ -1750,15 +1750,91 @@ def pdf_koepfe(a):
     print("Stelle: " + str(dict(collections.Counter(z["stelle"] for z in zeilen))))
 
 
+def sortierung_created(infos):
+    """Urteil zur Sortierung der Sitzungsliste nach `created` über die abgerufenen Seiten (je Seite und zwischen den
+    Seiten): „absteigend nach created …“ (neueste zuerst), „aufsteigend …“ oder „nein (…)“."""
+    gefuellt = [i for i in infos if i["created_min"]]
+    if not gefuellt:
+        return "nicht prüfbar (keine Sitzung mit created)"
+    richtungen = {i["created_reihenfolge"] for i in gefuellt} - {"–"}
+    if len(richtungen) == 1 and richtungen <= {"aufsteigend", "absteigend"}:
+        richtung = richtungen.pop()
+        verletzt = sum(1 for a, b in zip(gefuellt, gefuellt[1:])
+                       if (b["created_min"] < a["created_max"] if richtung == "aufsteigend"
+                           else b["created_max"] > a["created_min"]))
+        if not verletzt:
+            return f"{richtung} nach created ({len(gefuellt)} Seiten geprüft, je Seite und zwischen den Seiten)"
+        return f"nein ({richtung} je Seite, {verletzt} Seitenübergänge verletzt; {len(gefuellt)} Seiten geprüft)"
+    return f"nein (je Seite: {', '.join(sorted(i['created_reihenfolge'] for i in gefuellt))})"
+
+
+def sitzungsliste(a):
+    """Stufe 7 (Freigabe 02.12.2026, kommende Sitzungen): Sitzungsliste bis zur Seitengrenze (die ersten Seiten aus dem
+    Cache der Stufe 4), je Seite Zahl, Zeitraum und Reihenfolge von `created` und `start` sowie künftige Sitzungen
+    (gesamt und in den nächsten 90 Tagen); danach eine Anfrage an die Sitzungsliste mit URL-kodiertem `modified_since`
+    (Grenze aus der ungefilterten ersten Seite wie bei den Vorlagen). Frage: Ist die Liste nach `created` geordnet, auf
+    welcher Seite stehen die Termine der nächsten Monate, wirkt der Filter bei Sitzungen? Nur Kennzahlen, keine Namen."""
+    body = _json(BODY)
+    jetzt = dt.datetime.now(ZoneInfo("Europe/Berlin"))
+    bald = jetzt + dt.timedelta(days=90)
+    infos, erste = [], []
+    for nr, seite in _seiten(body["meeting"], a.seiten, name="meeting"):
+        daten = [o for o in seite.get("data") or [] if isinstance(o, dict)]
+        if nr == 1:
+            erste = daten
+        erstellt = [t for t in (_zeitpunkt(o["created"]) for o in daten if o.get("created")) if t]
+        starts = [t for t in (_zeitpunkt(o["start"]) for o in daten if o.get("start")) if t]
+        infos.append({"seite": nr, "sitzungen": len(daten),
+                      "created_min": min(erstellt).isoformat() if erstellt else "",
+                      "created_max": max(erstellt).isoformat() if erstellt else "",
+                      "created_reihenfolge": _reihenfolge(erstellt),
+                      "start_min": min(starts).isoformat() if starts else "",
+                      "start_max": max(starts).isoformat() if starts else "",
+                      "kuenftig": sum(t > jetzt for t in starts), "kuenftig_90_tage": sum(jetzt < t <= bald for t in starts),
+                      "ohne_start": len(daten) - len(starts), "reihenfolge": _reihenfolge(starts)})
+    zeilen = [{"feld": "Seiten", "wert": len(infos)},
+              {"feld": "Sitzungen insgesamt", "wert": sum(i["sitzungen"] for i in infos)},
+              {"feld": "künftig", "wert": sum(i["kuenftig"] for i in infos)},
+              {"feld": "künftig in 90 Tagen", "wert": sum(i["kuenftig_90_tage"] for i in infos)},
+              {"feld": "Sortierung nach created", "wert": sortierung_created(infos)},
+              {"feld": "Sortierung nach start", "wert": sortierung_sitzungen(infos)},
+              {"feld": "Zeitpunkt der Messung", "wert": jetzt.isoformat(timespec="seconds")}]
+    try:
+        seit, herkunft = _grenze_modified(erste)
+        zeilen.append({"feld": "grenze modified_since", "wert": f"{seit} ({herkunft})"})
+        adresse = body["meeting"] + ("&" if "?" in body["meeting"] else "?") + urllib.parse.urlencode(
+            {"modified_since": seit})
+        try:
+            antwort = _json_von(adresse)
+        except Abbruch as e:
+            if e.art == "http" and e.code in ABGELEHNT:   # Parameter abgelehnt: vermerken, kein Abbruch
+                zeilen.append({"feld": "test modified_since URL-kodiert", "wert": f"Parameter abgelehnt (HTTP {e.code})"})
+            else:
+                raise
+        else:
+            daten = [o for o in antwort.get("data") or [] if isinstance(o, dict)]
+            urteil = _filter_urteil(erste, daten, "modified", von=_zeitpunkt(seit))["von"]
+            zeilen.append({"feld": "test modified_since URL-kodiert",
+                           "wert": f"objekte={len(daten)}; links.next={'ja' if (antwort.get('links') or {}).get('next') else 'nein'}"
+                                   f"; filter_wirksam={urteil}"})
+    except Abbruch as e:
+        zeilen.append({"feld": "abbruch", "wert": str(e)})
+        raise
+    finally:
+        _schreibe("oparl_sitzungsliste.tsv", zeilen)
+        _schreibe("oparl_sitzungsliste_seiten.tsv", infos)
+
+
 KOMMANDOS = {"test": test, "kennzahlen": kennzahlen, "umfang": umfang, "organisationen": organisationen,
-             "sitzungen": sitzungen, "stichprobe": stichprobe, "pdf-koepfe": pdf_koepfe}
+             "sitzungen": sitzungen, "stichprobe": stichprobe, "pdf-koepfe": pdf_koepfe,
+             "sitzungsliste": sitzungsliste}
 LAEUFE_SPALTEN = ["lauf", "stufe", "kommando", "parameter", "start", "ende", "dauer_s", "netz", "cache",
                   "obergrenze", "protokoll_von", "protokoll_bis", "ergebnis", "meldung"]
 LISTEN_SPALTEN = ["lauf", "liste", "grenze", "seiten", "objekte", "ende", "erstes_next", "url"]
 
 
 def _parameter(a):
-    if a.kommando in ("organisationen", "sitzungen"):
+    if a.kommando in ("organisationen", "sitzungen", "sitzungsliste"):
         return f"--seiten {a.seiten}"
     if a.kommando == "umfang" and a.liste != "paper":
         return f"--liste {a.liste} --ende-seiten {a.ende_seiten[0]} {a.ende_seiten[1]}"
@@ -1889,8 +1965,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("kommando", choices=list(KOMMANDOS))
     ap.add_argument("--seiten", type=int, default=None,
-                    help="stichprobe: Zahl der verteilten Seiten (Vorgabe 8); organisationen (5), sitzungen (2): Seiten "
-                         "der Liste, 0 = ohne Seitengrenze")
+                    help="stichprobe: Zahl der verteilten Seiten (Vorgabe 8); organisationen (5), sitzungen (2), "
+                         "sitzungsliste (10): Seiten der Liste, 0 = ohne Seitengrenze")
     ap.add_argument("--grenze-seiten", type=int, nargs=2, default=list(GRENZE_SEITEN), metavar=("VON", "BIS"),
                     help="umfang: Bereich für die Grenzseite nach created (CLAUDE.md 3.1: 50 150)")
     ap.add_argument("--ende-seiten", type=int, nargs=2, default=None, metavar=("VON", "BIS"),

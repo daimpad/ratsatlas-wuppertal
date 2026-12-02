@@ -165,6 +165,33 @@ def test_folgeseiten_ueber_links_next_ohne_url_kodierung(server, tmp_path):
     assert "Sortierung: aufsteigend nach start" in aus
 
 
+def test_sitzungsliste_ordnung_und_modified_since(server, tmp_path):
+    """Stufe 7 (02.12.2026): Seiten der Sitzungsliste mit Zeitraum und Reihenfolge von created und start, danach eine
+    Anfrage mit URL-kodiertem modified_since; der Testserver lehnt den Parameter bei Sitzungen ab (HTTP 404) – das wird
+    vermerkt, kein Abbruch. Nur Kennzahlen."""
+    m = lauf(server, tmp_path, "sitzungsliste", "--seiten", "3", obergrenze=5)
+    assert m["rc"] == 0, m["stderr"]
+    assert m["server"] == 5                                            # Body + 3 Seiten + modified_since
+    anfragen = [q for p, q, _, s in server.anfragen if p.endswith("/meetings")]
+    assert anfragen[:3] == ["", "page=2", "page=3"] and anfragen[3].startswith("modified_since=")
+    assert "%2B" in anfragen[3] or "%3A" in anfragen[3]                # URL-kodiert
+    zus = {z["feld"]: z["wert"] for z in tsv(tmp_path / "ergebnisse" / "oparl_sitzungsliste.tsv")}
+    assert zus["Seiten"] == "3" and zus["Sitzungen insgesamt"] == "300"
+    assert zus["Sortierung nach created"].startswith("aufsteigend nach created (3 Seiten")
+    assert zus["test modified_since URL-kodiert"] == "Parameter abgelehnt (HTTP 404)"
+    seiten = tsv(tmp_path / "ergebnisse" / "oparl_sitzungsliste_seiten.tsv")
+    assert [z["seite"] for z in seiten] == ["1", "2", "3"]
+    assert set(seiten[0]) >= {"created_min", "created_max", "created_reihenfolge", "start_min", "kuenftig",
+                              "kuenftig_90_tage"}
+    om = importlib.import_module("oparl_messung")
+    assert om.sortierung_created([{"created_min": "2026-05", "created_max": "2026-08", "created_reihenfolge": "absteigend"},
+                                  {"created_min": "2025-10", "created_max": "2026-04", "created_reihenfolge": "absteigend"}]
+                                 ).startswith("absteigend nach created (2 Seiten")
+    assert om.sortierung_created([{"created_min": "2026-05", "created_max": "2026-08", "created_reihenfolge": "absteigend"},
+                                  {"created_min": "2026-06", "created_max": "2026-09", "created_reihenfolge": "absteigend"}]
+                                 ).startswith("nein (absteigend je Seite, 1 Seitenübergänge verletzt")
+
+
 def test_organisationen_haben_eine_seitengrenze(server, tmp_path):
     m = lauf(server, tmp_path, "organisationen", obergrenze=10)
     assert m["rc"] == 0 and m["server"] == 6                           # Body + Vorgabe 5 Seiten
@@ -1330,7 +1357,7 @@ def test_stufenplan_befehle_sind_vollstaendig():
     text = (EXPLORE / "STUFEN.md").read_text(encoding="utf-8")
     befehle = [z for z in text.splitlines() if "oparl_messung.py" in z and z.startswith("RATSATLAS_")
                and not z.startswith(NUR_CACHE_BEFEHL)]   # Neuauswertung ohne Netz: eigener Test
-    assert len(befehle) == 10                                   # dazu zwei optionale: umfang --liste meeting|person
+    assert len(befehle) == 11                                   # dazu zwei optionale: umfang --liste meeting|person; Stufe 7
     assert all("ratsatlas-koeln" not in b and "stadt-koeln" not in b for b in befehle)
     for b in befehle:
         for teil in ("RATSATLAS_MESSUNG_FREIGEGEBEN=ja ", "RATSATLAS_KONTAKT=", "RATSATLAS_WIEDERHOLUNGEN=0 ",
@@ -1360,7 +1387,8 @@ def test_probelauf_entspricht_stufenplan_und_auswertung(tmp_path):
     gemessen = {(z["stufe"], z["kommando"]): (z.get("netz_folge"), z.get("netz_leer")) for z in zeilen
                 if z["ergebnis"] == "ok"}
     erwartet = {("1", "test"): (3, 3), ("2", "kennzahlen"): (5, 8), ("3", "umfang"): (14, 16),
-                ("4", "organisationen"): (4, 6), ("4", "sitzungen"): (1, 3), ("5", "stichprobe"): (6, 9)}
+                ("4", "organisationen"): (4, 6), ("4", "sitzungen"): (1, 3), ("5", "stichprobe"): (6, 9),
+                ("7", "sitzungsliste"): (5, 8)}
     if ("6", "pdf-koepfe") in gemessen:
         erwartet[("6", "pdf-koepfe")] = (100, 100)
     assert {k: v for k, v in gemessen.items() if k in erwartet} == erwartet
@@ -1890,7 +1918,7 @@ def test_stufenbefehle_mit_kontakt_und_strengen_vorgaben():
     assert "<Kontaktadresse" not in text
     befehle = [z for z in text.splitlines() if "oparl_messung.py" in z and z.startswith("RATSATLAS_")
                and not z.startswith(NUR_CACHE_BEFEHL)]
-    assert len(befehle) == 10
+    assert len(befehle) == 11                                   # mit Stufe 7 (02.12.2026)
     for b in befehle:
         env = {k: v.strip('"') for k, v in re.findall(r'(RATSATLAS_[A-Z_]+)=("[^"]*"|\S+)', b)}
         assert env["RATSATLAS_KONTAKT"] == "contact@nozilla.de", b
