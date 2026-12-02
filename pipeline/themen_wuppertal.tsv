@@ -78,7 +78,7 @@ amt	Ressort 003 - Bürgeramt		Bürgerdienste, kein Fachthema der Liste (bestäti
 amt	Ordnungsamt	sicherheit	Name: Ordnungsamt	nein
 amt	Jobcenter Wuppertal		Klasse offen (Ämterliste)	nein
 amt	Eigenbetrieb WAW (Wasser und Abwasser Wuppertal)	umwelt	Wasser und Abwasser; Bonner Stichwortliste ordnet Abwasser und Hochwasser der Umwelt zu (bestätigt 01.12.2026)	ja
-amt	001.11 Bürgerbeteiligung und Bürgerengagement	beteiligung	Name: Bürgerbeteiligung	nein
+amt	001.11 Bürgerbeteiligung und Bürgerengagement	beteiligung	Name: Bürgerbeteiligung (nur mit weiterem Hinweis, 02.12.2026)	nein
 amt	403.5 Beteiligungsmanagement	wirtschaft	Steuerung der städtischen Beteiligungen (Wirtschaftspläne, Abschlüsse)	nein
 amt	Ressort 401 Zentrales Fördermanagement		Querschnitt: Leitung, Steuerung oder interne Dienste, kein Fachthema	nein
 amt	300.3 Bürgerbeteiligung	beteiligung	Name: Bürgerbeteiligung	nein
@@ -115,7 +115,7 @@ gremium	Ausschuss für Chancengerechtigkeit und Integration	beteiligung	Name: In
 gremium	Ausschuss für Soziales, Familie und Gesundheit	soziales	Name: Soziales, Gesundheit	nein
 gremium	Ausschuss für Soziales, Gleichstellung und Inklusion	soziales	Name: Soziales, Inklusion	nein
 gremium	Ausschuss für Wirtschaft, Arbeit und Nachhaltigkeit	wirtschaft	Name: Wirtschaft, Arbeit	nein
-gremium	Betriebsausschuss APH und KIJU	soziales	Betriebsausschuss der Altenheime (APH) und der Kinder- und Jugendwohngruppen (KIJU); Kinder über das Amt (bestätigt 01.12.2026)	ja
+gremium	Betriebsausschuss APH und KIJU	soziales	Betriebsausschuss der Altenheime (APH) und der Kinder- und Jugendwohngruppen (KIJU); Kinder über das Amt (bestätigt 01.12.2026) (nur mit weiterem Hinweis, 02.12.2026)	ja
 gremium	Ausschuss für Kultur	kultur	Name: Kultur	nein
 gremium	Sportausschuss	kultur	Name: Sport	nein
 gremium	Ausschuss für Gleichstellung und Antidiskriminierung	soziales	Gleichstellung zu Soziales, Wohnen und Gesundheit (Entscheidung des Auftraggebers 01.12.2026)	ja

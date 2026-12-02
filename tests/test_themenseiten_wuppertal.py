@@ -98,7 +98,13 @@ def test_pruefung_fehltreffer():
                                    "Abberufung und Bestellung eines Mitglieds des Aufsichtsrates",
                                    "Wahl einer/eines Vertreterin/Vertreters des Integrationsausschusses",
                                    "Bennenung eines stv. sachkundigen Bürgers und Gremienbesetzung",
-                                   "Wahl eines Beigeordneten für den Geschäftsbereich Kultur und Sport"])
+                                   "Wahl eines Beigeordneten für den Geschäftsbereich Kultur und Sport",
+                                   # zweite Stichprobe (02.12.2026)
+                                   "Neuberufung der Fachmitglieder des Musterbeirates ab 2026",
+                                   "Umbesetzung Jugendhilfeausschuss",
+                                   "Benennung eines Prüfers für den Jahresabschluss 2026 des ESW",
+                                   "Mustergesellschaft mbH - Bestellung von Beiratsmitgliedern",
+                                   "Entscheidung über die Gültigkeit der Wahl des Rates"])
 def test_formalia_auf_keiner_seite(titel):
     for t in WUPPERTAL:
         assert t.ausschluss.search(titel), (t.key, titel)
@@ -143,3 +149,46 @@ def test_zweite_stichprobe_ohne_geprueftes(tmp_path):
     refs = {z["drucksache"] for z in bogen}
     assert "VO/0001/26" not in refs and "VO/0003/26" not in refs and "VO/0002/26" in refs
     assert all("vorschlag_urteil" in z for z in bogen)
+
+
+@pytest.mark.parametrize("key, titel, erwartet", [
+    # zweite Stichprobe (inventur/themen_<thema>_pruefbogen_2.tsv, 02.12.2026): fehlende Stichwörter
+    ("verkehr", "Errichtung von Anlehnbügeln im Bereich Musterstraße", "rad_fuss"),
+    ("verkehr", "Radring - Planungsauftrag Abschnitt Musterstraße", "rad_fuss"),
+    ("verkehr", "Effektive Halteverbotszone an der Musterstraße", "parken"),
+    ("verkehr", "Antrag zur Ausweisung der Grünanlage Musterbusch als Gehweg", "rad_fuss"),
+    ("bauen", "Einhaltung von Höhenbegrenzungen für Einfriedungen in Wohngebieten", "weitere"),
+    ("umwelt", "Nachhaltigkeitsstrategie des Gebäudemanagements", "klimaschutz"),
+    ("kinder", "Trägerwechsel der katholischen Tageseinrichtungen für Kinder", "kita"),
+    ("kultur", "Sanierung des Stadtbades Musterdorf", "sport"),
+    ("kultur", 'Veranstaltung "Musterfest" vom 01.07. bis 02.07.2026', "foerderung"),
+    ("wirtschaft", "Bericht zum Unternehmensnetzwerk Musterland", "wirtschaft"),
+    ("sicherheit", "Einbindung der Bezirksvertretung in Krisensituationen", "bevoelkerungsschutz"),
+    ("sicherheit", "Rettungswege - Berichterstattung", "feuerwehr"),
+])
+def test_zweite_pruefung_straenge(key, titel, erwartet):
+    assert strang(key, titel) == erwartet
+
+
+@pytest.mark.parametrize("key, titel", [
+    # zweite Stichprobe (02.12.2026): zu weite Wörter
+    ("kultur", "Bericht zur Netzwerkveranstaltung „Musternachfolge“ am 22.10.2026"),
+    ("kultur", "Bericht zur Veranstaltung „Punktlandung Personalsuche“"),
+    ("kultur", "Vorstellung der Veranstaltungsreihe für Eltern"),
+    ("wirtschaft", "Neufestsetzung der Pflegesätze gemäß Pflegeberufe-Ausbildungsfinanzierungsverordnung"),
+    ("sicherheit", "Effektive Halteverbotszone an der Musterstraße"),
+    ("sicherheit", "Sicherheit auf unseren Straßen - Beruhigung der Verkehrssituation"),
+])
+def test_zweite_pruefung_fehltreffer(key, titel):
+    assert strang(key, titel) is None
+
+
+def test_stellen_nur_mit_weiterem_hinweis():
+    """Gemeinsamer Betriebsausschuss APH und KIJU und Stelle Bürgerbeteiligung vergeben kein Thema allein (02.12.2026)."""
+    stelle, ausschuss = "001.11 Bürgerbeteiligung und Bürgerengagement", ["Betriebsausschuss APH und KIJU"]
+    themen = lambda **kw: {t["theme"] for t in vorlage(**kw)["themes"]}
+    assert "beteiligung" not in themen(name="Gründung einer Mustergesellschaft", amt=stelle)
+    assert "beteiligung" in themen(name="Konzept eines Ehrenamtsstipendiums", amt=stelle)
+    assert "beteiligung" in themen(name="Verwendung des Bürger*innenbudgets 2025", amt=stelle)
+    assert "soziales" not in themen(name="Entlastung der Betriebsleitung KIJU", gremien=ausschuss)
+    assert "soziales" in themen(name="Monitoring APH 03/2026", gremien=ausschuss)

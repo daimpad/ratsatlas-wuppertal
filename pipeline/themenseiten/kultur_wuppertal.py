@@ -11,7 +11,7 @@ BUEHNEN = re.compile(r"Bühnen|Schauspiel|\bOper\b|Opernhaus|Theater|Sinfonieorc
                      r"Tanztheater|Stadthalle", re.I)
 MUSEEN = re.compile(r"Museum|Museen|Von der Heydt|Bibliothek|Bücherei|Archiv|Historisches Zentrum|\bZoo\b|Zoologisch|"
                     r"Engels|Musikschule|Ausstellung", re.I)
-SPORT = re.compile(r"(?<!Tran)Sport|Schwimm|Hallenbad|Freibad|Bäder|\bBad\b|Stadion|Sportplatz|Kunstrasen|Turnhalle|"
+SPORT = re.compile(r"(?<!Tran)Sport|Schwimm|Hallenbad|Freibad|Bäder|\bBad\b|Stadtbad|Stadion|Sportplatz|Kunstrasen|Turnhalle|"
                    r"Sporthalle|Bolzplatz|Leichtathletik|Fußball", re.I)
 FOERDERUNG = re.compile(r"Kulturförder|Förderung|Zuschuss|Zuschüsse|Festival|Veranstaltung|\bFest\b|freie Szene|"
                         r"Kunst im öffentlichen Raum|Kunstwerk|Kulturbüro|Kulturentwicklung", re.I)

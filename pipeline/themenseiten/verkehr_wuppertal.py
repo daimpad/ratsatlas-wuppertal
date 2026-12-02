@@ -18,7 +18,7 @@ from .wuppertal import FORMALIA
 # Wuppertal (30.11.2026): Formalia der Ausschüsse (Schriftführung, Besetzung, Sitzungstermine) gehören nicht zum Thema
 AUSSCHLUSS = re.compile(r"Verkehrsgrün|Straßenbegleitgrün|Landschaftsgärtnerische Pflege|Abwasser|Altglas|"
                         r"Glascontainer|Abfall|Müll|" + FORMALIA, re.I)   # Formalia wie die übrigen Seiten (01.12.2026)
-BUS_BAHN = re.compile(r"Schwebebahn|ÖPNV|ÖSPV|Nahverkehr|\bNVP\b|\bBus(?!iness)|Busse|Haltestelle|Seilbahn|S-Bahn|"
+BUS_BAHN = re.compile(r"Schwebebahn|ÖPNV|ÖSPV|Nahverkehr|\bNVP\b|\bBus(?!iness|ch)|Busse|Haltestelle|Seilbahn|S-Bahn|"
                       r"Regionalbahn|Bahnhof|Schienen|Fahrplan|\bTakt|\bLinie|Ticket|Rufbus|On-Demand|\bWSW\b", re.I)
 # wie Bonn: Parken vor Bus und Bahn und vor Rad und Fuß, aber nicht Fahrradparken und nicht Fahrradstellplätze
 PARKEN = re.compile(r"(?<!fahrrad)(?<!rad)park(?:en|platz|plätz|raum|haus|häus|gebühr|schein|verbot|druck|situation|regelung|"
@@ -26,7 +26,7 @@ PARKEN = re.compile(r"(?<!fahrrad)(?<!rad)park(?:en|platz|plätz|raum|haus|häus
                     r"(?<!rad)(?<!rad-)(?<!ab)Stellpl(?:atz|ätz)|Ladezone|Lieferzone|(?<!rad)(?<!rad-)(?<!auf)Stellfläch|"
                     r"Taxi", re.I)
 RAD_FUSS = re.compile(r"\bRad(?:verkehr|weg|fahr|streifen|schnell|spur|station|abstell|bügel|route|netz|parken|achse|"
-                      r"pendler|wege|freigabe)|Fahrrad|Lastenrad|Fußverkehr|Fußgänger|Fußweg|Gehweg|Zebrastreifen|Querung|"
+                      r"pendler|wege|freigabe|ring)|Anlehnbügel|Fahrrad|Lastenrad|Fußverkehr|Fußgänger|Fußweg|Gehweg|Zebrastreifen|Querung|"
                       r"Bürgersteig|Gehsteig|E-Scooter|Scooter|Trasse|Modalfilter|einspurig", re.I)
 TEMPO = re.compile(r"Tempo[- ]?(?:\d|limit|zone|reduz|beschränk)|Geschwindigkeit|km/h|Verkehrssicherheit|"
                    r"Verkehrssicher|Verkehrsberuhig|Blitzer|Radarkontroll|Unfall|Vorfahrt|rechts vor links|Anlieger|"

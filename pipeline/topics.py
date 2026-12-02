@@ -98,22 +98,32 @@ KEYWORDS = {
 # Auftraggebers): Trassen (Langerfeldtrasse u. a.), Radfreigabe, Bürgersteig, Schulweg auch als Verkehr,
 # Fußgängerbrücke, Parkregelung, Parkverbot, Bewohnerparken; GFG-Mittel und Schlüsselzuweisungen; Veranstaltungen;
 # Inklusion
+# Nach der zweiten Stichprobe (02.12.2026, inventur/themen_<thema>_pruefbogen_2.tsv): Halteverbot, Anlehnbügel, Radring,
+# Einfriedung, Nachhaltigkeitsstrategie, Stadtbad, Unternehmensnachfolge und -netzwerk, Krisen…; APH, Bürgerbudget,
+# Jugendbudget und Vorhabenkarte (sonst nur über Stellen, die kein Thema allein vergeben); enger: „Veranstaltung“ nicht
+# als Netzwerk-, Info- oder Diskussionsveranstaltung, Veranstaltungsreihe oder „Bericht zur Veranstaltung“, „finanz“
+# nicht in „Ausbildungsfinanzierung…“,
+# „Verbotszone“ nicht beim Halteverbot
 KEYWORDS_WUPPERTAL = {
     "verkehr": KEYWORDS["verkehr"].replace("tempo ?30", "tempo[ -]?30") +
                r"|schwebebahn|nordbahntrasse|bahntrasse|seilbahn|radabstell|abstellanlage|fahrplan|markierung|autofrei|"
                r"autobahn|p\+r\b|park ?(?:and|&|\+) ?ride|\w*trasse\b|radfreigabe|bürgersteig|gehsteig|schulweg|"
-               r"fußgängerbrücke|parkregelung|parkverbot|bewohnerpark",
+               r"fußgängerbrücke|parkregelung|parkverbot|bewohnerpark|halteverbot|anlehnbügel|radring",
     "bauen": KEYWORDS["bauen"] + r"|döppersberg|bundesgartenschau|\bbuga\b|wohnraum|zweckentfremd|mietspiegel|"
-                                 r"quartiersmittelpunkt|flaniermeile",
-    "umwelt": KEYWORDS["umwelt"] + r"|trinkwasserbrunnen|trinkbrunnen|begrün|hitze|starkregen|entsiegel",
-    "kultur": KEYWORDS["kultur"] + r"|pina bausch|veranstaltung|bühnen|orchester|konzert|bäder|freibäd|hallenbäd|"
+                                 r"quartiersmittelpunkt|flaniermeile|einfriedung",
+    "umwelt": KEYWORDS["umwelt"] + r"|trinkwasserbrunnen|trinkbrunnen|begrün|hitze|starkregen|entsiegel|nachhaltigkeitsstrategie",
+    "kultur": KEYWORDS["kultur"] + r"|pina bausch|(?<!netzwerk)(?<!info)(?<!diskussions)(?<!bericht zur )veranstaltung(?!sreihe)|bühnen|"
+                                   r"orchester|konzert|bäder|freibäd|hallenbäd|stadtbad|"
                                    r"(?<!tran)sport",
-    "wirtschaft": KEYWORDS["wirtschaft"] + r"|\bgfg\b|schlüsselzuweisung|grundstück|liegenschaft|gewerbefläche|"
-                                           r"gewerbegebiet|arbeitsmarkt|sparkasse",
-    "soziales": KEYWORDS["soziales"] + r"|inklusion|sozialdienst",
-    "sicherheit": KEYWORDS["sicherheit"] + r"|löschwasser|hydrant|feuerwerk|verbotszone",
+    "wirtschaft": KEYWORDS["wirtschaft"].replace("|finanz|", r"|(?<!ausbildungs)finanz|") + r"|\bgfg\b|schlüsselzuweisung|grundstück|liegenschaft|gewerbefläche|"
+                                           r"gewerbegebiet|arbeitsmarkt|sparkasse|unternehmensnachfolge|"
+                                           r"unternehmensnetzwerk",
+    "soziales": KEYWORDS["soziales"] + r"|inklusion|sozialdienst|\baph\b",
+    "sicherheit": KEYWORDS["sicherheit"] + r"|löschwasser|hydrant|feuerwerk|(?<!halte)verbotszone|krisensituation|"
+                                           r"krisenvorsorge|krisenstab|krisenmanagement",
     "beteiligung": KEYWORDS["beteiligung"].replace("internationa", r"internationa(?!le[rn]? (?:tag|frauentag|gedenktag))")
-                   + r"|sprachförder|sprachkurs|ausländerbehörde",
+                   + r"|sprachförder|sprachkurs|ausländerbehörde|bürger(?:\*innen)?budget|jugendbudget|"
+                     r"vorhabenkarte",
 }
 # Fehltreffer nach der Prüfung der neun weiteren Themenseiten (01.12.2026): die Straße „Katernberger Schulweg“, „Bildung
 # des Planungsbeirates“ (Bildung als Einrichtung eines Gremiums)
@@ -124,16 +134,24 @@ KEYWORDS_WUPPERTAL["bildung"] = KEYWORDS_WUPPERTAL["bildung"].replace(
 # Fehltreffer (Prüfung 01.12.2026), nur mit WUPPERTAL:
 # - Formalia der Gremien (Schriftführung, Besetzung, Sitzungstermine): kein Thema über das beratende Gremium
 # (erweitert nach der Prüfung der neun weiteren Themenseiten, 01.12.2026: Verpflichtung, Abberufung und Bestellung,
-# Neubesetzung, Wahl von Vertretungen, sachkundige Bürgerinnen und Bürger, Delegierte und Prüfer, „Bildung des …beirates“)
+# Neubesetzung, Wahl von Vertretungen, sachkundige Bürgerinnen und Bürger, Delegierte und Prüfer, „Bildung des …beirates“;
+# zweite Stichprobe, 02.12.2026: Umbesetzung, Neuberufung, Benennung eines Prüfers, Bestellung von Beiratsmitgliedern,
+# Gültigkeit der Wahl)
 FORMALIA = re.compile(r"schriftführ|sitzungstermin|sitzungskalender|besetzung (?:des|der|von) |(?:neu|nach)besetzung|"
+                      r"(?:um|neu)besetzung|neuberufung|gültigkeit der wahl|"
                       r"gremienbesetzung|besetzung (?:beirat|ausschuss)|verpflichtung (?:von|der) mitglied|abberufung|"
                       r"wahl (?:einer|eines|eine/|des/der)|sachkundige|(?:be)?nn?ennung (?:eine[sr]|von|der|des) (?:stv\.? )?"
-                      r"(?:sachkundig|stellvertret|vertret|mitglied)|bestellung (?:der|von|des|eines|einer) (?:delegierten|"
-                      r"vertreter|wirtschaftsprüfer|abschlussprüfer|mitglied)|bildung (?:des|der|eines|einer) \w*(?:beirat|"
+                      r"(?:sachkundig|stellvertret|vertret|mitglied|prüfer)|bestellung (?:der|von|des|eines|einer) (?:delegierten|"
+                      r"vertreter|wirtschaftsprüfer|abschlussprüfer|\w*mitglied)|bildung (?:des|der|eines|einer) \w*(?:beirat|"
                       r"ausschuss|kommission)")
 # Querschnittsvorlagen (Entscheidung 01.12.2026): berät eine Vorlage in mindestens so vielen Fachausschüssen (mit
 # Thema), vergibt das Gremium kein Thema (z. B. Haushaltssicherungskonzept); Amt und Stichwort bleiben
 QUERSCHNITT_AUSSCHUESSE = 4
+# Stellen und Gremien, die ein Thema nicht allein vergeben (zweite Stichprobe, Auswahl des Auftraggebers 02.12.2026): der
+# gemeinsame Betriebsausschuss der Altenheime und der Kinder- und Jugendwohngruppen (Soziales traf auch KIJU-Vorlagen
+# und Grundstücke) und die Stelle Bürgerbeteiligung (Federführung auch fachfremder Vorlagen). Ihr Thema zählt nur, wenn
+# ein weiterer Hinweis (Amt, Gremium oder Stichwort) dasselbe Thema ergibt.
+NUR_MIT_WEITEREM_HINWEIS = frozenset({"Betriebsausschuss APH und KIJU", "001.11 Bürgerbeteiligung und Bürgerengagement"})
 # Barrierefreiheit an Haltestellen, Kreuzungen und Bordsteinen gehört zu Verkehr, nicht zu Soziales (Prüfung 01.12.2026)
 BARRIEREFREI_VERKEHR = re.compile(r"haltestelle|kreuzung|bordstein|querung|ampel|gehweg")
 # - Wörter, die nur einen Ort benennen („am Wilhelm-Dörpfeld-Gymnasium“, „im Bereich von Ampelkreuzungen“): zählen
@@ -181,6 +199,10 @@ def _nur_ort(title, m, thema):
         return True
     if thema == "soziales" and m.group(0).startswith("barriere") and BARRIEREFREI_VERKEHR.search(title):
         return True
+    # „Sicherheit“ in einem Titel über Verkehr („Sicherheit auf unseren Straßen – … Verkehrssituation“; zweite
+    # Stichprobe 02.12.2026) ist Verkehrssicherheit, kein Thema Sicherheit und Ordnung
+    if thema == "sicherheit" and m.group(0) == "sicherheit" and KEYWORD_RX_WUPPERTAL["verkehr"].search(title):
+        return True
     anfang = max(title.rfind(" ", 0, m.start()) + 1, 0)          # Anfang des ganzen Worts („ampelkreuzungen“)
     ende = title.find(" ", m.end())
     wort = title[anfang:None if ende < 0 else ende]
@@ -194,24 +216,28 @@ def themes(p):
         t = _amt_theme(r.get("label"), r.get("name"))
         if t:
             unit = (r.get("name") or "")[:4] in AMT_UNIT
-            hints.append((t, "amt", r["name"] if unit else r["label"], "mittel"))
+            allein = WUPPERTAL and bool({r.get("name"), r.get("label")} & NUR_MIT_WEITEREM_HINWEIS)
+            hints.append((t, "amt", r["name"] if unit else r["label"], "mittel", allein))
     title = (p["name"] or "").lower()
     formalie = WUPPERTAL and FORMALIA.search(title)
     gremien = {s.get("gremium"): _gremium_theme(s.get("gremium")) for s in p["process"]}
     querschnitt = WUPPERTAL and sum(1 for t in gremien.values() if t) >= QUERSCHNITT_AUSSCHUESSE
     for g, t in gremien.items():
         if t and not formalie and not querschnitt:
-            hints.append((t, "gremium", g, "mittel"))
+            hints.append((t, "gremium", g, "mittel", WUPPERTAL and g in NUR_MIT_WEITEREM_HINWEIS))
     for t, rx in (KEYWORD_RX_WUPPERTAL if WUPPERTAL else KEYWORD_RX).items():
         m = next((m for m in rx.finditer(title) if not (WUPPERTAL and _nur_ort(title, m, t))), None)
         if m:
-            hints.append((t, "stichwort", m.group(0).strip(), "niedrig"))
+            hints.append((t, "stichwort", m.group(0).strip(), "niedrig", False))
     if WUPPERTAL:
         m = PARAGRAPH_24.search(title)
         if m:
-            hints.append(("beteiligung", "stichwort", m.group(0).strip(), "niedrig"))
+            hints.append(("beteiligung", "stichwort", m.group(0).strip(), "niedrig", False))
+    gestuetzt = {h[0] for h in hints if not h[4]}
     best = {}
-    for t, method, evidence, conf in hints:
+    for t, method, evidence, conf, allein in hints:
+        if allein and t not in gestuetzt:
+            continue
         if t not in best or RANK[conf] > RANK[best[t]["confidence"]]:
             best[t] = {"theme": t, "method": method, "evidence": evidence, "confidence": conf}
     order = [k for k, _ in THEMES]
