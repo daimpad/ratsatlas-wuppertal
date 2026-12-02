@@ -558,7 +558,7 @@ def _seite_pruefen(seite, url):
 
 
 def liste(url, seit=None, start=None, objekte=None, seiten=0, verschiebung=VERSCHIEBUNG_JE_TAG, zeitfilter=None,
-          protokoll=None, hoechstens=None, ergebnis=None):
+          protokoll=None, hoechstens=None, ergebnis=None, solange=None, bis=None, leer=2):
     """Alle Objekte einer OParl-Liste über links.next; `seit` setzt modified_since. `start`, `objekte` und `seiten`
     setzen einen abgebrochenen Vollabruf fort. Liefert (Objekte, Seiten); ein Abbruch kommt als Teilabbruch. `seiten`
     zählt die Seiten insgesamt (Statistik, Fortsetzung); die Grenze `config.ABRUF_MAX_SEITEN` gilt je Lauf, sonst
@@ -572,7 +572,9 @@ def liste(url, seit=None, start=None, objekte=None, seiten=0, verschiebung=VERSC
     Wuppertal: Mit `seit` wird jede Seite geprüft; Objekte mit `modified` vor `seit` (Filter unwirksam) brechen mit der
     Art `filter` ab, und `modified_since` steht kodiert in jeder Folgeadresse. `zeitfilter` (Zeitfilter) beendet den
     Vollabruf der Vorlagen nach Grenzseite und Sicherheitsabstand; `hoechstens` beendet die Liste nach so vielen Seiten
-    dieses Aufrufs (erste Seiten der Sitzungsliste); `protokoll` (Liste) erhält je Seite eine Zeile (SEITEN_SPALTEN ohne
+    dieses Aufrufs (erste Seiten der Sitzungsliste); mit `solange` (Prüfung der Objekte einer Seite) liest sie danach weiter,
+    bis `leer` Seiten in Folge die Prüfung nicht bestehen oder `bis` Seiten gelesen sind (Nachholen der Sitzungsliste;
+    `ergebnis` erhält dann `nachholen`: „Seiten ohne Treffer“ oder „Höchstzahl“); `protokoll` (Liste) erhält je Seite eine Zeile (SEITEN_SPALTEN ohne
     datum, liste, modus); `ergebnis` (dict) erhält `ende`: „Listenende“, „Zeitfilter“ oder „Seitenzahl“."""
     naechste = start or _mit_parametern(url, modified_since=seit, limit=config.ABRUF_SEITENGROESSE)
     objekte = list(objekte or [])
@@ -587,10 +589,19 @@ def liste(url, seit=None, start=None, objekte=None, seiten=0, verschiebung=VERSC
     zf_vor = zeitfilter.zustand() if zeitfilter else None
     angepasst = False   # Folgeadresse dieser Seite um modified_since ergänzt oder berichtigt
     ende = "Listenende"
+    ohne_treffer = 0   # Seiten in Folge, die `solange` nicht bestehen
     while naechste:
         if hoechstens is not None and len(gesehen) >= hoechstens:
-            ende = "Seitenzahl"
-            break
+            grund = None if solange is not None else ""
+            if solange is not None and ohne_treffer >= leer:
+                grund = "Seiten ohne Treffer"
+            elif solange is not None and bis is not None and len(gesehen) >= bis:
+                grund = "Höchstzahl"
+            if grund is not None:
+                ende = "Seitenzahl"
+                if grund and ergebnis is not None:
+                    ergebnis["nachholen"] = grund
+                break
         try:
             if naechste in gesehen:   # Schutz gegen zyklische Verweise
                 raise abruf.Abbruch(f"links.next zeigt auf eine bereits gelesene Seite: {naechste}", "liste")
@@ -608,6 +619,8 @@ def liste(url, seit=None, start=None, objekte=None, seiten=0, verschiebung=VERSC
             raise Teilabbruch(e, objekte, naechste, seiten, zuletzt, verlassen, zf_vor) from e
         seiten += 1
         daten = seite["data"]
+        if solange is not None:
+            ohne_treffer = 0 if solange(daten) else ohne_treffer + 1
         if seit_zeit is not None:   # inkrementell: wirkt modified_since auf dieser Seite?
             aelter = sum(1 for o in daten if (t := _zeit(o.get("modified"))) is not None and t < seit_zeit)
             if aelter:
@@ -647,6 +660,8 @@ def liste(url, seit=None, start=None, objekte=None, seiten=0, verschiebung=VERSC
             break
     if ergebnis is not None:
         ergebnis["ende"] = ende
+        if solange is not None and ende == "Listenende":
+            ergebnis["nachholen"] = "Listenende"
     return objekte, seiten
 
 
@@ -984,7 +999,10 @@ def _jsonl_lesen(pfad):
 
 def fetch_meetings(body, papers):
     """Sitzungen (Entscheidung 13.11.2026), nicht die ganze Liste:
-    1. die ersten config.ABRUF_SITZUNGSSEITEN Seiten der Sitzungsliste (künftige Termine; Stufe 4),
+    1. die ersten config.ABRUF_SITZUNGSSEITEN Seiten der Sitzungsliste (künftige Termine; Stufe 4); einmal, solange der
+       Zustand `sitzungsliste_nachgeholt` fehlt, weiter, solange Seiten künftige Sitzungen enthalten (Nachholen,
+       Messstufe 7: config.SITZUNG_NACHHOLEN_SEITEN, config.SITZUNG_NACHHOLEN_LEER); vermerkt erst nach vollständigem
+       Schritt 1, ein Abbruch wiederholt das Nachholen in der nächsten Nacht,
     2. die von Beratungen der Vorlagen verwiesenen Sitzungen (`sitzungsverweise`) einzeln über ihre Kennung, ohne
        Dubletten und ohne die schon aus Schritt 1 geholten; aus dem Cache `meetings_roh.jsonl` nur, was fehlt oder noch
        neu zu holen ist (`_sitzung_neu_holen`). Nur Kennungen auf dem Host des Bodys; andere werden gezählt, nicht
@@ -1019,17 +1037,34 @@ def fetch_meetings(body, papers):
     vorher_ids = set(cache)
     einzeln = fremd = luecken = abgewiesen = seiten = erneuert = 0
     info = {}
+    nachholen = (config.ABRUF_SITZUNGSSEITEN > 0 and config.SITZUNG_NACHHOLEN_SEITEN > config.ABRUF_SITZUNGSSEITEN
+                 and not zustand.get("sitzungsliste_nachgeholt"))
+    if nachholen:
+        zeile["modus"] += f", Nachholen bis höchstens Seite {config.SITZUNG_NACHHOLEN_SEITEN}"
+
+    def kuenftig(daten):   # Seite mit mindestens einer künftigen Sitzung
+        return any((t := _zeit(m.get("start"))) is not None and t >= jetzt for m in daten if isinstance(m, dict))
+
     try:
         geholt = set()
         if config.ABRUF_SITZUNGSSEITEN > 0:
             try:
-                aus_liste, seiten = liste(body["meeting"], hoechstens=config.ABRUF_SITZUNGSSEITEN, ergebnis=info)
+                aus_liste, seiten = liste(body["meeting"], hoechstens=config.ABRUF_SITZUNGSSEITEN, ergebnis=info,
+                                          solange=kuenftig if nachholen else None,
+                                          bis=config.SITZUNG_NACHHOLEN_SEITEN, leer=config.SITZUNG_NACHHOLEN_LEER)
             except Teilabbruch as e:
                 seiten = e.seiten
+                for m in e.objekte:   # vollständig gelesene Seiten bleiben im Cache (auch beim Nachholen)
+                    if isinstance(m, dict) and isinstance(m.get("id"), str):
+                        cache[m["id"]] = m
                 raise
             for m in aus_liste:
                 cache[m["id"]] = m
                 geholt.add(m["id"])
+            if nachholen:
+                _zustand_setzen("sitzungsliste_nachgeholt", {
+                    "zeitpunkt": jetzt.isoformat(timespec="seconds"), "seiten": seiten,
+                    "kuenftig": sum(1 for m in aus_liste if kuenftig([m])), "ende": info.get("nachholen", "")})
         host = _host(config.OPARL_BODY)
         verweise = sitzungsverweise(papers)
         verwiesen = set(verweise)
