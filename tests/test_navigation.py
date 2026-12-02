@@ -14,10 +14,10 @@ def test_menues():
             in HTML)
     themen = HTML[HTML.index('id="mega-themen"'):HTML.index('id="mega-mitmachen"')]
     assert '<a class="card" href="haushalt/" data-funktion="haushalt" hidden>' in themen and "data-haushalt-ebene" in themen
-    # Themenseiten nur die geprüfte Seite Verkehr und Mobilität, mit dem Zusatzthema „themenseiten“ (Entscheidung
-    # 01.12.2026); keine Bonner Themenseiten
-    assert re.findall(r'href="(thema/[^"]*)"', themen) == ["thema/verkehr-und-mobilitaet/"]
-    assert '<a class="card" href="thema/verkehr-und-mobilitaet/" data-funktion="themenseiten" hidden>' in themen
+    # Themenseiten über die Übersicht thema/, mit dem Zusatzthema „themenseiten“ (Entscheidung 01.12.2026); keine
+    # Bonner Themenseiten
+    assert re.findall(r'href="(thema/[^"]*)"', themen) == ["thema/"]
+    assert '<a class="card" href="thema/" data-funktion="themenseiten" hidden>' in themen
     for alt in ("mega-entscheiden", "mega-auswertung", "mega-daten", "mega-verstehen",
                 'data-panel="panel-detail"', 'data-panel="panel-prozesse"'):
         assert alt not in HTML, alt

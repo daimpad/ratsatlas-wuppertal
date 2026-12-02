@@ -1,4 +1,4 @@
-"""Aufruf: python -m pipeline {fetch|schaetzung|aenderungen|dokumente|amtskopf|fetch-papers|fetch-organizations|fetch-besetzung|fetch-lite|fetch-meetings|fetch-plans|fetch-housenumbers|fetch-objects|fetch-texts|fetch-streets|gazetteer|build|export|check|verify|package|seo|baustellen|anliegen|anliegen-seite|kandidaten|baustellen-seite|kurzfassungen|stufe-c|soll|kontext-ausschnitte|wahlen-rohdaten|wahlen-ausschnitt|haushalt-wuppertal|haushalt-ausschnitt|haushalt-pruefbogen|haushalt-ebenen|haushalt-pruefbogen-ebenen|haushalt-ist2024|haushalt-investitionen|haushalt-pruefbogen-erweiterung|haushalt-ist2024-investitionen|haushalt-pruefbogen-erweiterung-finanz|haushalt-ertragsarten|haushalt-pruefbogen-ertragsarten|fetch-haltestellen|kontext|kultur-stichprobe|verkehr-stichprobe|schule-stichprobe|wohnen-stichprobe|klima-stichprobe|kinder-stichprobe|soziales-stichprobe|sicherheit-stichprobe|wirtschaft-stichprobe|digital-stichprobe|all}"""
+"""Aufruf: python -m pipeline {fetch|schaetzung|aenderungen|dokumente|amtskopf|fetch-papers|fetch-organizations|fetch-besetzung|fetch-lite|fetch-meetings|fetch-plans|fetch-housenumbers|fetch-objects|fetch-texts|fetch-streets|gazetteer|build|export|check|verify|package|seo|baustellen|anliegen|anliegen-seite|kandidaten|baustellen-seite|kurzfassungen|stufe-c|soll|kontext-ausschnitte|wahlen-rohdaten|wahlen-ausschnitt|haushalt-wuppertal|haushalt-ausschnitt|haushalt-pruefbogen|haushalt-ebenen|haushalt-pruefbogen-ebenen|haushalt-ist2024|haushalt-investitionen|haushalt-pruefbogen-erweiterung|haushalt-ist2024-investitionen|haushalt-pruefbogen-erweiterung-finanz|haushalt-ertragsarten|haushalt-pruefbogen-ertragsarten|fetch-haltestellen|kontext|kultur-stichprobe|verkehr-stichprobe|themen-stichprobe|schule-stichprobe|wohnen-stichprobe|klima-stichprobe|kinder-stichprobe|soziales-stichprobe|sicherheit-stichprobe|wirtschaft-stichprobe|digital-stichprobe|all}"""
 import sys
 
 # Schalter und ersetzte Bonner Schritte aus ratsatlas-koeln @d609111 (pipeline/__main__.py), auf Wuppertal umgestellt.
@@ -6,6 +6,7 @@ import sys
 # (Bonner Quelle bzw. später Phase) oder Zusatzthema in config.ZUSATZTHEMEN aus. Nicht übernommen: geo-koeln,
 # bplan-koeln, ebenen, ebenen-laden, verify-bonn (Kölner Module bzw. Bonner Verifikation; Inventur Phase 0, Abschnitt 4).
 from . import aenderungen, amtskopf, anliegen, dokumente, paket, verifikation, baustellen, besetzung, build, check, config, dossier, export, kandidaten, kontext, haushaltsplan, haushalt_wuppertal, kurzfassung, seo, sessionnet, soll, wahlen
+from . import themenseiten
 from .themenseiten import digital, kinder, klima, kultur, schule, sicherheit, soziales, verkehr_wuppertal, wirtschaft, wohnen
 
 
@@ -72,6 +73,8 @@ STEPS = {
     "kontext": kontext.write,  # Kontextdaten je Ortsteil (nach export)
     "kultur-stichprobe": lambda: dossier.stichprobe(kultur.THEMA),  # einmalig: Prüfbogen zur Themenseite (nach export)
     "verkehr-stichprobe": lambda: dossier.stichprobe(verkehr_wuppertal.THEMA),  # einmalig: Prüfbogen (Wuppertal, 30.11.2026)
+    # Wuppertal (01.12.2026): Prüfbögen aller noch nicht freigegebenen Themenseiten (aus der Datenbank, einmalig je Seite)
+    "themen-stichprobe": lambda: [dossier.stichprobe(t) for t in themenseiten.ENTWUERFE],
     "schule-stichprobe": lambda: dossier.stichprobe(schule.THEMA),  # einmalig: Prüfbogen (Entwurf, aus der Datenbank)
     "wohnen-stichprobe": lambda: dossier.stichprobe(wohnen.THEMA),  # einmalig: Prüfbogen (Entwurf, aus der Datenbank)
     "klima-stichprobe": lambda: dossier.stichprobe(klima.THEMA),  # einmalig: Prüfbogen (Entwurf, aus der Datenbank)

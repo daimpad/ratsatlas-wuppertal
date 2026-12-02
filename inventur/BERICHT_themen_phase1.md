@@ -87,3 +87,75 @@ Wirkung (lokaler Lauf vom 30.11.2026, 8.669 Vorlagen, `inventur/themen_messung.t
 Die Korrekturen sind an derselben Stichprobe entwickelt; eine neue, unabhängige Stichprobe steht aus.
 
 Freigeschaltet in `pages.yml`: `RATSATLAS_THEMEN_WUPPERTAL`, `RATSATLAS_FRAKTIONEN_WUPPERTAL` und das Zusatzthema `themenseiten` (Kachel „Verkehr und Mobilität“ im Menü „Themen“).
+
+## Schritt 3: neun weitere Themenseiten (01.12.2026)
+
+Auftrag des Auftraggebers: „Bau nun die anderen Themenseiten“. Ausgewählt wurden alle neun, mit Freigabe je Seite nach der Prüfung, mit Haushalt je Thema und mit den vorgeschlagenen Strängen.
+
+- **Gerüst** (`pipeline/themenseiten/wuppertal.py`): wie die Verkehrsseite.
+  - Vorlagen seit 01.11.2025 im Vordergrund, die der Wahlperiode 2020–2025 je Strang eingeklappt.
+  - Strang „Weitere“ nach Stadtbezirk; eigene Bahn für die Fachausschüsse des Themas.
+  - Gemeinsame Ausschlüsse für Formalia (Besetzung, Verpflichtung, Abberufung und Bestellung, Wahl von Vertretungen, sachkundige Bürgerinnen und Bürger, Delegierte und Prüfer).
+- **Herkunft der Stränge:** aus den Bonner Seiten abgeleitet, ohne Bonner Namen und mit Wuppertaler Ämtern, Ausschüssen und Begriffen. Die Seite „Beteiligung, Integration und Internationales“ ist neu.
+- **Haushalt je Thema** (`dossier.haushalt_wuppertal`): ordentliche Aufwendungen (Zeile 17) der Produktbereiche aus dem Haushaltsplan 2026/2027, Band 1 – Ergebnis 2024, Ansatz 2026 und 2027, je mit Seite, Link auf die Haushaltsseite. Zuordnung:
+  - Verkehr 54, Bauen 51 und 52, Umwelt 53, 55 und 56, Schule 21, Kinder 36;
+  - Soziales 31 und 41, Kultur 25 und 42, Wirtschaft 57 und 61, Sicherheit 12;
+  - Beteiligung: keiner.
+- **Freigabe je Seite:** `RATSATLAS_THEMENSEITEN` (`config.THEMENSEITEN`, Vorgabe „verkehr“). Nicht freigegebene Seiten sind Entwürfe; für sie erzeugt `python -m pipeline themen-stichprobe` nur den Prüfbogen.
+
+### Prüfung von Hand (Vorschläge von Claude, übernommen vom Auftraggeber)
+
+Prüfbögen: `inventur/themen_<thema>_pruefbogen.tsv` (je Strang bis zu 5 Vorlagen, Gegenprobe 6; Startwert 20261201).
+
+| Seite | passend | teilweise | unpassend | Gegenprobe fehlend |
+|---|---|---|---|---|
+| Bauen und Stadtentwicklung | 20 | 5 | 3 | 2 von 6 |
+| Umwelt, Grün und Klima | 17 | 7 | 1 | 4 von 6 |
+| Schule und Bildung | 13 | 2 | 5 | 0 von 2 |
+| Kinder, Jugend und Familie | 14 | 10 | 1 | 0 von 6 |
+| Soziales, Wohnen und Gesundheit | 23 | 4 | 2 | 1 von 6 |
+| Kultur und Sport | 17 | 5 | 3 | 4 von 6 |
+| Wirtschaft und Finanzen | 8 | 13 | 3 (1 nicht prüfbar) | 5 von 6 |
+| Sicherheit und Ordnung | 11 | 6 | 0 | 1 von 6 |
+| Beteiligung, Integration und Internationales | 12 | 7 | 5 | 0 von 6 |
+
+### Korrekturen (Auswahl des Auftraggebers)
+
+- **Fehlende Stichwörter** (`topics.py`): Wohnraum, Zweckentfremdung, Mietspiegel, Trinkwasserbrunnen, „begrünt“, Hitze, Bühnen, Orchester, Bäder, Sport auch in Zusammensetzungen (Feriensport), Grundstück, Gewerbeflächen, Arbeitsmarkt, Sparkasse, Feuerwerk, Sprachförderung, Ausländerbehörde, Sozialdienst.
+- **Formalia:** Diese Vorlagen erhalten kein Thema über das Gremium und erscheinen auf keiner Themenseite. Dazu zählen Verpflichtung, Abberufung, Neubesetzung, Wahl von Vertretungen, sachkundige Bürgerinnen und Bürger, Delegierte und Prüfer sowie „Bildung des …beirates“. Entlastungen bleiben.
+- **Fehltreffer:**
+  - die Straße „Katernberger Schulweg“;
+  - „Bildung des …“;
+  - „temporär“ als Tempo;
+  - „Rhein-Ruhr-Wupper“ als Gewässer;
+  - „Internationaler Tag …“ als Städtepartnerschaft;
+  - barrierefreie Bushaltestellen und Kreuzungen bei Soziales.
+- **Reihenfolge der Stränge:** Bei Wirtschaft stehen die Gesellschaften vor Haushalt und Finanzen (Jahresabschlüsse, Sparkasse, Anteile), „Gründung“ zählt nur als Existenzgründung. Bei Schule stehen Schulplätze und Ganztag vor dem Schulbau, bei Umwelt Grün vor der Klimaanpassung.
+- **Querschnittsvorlagen:** Berät eine Vorlage in mindestens 4 Fachausschüssen mit Thema, vergibt das Gremium kein Thema (z. B. Haushaltssicherungskonzept). Amt und Stichwort bleiben.
+- **Städtepartnerschaften und Europa:** nach den Korrekturen nur noch 1 Vorlage ab 2020, kein eigener Strang mehr; diese Vorlagen stehen unter „Weitere“.
+- **Kinder:** Der Strang „Beteiligung von Kindern und Jugendlichen“ (3 Vorlagen ab 2020) ist Teil von „Jugendarbeit, Jugendförderung und Beteiligung“.
+
+### Umfang nach den Korrekturen
+
+Vorlagen seit 01.11.2025, in Klammern Wahlperiode 2020–2025:
+
+| Seite | Stränge |
+|---|---|
+| Bauen und Stadtentwicklung | Bebauungspläne und Flächennutzungsplan 48 (266) · Stadtentwicklung und Großprojekte 28 (175) · Wohnraum 14 (78) · Denkmalschutz 3 (32) · Städtische Gebäude 48 (184) · Weitere 113 (519) |
+| Umwelt, Grün und Klima | Klimaschutz und Energie 5 (50) · Bäume, Grün und Natur 38 (108) · Klimaanpassung, Hochwasser und Gewässer 18 (64) · Abfall und Sauberkeit 7 (54) · Weitere 74 (345) |
+| Schule und Bildung | Schulweg und Verkehr an Schulen 7 (50) · Schulplätze und Ganztag 24 (72) · Schulbau und Sanierung 13 (69) · Weitere 62 (250) |
+| Kinder, Jugend und Familie | Kitas und Kindertagespflege 14 (92) · Spielplätze und Freiflächen 17 (53) · Jugendarbeit, Jugendförderung und Beteiligung 5 (24) · Familie, Kinderschutz und Hilfen 24 (102) · Weitere 37 (157) |
+| Soziales, Wohnen und Gesundheit | Geflüchtete und Unterbringung 4 (25) · Armut, soziale Leistungen und Wohnungslosigkeit 14 (42) · Senioren, Pflege und Inklusion 39 (217) · Gesundheit und Sucht 10 (41) · Gleichstellung und Antidiskriminierung 9 (15) · Weitere 93 (300) |
+| Kultur und Sport | Bühnen, Orchester und Tanz 14 (74) · Museen, Bibliotheken und Zoo 6 (64) · Sport und Bäder 37 (132) · Kulturförderung und Veranstaltungen 27 (108) · Weitere 21 (107) |
+| Wirtschaft und Finanzen | Städtische Gesellschaften und Eigenbetriebe 100 (509) · Haushalt und Finanzen 107 (448) · Wirtschaftsförderung und Gewerbe 9 (81) · Liegenschaften 12 (50) · Weitere 36 (378) |
+| Sicherheit und Ordnung | Feuerwehr und Rettungsdienst 15 (71) · Bevölkerungsschutz und Krisenvorsorge 1 (21) · Ordnung im öffentlichen Raum 32 (35) · Märkte und Veranstaltungen 1 (26) · Weitere 42 (215) |
+| Beteiligung, Integration und Internationales | Bürgeranträge und Anregungen (§ 24 GO NRW) 40 (376) · Bürgerbeteiligung und Beiräte 6 (32) · Integration und Zuwanderung 22 (115) · Weitere 18 (125) |
+
+Schwach besetzt bleiben Denkmalschutz, Klimaschutz, Bevölkerungsschutz sowie Märkte und Veranstaltungen. In der Wahlperiode 2020–2025 haben sie jeweils über 20 Vorlagen und bleiben deshalb als Stränge.
+
+### Freigabe und Grenzen
+
+Freigegeben sind alle neun Seiten (Auswahl des Auftraggebers, ohne zweite Prüfrunde); in `pages.yml` steht `RATSATLAS_THEMENSEITEN` mit allen zehn Schlüsseln. Die Korrekturen sind an denselben Stichproben entwickelt; bei Wirtschaft und Beteiligung waren die Teiltreffer zahlreich. Eine neue, unabhängige Stichprobe für alle zehn Seiten steht aus.
+
+Probebau mit den lokalen Daten: alle zehn Seiten und die Übersicht `thema/` gebaut; axe (WCAG 2.1 A und AA) ohne Befund bei 1440 und 390 px auf der Übersicht und sechs Themenseiten.
+

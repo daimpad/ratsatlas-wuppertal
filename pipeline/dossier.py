@@ -130,6 +130,8 @@ class Thema:
     farben: tuple = ("#6d28d9", "#7c3aed", "#a78bfa")  # Übersicht thema/: Schrift, Verlauf von, Verlauf bis
     symbol: str = ""          # Übersicht thema/: Linien-Symbol (SVG-Inhalt, viewBox 0 0 24 24)
     produktbereich: str = None  # Haushalt: Produktbereich mit Ist und Plan (Entscheidung 27.10.2026: je Thema einer)
+    # Wuppertal: Produktbereiche des Haushaltsplans 2026/2027 (data/haushalt/produktbereiche.tsv), Entscheidung 01.12.2026
+    haushalt_pb: tuple = ()
     # Kasten „Wer berät mit“: Besetzung des Fachausschusses (Fraktion abgeleitet); ein Name oder ein Tupel von Namen
     fachausschuss: object = None
     # frühere Vorlagen (ab diesem Tag bis vor `seit`) je Strang eingeklappt; None: keine (Bonn)
@@ -520,6 +522,54 @@ def _haushalt(d, root=""):
 """
 
 
+HAUSHALT_SPALTEN = ("Ergebnis 2024", "Ansatz 2026", "Ansatz 2027")
+
+
+def haushalt_wuppertal(t):
+    """Ordentliche Aufwendungen (Zeile 17 des Teilergebnisplans) der Produktbereiche eines Themas aus dem Haushaltsplan
+    2026/2027, Band 1 (data/haushalt/produktbereiche.tsv, pipeline/haushalt_wuppertal.py), je Spalte mit Seite.
+    None ohne Produktbereiche, ohne Zusatzthema „haushalt“ oder ohne Daten (Entscheidung 01.12.2026)."""
+    if not t.haushalt_pb or not config.ZUSATZTHEMEN.get("haushalt"):
+        return None
+    pfad = config.ROOT / "data" / "haushalt" / "produktbereiche.tsv"
+    if not pfad.exists():
+        return None
+    with pfad.open(encoding="utf-8", newline="") as f:
+        zeilen = [z for z in csv.DictReader(f, delimiter="\t") if z["zeile"] == "17" and z["produktbereich"] in t.haushalt_pb
+                  and z["spalte"] in HAUSHALT_SPALTEN]
+    out = []
+    for pb in t.haushalt_pb:
+        werte = {z["spalte"]: z for z in zeilen if z["produktbereich"] == pb}
+        if not werte:
+            continue
+        name = next(iter(werte.values()))["name"]
+        out.append({"pb": pb, "name": name,
+                    "werte": {sp: {"betrag": abs(int(werte[sp]["betrag_eur"])), "seite": int(werte[sp]["seite"])}
+                              for sp in HAUSHALT_SPALTEN if sp in werte}})
+    return out or None
+
+
+def _haushalt_wuppertal(t, root):
+    h = haushalt_wuppertal(t)
+    if not h:
+        return ""
+    zelle = lambda w: f'{_mio(w["betrag"])} <small>(S. {w["seite"]})</small>' if w else "–"
+    rows = "\n".join(
+        f'        <tr><th scope="row"><a href="{root}haushalt/#pb-{escape(p["pb"])}">{escape(p["pb"])} {escape(p["name"])}</a>'
+        f'</th>' + "".join(f"<td>{zelle(p['werte'].get(sp))}</td>" for sp in HAUSHALT_SPALTEN) + "</tr>" for p in h)
+    kopf = "".join(f'<th scope="col">{sp}</th>' for sp in HAUSHALT_SPALTEN)
+    return f"""    <h2 id="haushalt-produktbereich">Haushalt im Produktbereich</h2>
+    <p>Ordentliche Aufwendungen (Zeile 17 des Teilergebnisplans) in Mio. € ohne Preisbereinigung. Ergebnis heißt tatsächlich angefallen, Ansatz heißt geplant.</p>
+    <table class="haushalt">
+      <thead><tr><th scope="col">Produktbereich</th>{kopf}</tr></thead>
+      <tbody>
+{rows}
+      </tbody>
+    </table>
+    <p class="meta">Quelle: Stadt Wuppertal, Haushaltsplan 2026/2027, Band 1 (Seite je Wert); Lizenz des Dokuments offen. Der Produktbereich deckt sich nicht genau mit dem Thema dieser Seite. Zu einzelnen Vorlagen nennt die Seite keine Beträge. Alle Produktbereiche: <a href="{root}haushalt/">Haushalt auf einen Blick</a>.</p>
+"""
+
+
 def _haushalt_link(root):
     """Wuppertal: ohne Bonner Haushaltszeilen nur ein Link auf die Haushaltsseite, wenn das Zusatzthema an ist."""
     if not config.ZUSATZTHEMEN.get("haushalt"):
@@ -598,7 +648,9 @@ def body(t, d, root):
 """ + tabelle)
     inhalt = " · ".join(f'<a href="#{s["key"]}">{escape(s["titel"])}</a>' for s in d["straenge"])
     h, a = d.get("haushalt_betraege"), d.get("fachausschuss") or d.get("fachausschuesse")
+    hw = None if h else haushalt_wuppertal(t)
     ziele = ([("haushalt-produktbereich", f'Haushalt (Produktbereich {escape(h["produktbereich"])})')] if h else []) \
+        + ([("haushalt-produktbereich", "Haushalt")] if hw else []) \
         + ([("fachausschuss", "Wer berät mit")] if a else []) \
         + [("sitzungen", "Nächste Sitzungen"), ("mitwirken", "Mitwirken"), ("vorlagen", "Vorlagen nach Strang")]
     sprung = " · ".join(f'<a href="#{k}">{x}</a>' for k, x in ziele)
@@ -617,7 +669,7 @@ def body(t, d, root):
     <p class="meta">Die Seite beschreibt Verfahren; sie bewertet keine Entscheidungen. Maßgeblich sind die Originale im Ratsinformationssystem.</p>
     <nav class="thema-sprung" aria-label="Auf dieser Seite"><span>Auf dieser Seite:</span> {sprung}</nav>
 {prozessbild.abschnitt(t, d, root)}
-{_schritte(t, d, root)}{_haushalt(d, root) or _haushalt_link(root)}{vergleich}{_ausschuss(d, root)}    <h2 id="sitzungen">Nächste Sitzungen</h2>
+{_schritte(t, d, root)}{_haushalt(d, root) or _haushalt_wuppertal(t, root) or _haushalt_link(root)}{vergleich}{_ausschuss(d, root)}    <h2 id="sitzungen">Nächste Sitzungen</h2>
     <p>Sitzungen sind in der Regel öffentlich. Die Tagesordnung erscheint etwa zwei Wochen vorher.{" Die Frist (" + str(FRIST_TAGE) + " Tage vorher, GeschO §§ 26, 27) ist berechnet." if FRIST_TAGE else " " + TERMINE_LUECKE + f' Alle Termine im <a href="{RIS}">Ratsinformationssystem der Stadt</a>.'}</p>
     <ul>
 {sitzungen}

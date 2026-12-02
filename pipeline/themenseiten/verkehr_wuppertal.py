@@ -12,11 +12,12 @@ import re
 from datetime import date
 
 from ..dossier import Regel, Thema, Zustaendig
+from .wuppertal import FORMALIA
 
 # Grünpflege, Abwasser und Abfall gehören nicht zum Thema (Bonner Prüfung 26.10.2026, übernommen)
 # Wuppertal (30.11.2026): Formalia der Ausschüsse (Schriftführung, Besetzung, Sitzungstermine) gehören nicht zum Thema
 AUSSCHLUSS = re.compile(r"Verkehrsgrün|Straßenbegleitgrün|Landschaftsgärtnerische Pflege|Abwasser|Altglas|"
-                        r"Glascontainer|Abfall|Müll|Schriftführ|Sitzungstermin|Besetzung (?:des|der|von) ", re.I)
+                        r"Glascontainer|Abfall|Müll|" + FORMALIA, re.I)   # Formalia wie die übrigen Seiten (01.12.2026)
 BUS_BAHN = re.compile(r"Schwebebahn|ÖPNV|ÖSPV|Nahverkehr|\bNVP\b|\bBus(?!iness)|Busse|Haltestelle|Seilbahn|S-Bahn|"
                       r"Regionalbahn|Bahnhof|Schienen|Fahrplan|\bTakt|\bLinie|Ticket|Rufbus|On-Demand|\bWSW\b", re.I)
 # wie Bonn: Parken vor Bus und Bahn und vor Rad und Fuß, aber nicht Fahrradparken und nicht Fahrradstellplätze
@@ -126,6 +127,7 @@ THEMA = Thema(
     kandidat=re.compile(r"Verkehr|Mobilität|Straße|Radweg|Fahrrad|Gehweg|\bBus|Bahn|Haltestelle|Parken|Parkpl|Ampel|"
                         r"Kreuzung|Tempo|Brücke|Trasse", re.I),
     farben=("#1d4ed8", "#2563eb", "#0891b2"),
+    haushalt_pb=("54",),   # Verkehrsflächen und -anlagen, ÖPNV (Haushalt je Thema, Entscheidung 01.12.2026)
     symbol='<circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/>'
            '<path d="M5.5 17 9.5 9h6l3 8M9.5 9l3 8h-7M13.5 6H17"/>',
 )

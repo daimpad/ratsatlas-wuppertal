@@ -103,15 +103,39 @@ KEYWORDS_WUPPERTAL = {
                r"|schwebebahn|nordbahntrasse|bahntrasse|seilbahn|radabstell|abstellanlage|fahrplan|markierung|autofrei|"
                r"autobahn|p\+r\b|park ?(?:and|&|\+) ?ride|\w*trasse\b|radfreigabe|bürgersteig|gehsteig|schulweg|"
                r"fußgängerbrücke|parkregelung|parkverbot|bewohnerpark",
-    "bauen": KEYWORDS["bauen"] + r"|döppersberg|bundesgartenschau|\bbuga\b",
-    "kultur": KEYWORDS["kultur"] + r"|pina bausch|veranstaltung",
-    "wirtschaft": KEYWORDS["wirtschaft"] + r"|\bgfg\b|schlüsselzuweisung",
-    "soziales": KEYWORDS["soziales"] + r"|inklusion",
-    "sicherheit": KEYWORDS["sicherheit"] + r"|löschwasser|hydrant",
+    "bauen": KEYWORDS["bauen"] + r"|döppersberg|bundesgartenschau|\bbuga\b|wohnraum|zweckentfremd|mietspiegel|"
+                                 r"quartiersmittelpunkt|flaniermeile",
+    "umwelt": KEYWORDS["umwelt"] + r"|trinkwasserbrunnen|trinkbrunnen|begrün|hitze|starkregen|entsiegel",
+    "kultur": KEYWORDS["kultur"] + r"|pina bausch|veranstaltung|bühnen|orchester|konzert|bäder|freibäd|hallenbäd|"
+                                   r"(?<!tran)sport",
+    "wirtschaft": KEYWORDS["wirtschaft"] + r"|\bgfg\b|schlüsselzuweisung|grundstück|liegenschaft|gewerbefläche|"
+                                           r"gewerbegebiet|arbeitsmarkt|sparkasse",
+    "soziales": KEYWORDS["soziales"] + r"|inklusion|sozialdienst",
+    "sicherheit": KEYWORDS["sicherheit"] + r"|löschwasser|hydrant|feuerwerk|verbotszone",
+    "beteiligung": KEYWORDS["beteiligung"].replace("internationa", r"internationa(?!le[rn]? (?:tag|frauentag|gedenktag))")
+                   + r"|sprachförder|sprachkurs|ausländerbehörde",
 }
+# Fehltreffer nach der Prüfung der neun weiteren Themenseiten (01.12.2026): die Straße „Katernberger Schulweg“, „Bildung
+# des Planungsbeirates“ (Bildung als Einrichtung eines Gremiums)
+for _k in ("verkehr", "bildung"):
+    KEYWORDS_WUPPERTAL[_k] = KEYWORDS_WUPPERTAL.get(_k, KEYWORDS[_k]).replace("schulweg", "(?<!katernberger )schulweg")
+KEYWORDS_WUPPERTAL["bildung"] = KEYWORDS_WUPPERTAL["bildung"].replace(
+    "|bildung", r"|bildung(?! (?:des|der|eines|einer|von) )")
 # Fehltreffer (Prüfung 01.12.2026), nur mit WUPPERTAL:
 # - Formalia der Gremien (Schriftführung, Besetzung, Sitzungstermine): kein Thema über das beratende Gremium
-FORMALIA = re.compile(r"schriftführ|sitzungstermin|sitzungskalender|besetzung (?:des|der|von) ")
+# (erweitert nach der Prüfung der neun weiteren Themenseiten, 01.12.2026: Verpflichtung, Abberufung und Bestellung,
+# Neubesetzung, Wahl von Vertretungen, sachkundige Bürgerinnen und Bürger, Delegierte und Prüfer, „Bildung des …beirates“)
+FORMALIA = re.compile(r"schriftführ|sitzungstermin|sitzungskalender|besetzung (?:des|der|von) |(?:neu|nach)besetzung|"
+                      r"gremienbesetzung|besetzung (?:beirat|ausschuss)|verpflichtung (?:von|der) mitglied|abberufung|"
+                      r"wahl (?:einer|eines|eine/|des/der)|sachkundige|(?:be)?nn?ennung (?:eine[sr]|von|der|des) (?:stv\.? )?"
+                      r"(?:sachkundig|stellvertret|vertret|mitglied)|bestellung (?:der|von|des|eines|einer) (?:delegierten|"
+                      r"vertreter|wirtschaftsprüfer|abschlussprüfer|mitglied)|bildung (?:des|der|eines|einer) \w*(?:beirat|"
+                      r"ausschuss|kommission)")
+# Querschnittsvorlagen (Entscheidung 01.12.2026): berät eine Vorlage in mindestens so vielen Fachausschüssen (mit
+# Thema), vergibt das Gremium kein Thema (z. B. Haushaltssicherungskonzept); Amt und Stichwort bleiben
+QUERSCHNITT_AUSSCHUESSE = 4
+# Barrierefreiheit an Haltestellen, Kreuzungen und Bordsteinen gehört zu Verkehr, nicht zu Soziales (Prüfung 01.12.2026)
+BARRIEREFREI_VERKEHR = re.compile(r"haltestelle|kreuzung|bordstein|querung|ampel|gehweg")
 # - Wörter, die nur einen Ort benennen („am Wilhelm-Dörpfeld-Gymnasium“, „im Bereich von Ampelkreuzungen“): zählen
 #   nicht als Stichwort, wenn das ganze Wort (auch zusammengesetzt) hinter einer Ortsangabe steht
 ORTSWORT = re.compile(r"gymnasium|ampel|kreuzung")
@@ -155,6 +179,8 @@ def _nur_ort(title, m, thema):
     Titel eines Bebauungs- oder Flächennutzungsplans (Prüfung 01.12.2026)."""
     if thema == "verkehr" and PLAN.search(title):
         return True
+    if thema == "soziales" and m.group(0).startswith("barriere") and BARRIEREFREI_VERKEHR.search(title):
+        return True
     anfang = max(title.rfind(" ", 0, m.start()) + 1, 0)          # Anfang des ganzen Worts („ampelkreuzungen“)
     ende = title.find(" ", m.end())
     wort = title[anfang:None if ende < 0 else ende]
@@ -171,10 +197,11 @@ def themes(p):
             hints.append((t, "amt", r["name"] if unit else r["label"], "mittel"))
     title = (p["name"] or "").lower()
     formalie = WUPPERTAL and FORMALIA.search(title)
-    for s in p["process"]:
-        t = _gremium_theme(s.get("gremium"))
-        if t and not formalie:
-            hints.append((t, "gremium", s["gremium"], "mittel"))
+    gremien = {s.get("gremium"): _gremium_theme(s.get("gremium")) for s in p["process"]}
+    querschnitt = WUPPERTAL and sum(1 for t in gremien.values() if t) >= QUERSCHNITT_AUSSCHUESSE
+    for g, t in gremien.items():
+        if t and not formalie and not querschnitt:
+            hints.append((t, "gremium", g, "mittel"))
     for t, rx in (KEYWORD_RX_WUPPERTAL if WUPPERTAL else KEYWORD_RX).items():
         m = next((m for m in rx.finditer(title) if not (WUPPERTAL and _nur_ort(title, m, t))), None)
         if m:
