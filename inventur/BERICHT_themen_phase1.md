@@ -203,4 +203,22 @@ Keine der als passend oder richtig ausgelassen beurteilten Vorlagen der zweiten 
 - Stadttauben am Döppersberg;
 - „Gesund aufwachsen“ über den Umweltausschuss.
 
-Eine dritte Stichprobe ist nicht vorgesehen; die Präzision nach den Korrekturen ist nicht gemessen.
+Die Präzision nach den Korrekturen war damit nicht gemessen.
+
+## Dritte Stichprobe zur Prüfung von Hand (05.12.2026)
+
+Auswahl des Auftraggebers (05.12.2026): eine dritte Stichprobe misst den Stand nach den Korrekturen vom 02.12.2026;
+anders als in den ersten beiden Runden urteilt der Auftraggeber selbst, die Vorschläge von Claude stehen in eigenen
+Spalten.
+
+- Ziehung `explore/themen_stichprobe_drei.py`, Startwert 20261205, ohne Netz aus der lokalen Datenbank (neu gebaut am
+  05.12.2026, Abrufstand 01.12.2026, 8.669 Vorlagen); ausgenommen alle 564 Vorlagen früherer Prüfbögen.
+- Je Seite 10 zugeordnete Vorlagen, einfach zufällig über alle Stränge (Anteile wie auf der Seite, nicht je Strang
+  geschichtet), dazu bis zu 2 nicht zugeordnete Vorlagen mit passenden Wörtern im Titel (Gegenprobe, eine je
+  Verfahren); keine Vorlage doppelt. Ergebnis: 100 Zuordnungen und 11 Gegenproben (bei Umwelt, Bildung, Kinder und
+  Kultur blieb nach dem Ausschluss keine Gegenprobe übrig).
+- Prüfbogen `inventur/themen_pruefbogen_3.tsv`. Vorschläge von Claude (noch kein Urteil): 74 passend, 16 teilweise,
+  8 unpassend, 2 nicht prüfbar; Gegenprobe 11 richtig ausgelassen.
+
+Die Präzision wird erst aus den Urteilen des Auftraggebers berechnet (mit 95-%-Intervall, Vergleich mit dem
+02.12.2026); Korrekturen folgen nur nach Freigabe.
