@@ -14,8 +14,8 @@
 # Variable löschen, sonst jede Nacht ein Vollabruf.
 # Ohne Abruf (Push auf main, Knopfdruck ohne „abruf“) baut der Lauf aus dem letzten Stand im Zwischenspeicher; gibt es
 # keinen vollständigen Abruf, entsteht die Gebietskarte ohne Ratsdaten wie bisher.
-# Vorschau (RATSATLAS_VORSCHAU = „ja“, Entscheidung 17.11.2026): Ratsdaten auf der Hauptadresse, nicht indexiert
-# (noindex, X-Robots-Tag, robots.txt ohne Sitemap) und mit Hinweis im Startfenster; Zusatzthema „haushalt“ an.
+# Indexiert seit 05.12.2026 (Entscheidung des Auftraggebers): ohne RATSATLAS_VORSCHAU, also ohne noindex und
+# X-Robots-Tag, mit Sitemaps; die Vorschau (config.VORSCHAU, 17.11.2026) bleibt als Schalter erhalten.
 # Volltexte liegen nicht in Actions: Orte aus Volltexten kommen aus data/volltext/orte_volltext.json (abgeleitet, ohne
 # Text; lokal aus dem Dokumentabruf erzeugt). Kein Dokumentabruf in diesem Workflow.
 # Drei Jobs, nur auf main: bauen (Leserecht; Abruf, Aufbereitung, Seite), deploy (Schreibrecht, führt weder pip noch
@@ -141,7 +141,6 @@ jobs:
         if: steps.daten.outputs.da == 'ja'
         env:
           RATSATLAS_ZUSATZTHEMEN: "haushalt,themenseiten"
-          RATSATLAS_VORSCHAU: "ja"
         run: |
           python -m pipeline amtskopf
           python -m pipeline build
@@ -216,7 +215,6 @@ jobs:
           RATSATLAS_GEBIETSKARTE: "ja"
           # mit Ratsdaten: Vorschau für die Stadt, nicht indexiert, mit Haushalt (Entscheidung 17.11.2026) und
           # Themenseite Verkehr und Mobilität (nach der Prüfung, Entscheidung 01.12.2026)
-          RATSATLAS_VORSCHAU: "ja"
           RATSATLAS_ZUSATZTHEMEN: "haushalt,themenseiten"
         run: python tools/seite_bauen.py _site
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2

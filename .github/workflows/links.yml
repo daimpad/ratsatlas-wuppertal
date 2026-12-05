@@ -5,7 +5,7 @@
 # die Kachelserver von OpenStreetMap und mailto:. Ergebnis als TSV im Artefakt „links“. Monatlich tagsüber, nicht im
 # nächtlichen Zeitfenster der OParl-Messungen (23–1 Uhr); keine Secrets, nur Leserecht.
 # Mit Ratsdaten (Phase 6, 23.11.2026): liest den letzten Abrufstand aus dem Zwischenspeicher von pages.yml (nur lesen,
-# kein Abruf) und baut die Seite wie dort (Vorschau, Haushalt), damit auch Vorgangs- und Gebietsseiten geprüft werden.
+# kein Abruf) und baut die Seite wie dort (Haushalt), damit auch Vorgangs- und Gebietsseiten geprüft werden.
 name: Linkprüfung
 
 on:
@@ -49,7 +49,6 @@ jobs:
       - name: Aufbereiten (ohne Abruf)
         env:
           RATSATLAS_ZUSATZTHEMEN: "haushalt"
-          RATSATLAS_VORSCHAU: "ja"
         run: |
           if [ -s data/raw/papers.jsonl ]; then
             python -m pipeline amtskopf
@@ -62,7 +61,6 @@ jobs:
         env:
           RATSATLAS_GEBIETSKARTE: "ja"
           RATSATLAS_ZUSATZTHEMEN: "haushalt"
-          RATSATLAS_VORSCHAU: "ja"
         run: python tools/seite_bauen.py _site
       - name: Links prüfen
         run: python tools/links_pruefen.py _site --extern --aus links.tsv
