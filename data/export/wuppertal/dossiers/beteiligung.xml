@@ -1,0 +1,711 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/thema/beteiligung</id>
+<title>Ratsatlas Wuppertal – Beteiligung, Integration und Internationales</title>
+<subtitle>Neue Vorlagen und Beratungsergebnisse: Beteiligung, Integration und Internationales (Zuordnung abgeleitet)</subtitle>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/dossiers/beteiligung.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/thema/beteiligung-integration-und-internationales/"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36519#beratung-2026-12-02-BV%20Elberfeld</id>
+<title>BV Elberfeld: „ungeändert beschlossen“ – VO/1304/26 Bürgerantrag gemäß § 24 GO NRW - Einbahnstraßenfreigabe der unechten Einbahnstraße Lederstraße für den Radverkehr</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nordstadt#VO/1304/26"/>
+<summary>Entscheidung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36019#beratung-2026-12-02-BV%20Elberfeld</id>
+<title>BV Elberfeld: „vertagen“ – VO/0835/26 Bürgerantrag gemäß § 24 GO NRW, Tempo 30 Augustastraße</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:grifflenberg#VO/0835/26"/>
+<summary>Entscheidung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36721#beratung-2026-12-01-BV%20Barmen</id>
+<title>BV Barmen: „Entgegennahme ohne Beschluss“ – VO/1483/26 Bericht zum Jugendbudget Barmen</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:barmen#VO/1483/26"/>
+<summary>Entgegennahme o. B. am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36622#beratung-2026-12-01-BV%20Barmen</id>
+<title>BV Barmen: „in der Sache erledigt“ – VO/1394/26 Antrag gem. § 24 GO NRW - Haltverbote Helgoländer Straße</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:kothen#VO/1394/26"/>
+<summary>Entscheidung am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36552#beratung-2026-12-01-BV%20Barmen</id>
+<title>BV Barmen: „geändert beschlossen“ – VO/1334/26 Bürgerantrag gem. § 24 GO NRW - Tempo 30 aus Gründen des Lärmschutzes auf der Uellendahler Straße zwischen Einmündung Dönberger Straße und Einmündung Hatzfelder Straße</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:uellendahl-west#VO/1334/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36022#beratung-2026-12-01-BV%20Ronsdorf</id>
+<title>BV Ronsdorf: „ungeändert beschlossen“ – VO/0837/26 Bürgerantrag gem. § 24 GO NRW - Tempo 30 Erbschlöer Straße [Hausnummer ausgelassen]</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:blombach-lohsiepen#VO/0837/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36742#vorlage</id>
+<title>Neue Vorlage VO/1503/26: Bürgerantrag gem. § 24 GO NRW - Verbesserung der Lesbarkeit von Fahrplänen an den</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1503/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36729#vorlage</id>
+<title>Neue Vorlage VO/1491/26: Antrag gemäß § 24 GO NRW - Strukturelle Zurückhaltung von Umweltinformationen durch die Untere Naturschutzbehörde</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1491/26"/>
+<summary>Beschlussvorlage · federführend: Geschäftsbereichsbüro 300 · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36627#beratung-2026-11-25-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „vertagen“ – VO/1398/26 Bürgerantrag gemäß § 24 GO NRW - Ausweisung der Wotanstr. als verkehrsberuhigter Bereich</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:zoo#VO/1398/26"/>
+<summary>Entscheidung am 2026-11-25; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36296#beratung-2026-11-25-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „geändert beschlossen“ – VO/1091/26 Bürgerantrag gemäß §24 GO NRW - Verkehrsführung am Nordbahntrassen-Zugang "Am Kalkofen"</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:varresbeck#VO/1091/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-25; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36721#vorlage</id>
+<title>Neue Vorlage VO/1483/26: Bericht zum Jugendbudget Barmen</title>
+<updated>2026-11-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:barmen#VO/1483/26"/>
+<summary>Bericht · federführend: Ressort 000 - Büro OB · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36691#vorlage</id>
+<title>Neue Vorlage VO/1455/26: Bericht Gastarbeiterdenkmal</title>
+<updated>2026-11-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1455/26"/>
+<summary>Bericht · federführend: 213 Zentrum für Stadtgeschichte und Industriekultur · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36677#vorlage</id>
+<title>Neue Vorlage VO/1442/26: Bürgerantrag gem. § 24 GO NRW - Linie 604 Verkürzung des Linienwegs-</title>
+<updated>2026-11-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1442/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36643#vorlage</id>
+<title>Neue Vorlage VO/1412/26: Antrag gemäß § 24 GO - Prüfung und Konzeption eines barriereärmeren Zoo-Zugangs im Bereich Sambatrasse vor BUGA 2031</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:zoo#VO/1412/26"/>
+<summary>Beschlussvorlage · federführend: Geschäftsbereichsbüro 300 · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36610#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1383/26 Unterstützung des internationalen Netzwerks „Cities for Life – Städte gegen die Todesstrafe“</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1383/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36387#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1177/26 Präsentation zur Organisationsuntersuchung der KGSt in der Ausländerbehörde</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1177/26"/>
+<summary>Entgegennahme o. B. am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36610#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1383/26 Unterstützung des internationalen Netzwerks „Cities for Life – Städte gegen die Todesstrafe“</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1383/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36387#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „Entgegennahme ohne Beschluss“ – VO/1177/26 Präsentation zur Organisationsuntersuchung der KGSt in der Ausländerbehörde</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1177/26"/>
+<summary>Entgegennahme o. B. am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36627#vorlage</id>
+<title>Neue Vorlage VO/1398/26: Bürgerantrag gemäß § 24 GO NRW - Ausweisung der Wotanstr. als verkehrsberuhigter Bereich</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:zoo#VO/1398/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36622#vorlage</id>
+<title>Neue Vorlage VO/1394/26: Antrag gem. § 24 GO NRW - Haltverbote Helgoländer Straße</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:kothen#VO/1394/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36509#beratung-2026-11-11-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1294/26 Vorstellung der Veranstaltungsreihe für Eltern in Migrant*innenselbstorganisationen  „Elternwissen gemeinsam Stärken“  – Präsentation</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1294/26"/>
+<summary>Entgegennahme o. B. am 2026-11-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36610#vorlage</id>
+<title>Neue Vorlage VO/1383/26: Unterstützung des internationalen Netzwerks „Cities for Life – Städte gegen die Todesstrafe“</title>
+<updated>2026-11-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1383/26"/>
+<summary>Antrag B90/Gr Rat · federführend: unbekannt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36609#vorlage</id>
+<title>Neue Vorlage VO/1382/26: Umsetzung der Handlungsempfehlungen im Bereich der Einbürgerung</title>
+<updated>2026-11-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1382/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36509#beratung-2026-11-05-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/1294/26 Vorstellung der Veranstaltungsreihe für Eltern in Migrant*innenselbstorganisationen  „Elternwissen gemeinsam Stärken“  – Präsentation</title>
+<updated>2026-11-05T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1294/26"/>
+<summary>Entgegennahme o. B. am 2026-11-05; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36508#beratung-2026-11-05-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/1293/26 „Die Umsetzung der staatlichen Sprachförderung in Wuppertal“  – Präsentation</title>
+<updated>2026-11-05T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1293/26"/>
+<summary>Entgegennahme o. B. am 2026-11-05; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36507#beratung-2026-11-05-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/1292/26 6. Fortschrittsbericht der Ausländerbehörde (ABH)</title>
+<updated>2026-11-05T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1292/26"/>
+<summary>Entgegennahme o. B. am 2026-11-05; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36563#vorlage</id>
+<title>Neue Vorlage VO/1345/26: Integreat-App - Präsentation</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1345/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36562#vorlage</id>
+<title>Neue Vorlage VO/1344/26: Bericht zur Umsetzung des Landesförderprogramms „Väterarbeit“ in Wuppertal</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1344/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36561#vorlage</id>
+<title>Neue Vorlage VO/1343/26: Kommunales Förderprogramm „Vielfältig engagiert“ - Auswertung 2026 und Perspektiven 2027 (evtl. mit Vorstellung eines Projektes durch Träger)</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1343/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36560#vorlage</id>
+<title>Neue Vorlage VO/1342/26: Beantwortung der Fragen der Fraktionen zur Organisationsuntersuchung in der Ausländerbehörde Wuppertal (Fragencluster 3)</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1342/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36469#beratung-2026-11-04-Ausschuss%20f%C3%BCr%20Schule%20und%20Bildung</id>
+<title>Ausschuss für Schule und Bildung: „Entgegennahme ohne Beschluss“ – VO/1255/26 Anregung gemäß § 24 GO NRW - OGS-Elternbeiträge bei Selbstständigen und kleinen Gewerbetreibenden</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1255/26"/>
+<summary>Entgegennahme o. B. am 2026-11-04; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36449#beratung-2026-11-04-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Gesundheit%2C%20Klima%2C%20Verbraucherschutz%20und%20Nachhaltigkeit</id>
+<title>Ausschuss für Umwelt, Gesundheit, Klima, Verbraucherschutz und Nachhaltigkeit: „geändert beschlossen“ – VO/1238/26 Antrag nach §24 GO NRW - Neophyten</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1238/26"/>
+<summary>Entscheidung am 2026-11-04; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36295#beratung-2026-11-04-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Gesundheit%2C%20Klima%2C%20Verbraucherschutz%20und%20Nachhaltigkeit</id>
+<title>Ausschuss für Umwelt, Gesundheit, Klima, Verbraucherschutz und Nachhaltigkeit: „ungeändert beschlossen“ – VO/1090/26 Bürgeranregung nach §24 GO - Energiekosten in Investitionen umlenken</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1090/26"/>
+<summary>Entscheidung am 2026-11-04; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36552#vorlage</id>
+<title>Neue Vorlage VO/1334/26: Bürgerantrag gem. § 24 GO NRW - Tempo 30 aus Gründen des Lärmschutzes auf der Uellendahler Straße zwischen Einmündung Dönberger Straße und Einmündung Hatzfelder Straße</title>
+<updated>2026-11-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:uellendahl-west#VO/1334/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35826#beratung-2026-11-03-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „ungeändert beschlossen“ – VO/0654/26 Bürgerantrag gemäß § 24 GO NRW - Tempo 30 Nützenberger Straße</title>
+<updated>2026-11-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nuetzenberg#VO/0654/26"/>
+<summary>Entscheidung am 2026-11-03; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36519#vorlage</id>
+<title>Neue Vorlage VO/1304/26: Bürgerantrag gemäß § 24 GO NRW - Einbahnstraßenfreigabe der unechten Einbahnstraße Lederstraße für den Radverkehr</title>
+<updated>2026-11-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nordstadt#VO/1304/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36540#vorlage</id>
+<title>Neue Vorlage VO/1325/26: Behördenübergreifende Kontrollen durch die GeKo in "Problemimmobilien" in Wuppertal - Große Anfrage der Fraktion Die Linke</title>
+<updated>2026-10-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1325/26"/>
+<summary>Große Anfrage die Linke · federführend: unbekannt · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36509#vorlage</id>
+<title>Neue Vorlage VO/1294/26: Vorstellung der Veranstaltungsreihe für Eltern in Migrant*innenselbstorganisationen  „Elternwissen gemeinsam Stärken“  – Präsentation</title>
+<updated>2026-10-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1294/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36508#vorlage</id>
+<title>Neue Vorlage VO/1293/26: „Die Umsetzung der staatlichen Sprachförderung in Wuppertal“  – Präsentation</title>
+<updated>2026-10-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1293/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36507#vorlage</id>
+<title>Neue Vorlage VO/1292/26: 6. Fortschrittsbericht der Ausländerbehörde (ABH)</title>
+<updated>2026-10-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1292/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36296#vorlage</id>
+<title>Neue Vorlage VO/1091/26: Bürgerantrag gemäß §24 GO NRW - Verkehrsführung am Nordbahntrassen-Zugang "Am Kalkofen"</title>
+<updated>2026-10-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:varresbeck#VO/1091/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36469#vorlage</id>
+<title>Neue Vorlage VO/1255/26: Anregung gemäß § 24 GO NRW - OGS-Elternbeiträge bei Selbstständigen und kleinen Gewerbetreibenden</title>
+<updated>2026-10-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1255/26"/>
+<summary>Antwort auf Anfragen · federführend: Stadtbetrieb 206 - Schulen · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36204#beratung-2026-10-14-BV%20Elberfeld</id>
+<title>BV Elberfeld: „ungeändert beschlossen“ – VO/1006/26 Bürgerantrag gemäß § 24 GO NRW: Gathe / Nebenstraßen</title>
+<updated>2026-10-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/1006/26"/>
+<summary>Entscheidung am 2026-10-14; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36019#beratung-2026-10-14-BV%20Elberfeld</id>
+<title>BV Elberfeld: „vertagen“ – VO/0835/26 Bürgerantrag gemäß § 24 GO NRW, Tempo 30 Augustastraße</title>
+<updated>2026-10-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:grifflenberg#VO/0835/26"/>
+<summary>Entscheidung am 2026-10-14; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35826#beratung-2026-10-14-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „geändert beschlossen“ – VO/0654/26 Bürgerantrag gemäß § 24 GO NRW - Tempo 30 Nützenberger Straße</title>
+<updated>2026-10-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nuetzenberg#VO/0654/26"/>
+<summary>Empfehlung/Anhörung am 2026-10-14; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36449#vorlage</id>
+<title>Neue Vorlage VO/1238/26: Antrag nach §24 GO NRW - Neophyten</title>
+<updated>2026-10-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1238/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 106 - Umweltschutz · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36295#vorlage</id>
+<title>Neue Vorlage VO/1090/26: Bürgeranregung nach §24 GO - Energiekosten in Investitionen umlenken</title>
+<updated>2026-10-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1090/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 307 - Klima und Nachhaltigkeit · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36329#beratung-2026-09-30-Planungsbeirat%20BUGA</id>
+<title>Planungsbeirat BUGA: „abgelehnt“ – VO/1119/26 Antrag gemäß § 24 GO - Einrichtung einer zentralen, öffentlich zugänglichen Informationsseite zur BUGA 2031</title>
+<updated>2026-09-30T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1119/26"/>
+<summary>Entscheidung am 2026-09-30; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36387#vorlage</id>
+<title>Neue Vorlage VO/1177/26: Präsentation zur Organisationsuntersuchung der KGSt in der Ausländerbehörde</title>
+<updated>2026-09-29T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1177/26"/>
+<summary>Bericht · federführend: Geschäftsbereich 2.1 - Soziales, Jugend, Schule und Integration · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36351#beratung-2026-09-28-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1120/26/1-A Antwort auf die große Anfrage zur Zusammenarbeit zwischen der Verwaltung und staatlichen Behörden bei der Abschiebung ausreisepflichtiger Ausländer</title>
+<updated>2026-09-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1120/26/1-A"/>
+<summary>Entgegennahme o. B. am 2026-09-28; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36252#beratung-2026-09-28-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1050/26 Mietkostenzuschuss für die Wuppertaler Initiative für Demokratie und Toleranz e.V.</title>
+<updated>2026-09-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1050/26"/>
+<summary>Entscheidung am 2026-09-28; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36252#beratung-2026-09-24-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „zur Beratung und Entscheidung verwiesen“ – VO/1050/26 Mietkostenzuschuss für die Wuppertaler Initiative für Demokratie und Toleranz e.V.</title>
+<updated>2026-09-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1050/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36329#vorlage</id>
+<title>Neue Vorlage VO/1119/26: Antrag gemäß § 24 GO - Einrichtung einer zentralen, öffentlich zugänglichen Informationsseite zur BUGA 2031</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1119/26"/>
+<summary>Beschlussvorlage · federführend: Geschäftsbereichsbüro 300 · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36252#beratung-2026-09-22-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „zur Beratung und Entscheidung verwiesen“ – VO/1050/26 Mietkostenzuschuss für die Wuppertaler Initiative für Demokratie und Toleranz e.V.</title>
+<updated>2026-09-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1050/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-22; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36248#beratung-2026-09-22-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1046/26 Bürgerantrag nach § 24 GO NRW zur Errichtung von öffentlichen Trinkwasserbrunnen an Sport- und Spielplätzen</title>
+<updated>2026-09-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1046/26"/>
+<summary>Entscheidung am 2026-09-22; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36351#vorlage</id>
+<title>Neue Vorlage VO/1120/26/1-A: Antwort auf die große Anfrage zur Zusammenarbeit zwischen der Verwaltung und staatlichen Behörden bei der Abschiebung ausreisepflichtiger Ausländer</title>
+<updated>2026-09-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1120/26/1-A"/>
+<summary>Antwort auf Anfragen · federführend: Ressort 204 - Zuwanderung und Integration · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36253#beratung-2026-09-17-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/1051/26 Bericht zur Organisationsuntersuchung der KGSt in der Ausländerbehörde</title>
+<updated>2026-09-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1051/26"/>
+<summary>Entgegennahme o. B. am 2026-09-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36252#beratung-2026-09-17-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „geändert beschlossen“ – VO/1050/26 Mietkostenzuschuss für die Wuppertaler Initiative für Demokratie und Toleranz e.V.</title>
+<updated>2026-09-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1050/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36250#beratung-2026-09-17-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/1048/26 Präsentation „Demokratiebildung an Schulen stärken– Angebote und Perspektiven des Kommunalen Integrationszentrums</title>
+<updated>2026-09-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1048/26"/>
+<summary>Entgegennahme o. B. am 2026-09-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36249#beratung-2026-09-17-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/1047/26 Präsentation "Gemeinsam Vohwinkel gestalten – Ein Bericht aus dem Quartiersmanagement Integration"</title>
+<updated>2026-09-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:vohwinkel#VO/1047/26"/>
+<summary>Entgegennahme o. B. am 2026-09-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36204#vorlage</id>
+<title>Neue Vorlage VO/1006/26: Bürgerantrag gemäß § 24 GO NRW: Gathe / Nebenstraßen</title>
+<updated>2026-09-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/1006/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36270#beratung-2026-09-15-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „ungeändert beschlossen“ – VO/0907/26-Neuf. Bürgerantrag gem. § 24 GO NRW - Lärmschutzmaßnahme für die Schönebecker Straße</title>
+<updated>2026-09-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:loh#VO/0907/26-Neuf."/>
+<summary>Entscheidung am 2026-09-15; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36138#beratung-2026-09-15-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „Entgegennahme ohne Beschluss“ – VO/0943/26 Radverkehr auf dem Gehweg, Nevigeser Str., Bürgerantrag nach § 24 GO NRW</title>
+<updated>2026-09-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nevigeser-str#VO/0943/26"/>
+<summary>Entgegennahme o. B. am 2026-09-15; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36085#beratung-2026-09-15-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „ungeändert beschlossen“ – VO/0894/26 Bürgerantrag gem. § 24 GO NRW - Buslinie 614 auf dem Rott</title>
+<updated>2026-09-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:rott#VO/0894/26"/>
+<summary>Entscheidung am 2026-09-15; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36022#beratung-2026-09-15-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „vertagen“ – VO/0837/26 Bürgerantrag gem. § 24 GO NRW - Tempo 30 Erbschlöer Straße [Hausnummer ausgelassen]</title>
+<updated>2026-09-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:blombach-lohsiepen#VO/0837/26"/>
+<summary>Entscheidung am 2026-09-15; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35826#beratung-2026-09-15-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „vertagen“ – VO/0654/26 Bürgerantrag gemäß § 24 GO NRW - Tempo 30 Nützenberger Straße</title>
+<updated>2026-09-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nuetzenberg#VO/0654/26"/>
+<summary>Entscheidung am 2026-09-15; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36225#beratung-2026-09-09-BV%20Cronenberg</id>
+<title>BV Cronenberg: „ungeändert beschlossen“ – VO/1025/26 Bürgerantrag Korrektur des Wegweisers "Russische Zwangsarbeiter" Solinger Straße</title>
+<updated>2026-09-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenberg#VO/1025/26"/>
+<summary>Entscheidung am 2026-09-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36019#beratung-2026-09-09-BV%20Elberfeld</id>
+<title>BV Elberfeld: „vertagen“ – VO/0835/26 Bürgerantrag gemäß § 24 GO NRW, Tempo 30 Augustastraße</title>
+<updated>2026-09-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:grifflenberg#VO/0835/26"/>
+<summary>Entscheidung am 2026-09-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36270#beratung-2026-09-08-BV%20Barmen</id>
+<title>BV Barmen: „zurückgestellt“ – VO/0907/26-Neuf. Bürgerantrag gem. § 24 GO NRW - Lärmschutzmaßnahme für die Schönebecker Straße</title>
+<updated>2026-09-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:loh#VO/0907/26-Neuf."/>
+<summary>Empfehlung/Anhörung am 2026-09-08; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36085#beratung-2026-09-08-BV%20Barmen</id>
+<title>BV Barmen: „ungeändert beschlossen“ – VO/0894/26 Bürgerantrag gem. § 24 GO NRW - Buslinie 614 auf dem Rott</title>
+<updated>2026-09-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:rott#VO/0894/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-08; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36270#vorlage</id>
+<title>Neue Vorlage VO/0907/26-Neuf.: Bürgerantrag gem. § 24 GO NRW - Lärmschutzmaßnahme für die Schönebecker Straße</title>
+<updated>2026-09-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:loh#VO/0907/26-Neuf."/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35826#beratung-2026-09-02-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „vertagen“ – VO/0654/26 Bürgerantrag gemäß § 24 GO NRW - Tempo 30 Nützenberger Straße</title>
+<updated>2026-09-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nuetzenberg#VO/0654/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36253#vorlage</id>
+<title>Neue Vorlage VO/1051/26: Bericht zur Organisationsuntersuchung der KGSt in der Ausländerbehörde</title>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1051/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36252#vorlage</id>
+<title>Neue Vorlage VO/1050/26: Mietkostenzuschuss für die Wuppertaler Initiative für Demokratie und Toleranz e.V.</title>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1050/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 204 - Zuwanderung und Integration · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36250#vorlage</id>
+<title>Neue Vorlage VO/1048/26: Präsentation „Demokratiebildung an Schulen stärken– Angebote und Perspektiven des Kommunalen Integrationszentrums</title>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1048/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36249#vorlage</id>
+<title>Neue Vorlage VO/1047/26: Präsentation "Gemeinsam Vohwinkel gestalten – Ein Bericht aus dem Quartiersmanagement Integration"</title>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:vohwinkel#VO/1047/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36248#vorlage</id>
+<title>Neue Vorlage VO/1046/26: Bürgerantrag nach § 24 GO NRW zur Errichtung von öffentlichen Trinkwasserbrunnen an Sport- und Spielplätzen</title>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1046/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb WAW (Wasser und Abwasser Wuppertal) · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36024#beratung-2026-09-01-BV%20Heckinghausen</id>
+<title>BV Heckinghausen: „ungeändert beschlossen“ – VO/0839/26 Bürgerantrag gem. § 24 GO NRW - Änderung der Verkehrsführung im Bereich Gosenburg und Roseggerstraße</title>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:heckinghausen#VO/0839/26"/>
+<summary>Entscheidung am 2026-09-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36225#vorlage</id>
+<title>Neue Vorlage VO/1025/26: Bürgerantrag Korrektur des Wegweisers "Russische Zwangsarbeiter" Solinger Straße</title>
+<updated>2026-08-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenberg#VO/1025/26"/>
+<summary>Beschlussvorlage · federführend: 213 Zentrum für Stadtgeschichte und Industriekultur · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36138#vorlage</id>
+<title>Neue Vorlage VO/0943/26: Radverkehr auf dem Gehweg, Nevigeser Str., Bürgerantrag nach § 24 GO NRW</title>
+<updated>2026-08-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nevigeser-str#VO/0943/26"/>
+<summary>Bericht · federführend: Ressort 104 - Straßen und Verkehr · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36085#vorlage</id>
+<title>Neue Vorlage VO/0894/26: Bürgerantrag gem. § 24 GO NRW - Buslinie 614 auf dem Rott</title>
+<updated>2026-08-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:rott#VO/0894/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36022#vorlage</id>
+<title>Neue Vorlage VO/0837/26: Bürgerantrag gem. § 24 GO NRW - Tempo 30 Erbschlöer Straße [Hausnummer ausgelassen]</title>
+<updated>2026-07-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:blombach-lohsiepen#VO/0837/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36037#beratung-2026-07-08-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „ungeändert beschlossen“ – VO/0852/26 Freiwilligendienstleistende stärker in den Blick nehmen – Ehrenamtskarte auch für FSJ/BFD</title>
+<updated>2026-07-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0852/26"/>
+<summary>Entscheidung am 2026-07-08; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36024#vorlage</id>
+<title>Neue Vorlage VO/0839/26: Bürgerantrag gem. § 24 GO NRW - Änderung der Verkehrsführung im Bereich Gosenburg und Roseggerstraße</title>
+<updated>2026-07-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:heckinghausen#VO/0839/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35906#beratung-2026-07-02-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/0731/26 ECCAR Europäische Städtekoalition gegen Rassismus: Jahresbericht 2025</title>
+<updated>2026-07-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0731/26"/>
+<summary>Entgegennahme o. B. am 2026-07-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35875#beratung-2026-07-02-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/0699/26 Präsentation "Wuppertal - Wo die Welt zuhause ist"</title>
+<updated>2026-07-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0699/26"/>
+<summary>Entgegennahme o. B. am 2026-07-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35874#beratung-2026-07-02-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/0698/26 Zwischenbericht Förderprojekt "Vielfältig engagiert" 2026</title>
+<updated>2026-07-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0698/26"/>
+<summary>Entgegennahme o. B. am 2026-07-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35873#beratung-2026-07-02-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/0697/26 Sachstand Sprach- und Integrationskurse</title>
+<updated>2026-07-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0697/26"/>
+<summary>Entgegennahme o. B. am 2026-07-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35872#beratung-2026-07-02-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/0696/26 Fortschrittsbericht der Ausländerbehörde (ABH)</title>
+<updated>2026-07-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0696/26"/>
+<summary>Entgegennahme o. B. am 2026-07-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36037#vorlage</id>
+<title>Neue Vorlage VO/0852/26: Freiwilligendienstleistende stärker in den Blick nehmen – Ehrenamtskarte auch für FSJ/BFD</title>
+<updated>2026-07-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0852/26"/>
+<summary>Gemeinsamer Antrag Rat · federführend: unbekannt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35826#beratung-2026-06-30-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „vertagen“ – VO/0654/26 Bürgerantrag gemäß § 24 GO NRW - Tempo 30 Nützenberger Straße</title>
+<updated>2026-06-30T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nuetzenberg#VO/0654/26"/>
+<summary>Entscheidung am 2026-06-30; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35749#beratung-2026-06-30-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „ungeändert beschlossen“ – VO/0580/26 Bürgerantrag gem. § 24 GO NRW - Parkplatzsituation Neviandtstraße/ Baumstraße</title>
+<updated>2026-06-30T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:friedrichsberg#VO/0580/26"/>
+<summary>Entscheidung am 2026-06-30; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36019#vorlage</id>
+<title>Neue Vorlage VO/0835/26: Bürgerantrag gemäß § 24 GO NRW, Tempo 30 Augustastraße</title>
+<updated>2026-06-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:grifflenberg#VO/0835/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35977#beratung-2026-06-24-BV%20Cronenberg</id>
+<title>BV Cronenberg: „abgelehnt“ – VO/0796/26 Förderung ehrenamtlichen Engagements in Cronenfeld durch vergünstigte Mobilität im ÖPNV – Bitte um Befassung des Rates - Antrag Die Linke</title>
+<updated>2026-06-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenfeld#VO/0796/26"/>
+<summary>Entscheidung am 2026-06-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35749#beratung-2026-06-24-BV%20Elberfeld</id>
+<title>BV Elberfeld: „ungeändert beschlossen“ – VO/0580/26 Bürgerantrag gem. § 24 GO NRW - Parkplatzsituation Neviandtstraße/ Baumstraße</title>
+<updated>2026-06-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:friedrichsberg#VO/0580/26"/>
+<summary>Empfehlung/Anhörung am 2026-06-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35906#beratung-2026-06-23-Ausschuss%20f%C3%BCr%20Soziales%2C%20Gleichstellung%20und%20Inklusion</id>
+<title>Ausschuss für Soziales, Gleichstellung und Inklusion: „Entgegennahme ohne Beschluss“ – VO/0731/26 ECCAR Europäische Städtekoalition gegen Rassismus: Jahresbericht 2025</title>
+<updated>2026-06-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0731/26"/>
+<summary>Entgegennahme o. B. am 2026-06-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35589#beratung-2026-06-18-BV%20Uellendahl-Katernberg</id>
+<title>BV Uellendahl-Katernberg: „ungeändert beschlossen“ – VO/0442/26 Bürgeranregung nach § 24 GO, Parkregelung Am Opphof</title>
+<updated>2026-06-18T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:uellendahl-west#VO/0442/26"/>
+<summary>Entscheidung am 2026-06-18; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35977#vorlage</id>
+<title>Neue Vorlage VO/0796/26: Förderung ehrenamtlichen Engagements in Cronenfeld durch vergünstigte Mobilität im ÖPNV – Bitte um Befassung des Rates - Antrag Die Linke</title>
+<updated>2026-06-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenfeld#VO/0796/26"/>
+<summary>Antrag die Linke · federführend: Ressort 000 - Büro OB · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35826#beratung-2026-06-17-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „vertagen“ – VO/0654/26 Bürgerantrag gemäß § 24 GO NRW - Tempo 30 Nützenberger Straße</title>
+<updated>2026-06-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:nuetzenberg#VO/0654/26"/>
+<summary>Empfehlung/Anhörung am 2026-06-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35906#vorlage</id>
+<title>Neue Vorlage VO/0731/26: ECCAR Europäische Städtekoalition gegen Rassismus: Jahresbericht 2025</title>
+<updated>2026-06-15T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0731/26"/>
+<summary>Bericht · federführend: Gleichstellungsstelle für Frau und Mann · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+</feed>
