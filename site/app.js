@@ -79,8 +79,8 @@
   // Startfenster „Los geht's“ im Vorgang, solange keine Vorlage gewählt ist; die Tour steht in site/tour.js
   // Link auf einfach/ nur, wenn das Zusatzthema „einfache_sprache“ freigegeben ist (FN, index.json meta.funktionen);
   // Block „Aktuell“ nach Bonn (allris-test @730d593, #221, #222), nur mit Ratsdaten (index.json aktuell)
-  // Kein eigener Vorschau-Hinweis im Startfenster (Entscheidung 20.11.2026); die Vorschau bleibt nicht indexiert
-  // (RATSATLAS_VORSCHAU: noindex, X-Robots-Tag), die Lizenzangabe steht in den Quellenhinweisen
+  // Kein eigener Vorschau-Hinweis im Startfenster (Entscheidung 20.11.2026); indexiert seit 05.12.2026 (ohne
+  // RATSATLAS_VORSCHAU), die Lizenzangabe steht in den Quellenhinweisen
   const INTRO = (offen) => `<div class="intro">${standHinweisHtml()}${gebietskarteHtml()}
     <p class="intro-lead">Was Rat und Bezirksvertretungen der Stadt Wuppertal beraten – wo, wann und wer.</p>
     <button type="button" class="btn btn-cta tour-cta" data-tour><span class="tour-cta-dot" aria-hidden="true"></span>Tour durch alle Funktionen</button>
