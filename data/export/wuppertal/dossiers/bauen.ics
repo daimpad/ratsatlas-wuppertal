@@ -1,0 +1,2797 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ratsatlas Wuppertal//Sitzungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sitzungen Rat\, Ausschüsse und Bezirksvertretungen Wuppertal
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25870
+DTSTAMP:20261104T160100Z
+DTSTART:20261104T160100Z
+DTEND:20261104T160700Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sondersitzung der Bezirksvertre
+ tung Elberfeld-West\nTagesordnung noch nicht veröffentlicht.\nEinladung: 
+ http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00372102.pdf\n
+ Quelle: OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schrif
+ tliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25719
+DTSTAMP:20261104T170000Z
+DTSTART:20261104T170000Z
+DTEND:20261104T183000Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sondersitzung der Bezirksvertre
+ tung Elberfeld und der Bezirksvertretung Elberfeld-West\nTagesordnung noch
+  nicht veröffentlicht.\nEinladung: http://oparl.wuppertal.de/oparl/bodies
+ /0001/downloadfiles/a/00372099.pdf\nQuelle: OParl-API der Stadt Wuppertal 
+ (Nutzung mündlich zugesagt\, schriftliche Bestätigung und Lizenz aussteh
+ end)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25878
+DTSTAMP:20261105T170000Z
+DTSTART:20261105T170000Z
+DTEND:20261105T170600Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche Sondersitzung der Bezirksvertretung Oberbarmen\nTa
+ gesordnung noch nicht veröffentlicht.\nEinladung: http://oparl.wuppertal.
+ de/oparl/bodies/0001/downloadfiles/a/00372194.pdf\nQuelle: OParl-API der S
+ tadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und
+  Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24739
+DTSTAMP:20261105T150000Z
+DTSTART:20261105T150000Z
+DTEND:20261105T162100Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wirtschaft\, Bauen und Standortma
+ rketing
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Ausschusses für St
+ adtentwicklung\, Wirtschaft\, Bauen und Standortmarketing\nTagesordnung no
+ ch nicht veröffentlicht.\nQuelle: OParl-API der Stadt Wuppertal (Nutzung 
+ mündlich zugesagt\, schriftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24655
+DTSTAMP:20261112T150000Z
+DTSTART:20261112T150000Z
+DTEND:20261111T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://o
+ parl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00372215.pdf\nQuelle: 
+ OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche B
+ estätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24544
+DTSTAMP:20261116T150000Z
+DTSTART:20261116T150000Z
+DTEND:20261116T171300Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://oparl.
+ wuppertal.de/oparl/bodies/0001/downloadfiles/a/00372603.pdf\nQuelle: OParl
+ -API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestä
+ tigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25741
+DTSTAMP:20261119T150000Z
+DTSTART:20261119T150000Z
+DTEND:20261119T163000Z
+SUMMARY:Betriebsausschuss Gebäudemanagement
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Betriebsausschusses
+  Gebäudemanagement - Sondersitzung\nTagesordnung noch nicht veröffentlic
+ ht.\nEinladung: http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/
+ a/00372982.pdf\nQuelle: OParl-API der Stadt Wuppertal (Nutzung mündlich z
+ ugesagt\, schriftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24785
+DTSTAMP:20261124T180000Z
+DTSTART:20261124T180000Z
+DTEND:20261124T184000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://opa
+ rl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373304.pdf\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24572
+DTSTAMP:20261124T180000Z
+DTSTART:20261124T180000Z
+DTEND:20261124T192000Z
+SUMMARY:BV Langerfeld-Beyenburg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung L
+ angerfeld-Beyenburg\nTagesordnung noch nicht veröffentlicht.\nEinladung: 
+ http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373312.pdf\n
+ Quelle: OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schrif
+ tliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24581
+DTSTAMP:20261124T180000Z
+DTSTART:20261124T180000Z
+DTEND:20261123T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://
+ oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373303.pdf\nQuelle:
+  OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche 
+ Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24599
+DTSTAMP:20261125T170100Z
+DTSTART:20261125T170100Z
+DTEND:20261125T192100Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nEinladung: http:/
+ /oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373407.pdf\nQuelle
+ : OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche
+  Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24967
+DTSTAMP:20261125T150000Z
+DTSTART:20261125T150000Z
+DTEND:20261124T230000Z
+SUMMARY:Planungsbeirat BUGA
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Planungsbeirats BUG
+ A\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://oparl.wuppe
+ rtal.de/oparl/bodies/0001/downloadfiles/a/00373426.pdf\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24587
+DTSTAMP:20261125T173000Z
+DTSTART:20261125T173000Z
+DTEND:20261125T190200Z
+SUMMARY:BV Vohwinkel
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung V
+ ohwinkel\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://opar
+ l.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373438.pdf\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24662
+DTSTAMP:20261126T173000Z
+DTSTART:20261126T173000Z
+DTEND:20261126T181500Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nEinladung:
+  http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373494.pdf\
+ nQuelle: OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schri
+ ftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24791
+DTSTAMP:20261201T170000Z
+DTSTART:20261201T170000Z
+DTEND:20261130T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://oparl.w
+ uppertal.de/oparl/bodies/0001/downloadfiles/a/00373699.pdf\nQuelle: OParl-
+ API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestät
+ igung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24833
+DTSTAMP:20261201T170000Z
+DTSTART:20261201T170000Z
+DTEND:20261130T230000Z
+SUMMARY:BV Ronsdorf
+DESCRIPTION:öffentliche Sitzung der Bezirksvertretung Ronsdorf\nTagesordnu
+ ng noch nicht veröffentlicht.\nEinladung: http://oparl.wuppertal.de/oparl
+ /bodies/0001/downloadfiles/a/00373709.pdf\nQuelle: OParl-API der Stadt Wup
+ pertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und Lizenz 
+ ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24593
+DTSTAMP:20261202T173200Z
+DTSTART:20261202T173200Z
+DTEND:20261202T202500Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://opar
+ l.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373902.pdf\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24668
+DTSTAMP:20261202T180000Z
+DTSTART:20261202T180000Z
+DTEND:20261202T194600Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nEinladung: http://opa
+ rl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373804.pdf\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24710
+DTSTAMP:20261203T150400Z
+DTSTART:20261203T150400Z
+DTEND:20261203T160000Z
+SUMMARY:Betriebsausschuss Gebäudemanagement
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Betriebsausschusses
+  Gebäudemanagement\nTagesordnung noch nicht veröffentlicht.\nEinladung: 
+ http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373995.pdf\n
+ Quelle: OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schrif
+ tliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24740
+DTSTAMP:20261210T150000Z
+DTSTART:20261210T150000Z
+DTEND:20261209T230000Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wirtschaft\, Bauen und Standortma
+ rketing
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Ausschusses für St
+ adtentwicklung\, Wirtschaft\, Bauen und Standortmarketing\nTagesordnung no
+ ch nicht veröffentlicht.\nEinladung: http://oparl.wuppertal.de/oparl/bodi
+ es/0001/downloadfiles/a/00374393.pdf\nQuelle: OParl-API der Stadt Wupperta
+ l (Nutzung mündlich zugesagt\, schriftliche Bestätigung und Lizenz ausst
+ ehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25990
+DTSTAMP:20261216T173000Z
+DTSTART:20261216T173000Z
+DTEND:20261215T230000Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977
+DTSTAMP:20261217T150000Z
+DTSTART:20261217T150000Z
+DTEND:20261216T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545
+DTSTAMP:20261221T150000Z
+DTSTART:20261221T150000Z
+DTEND:20261220T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25269
+DTSTAMP:20270126T180000Z
+DTSTART:20270126T180000Z
+DTEND:20270125T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25051
+DTSTAMP:20270126T180000Z
+DTSTART:20270126T180000Z
+DTEND:20270125T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25817
+DTSTAMP:20270127T173000Z
+DTSTART:20270127T173000Z
+DTEND:20270126T230000Z
+SUMMARY:BV Vohwinkel
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung V
+ ohwinkel\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25369
+DTSTAMP:20270127T170000Z
+DTSTART:20270127T170000Z
+DTEND:20270126T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25482
+DTSTAMP:20270128T150000Z
+DTSTART:20270128T150000Z
+DTEND:20270127T230000Z
+SUMMARY:Betriebsausschuss Gebäudemanagement
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Betriebsausschusses
+  Gebäudemanagement\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25128
+DTSTAMP:20270128T173000Z
+DTSTART:20270128T173000Z
+DTEND:20270127T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche Sitzung der Bezirksvertretung Uellendahl-Katernber
+ g\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Stadt W
+ uppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und Lizen
+ z ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25609
+DTSTAMP:20270202T180000Z
+DTSTART:20270202T180000Z
+DTEND:20270201T230000Z
+SUMMARY:BV Langerfeld-Beyenburg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung L
+ angerfeld-Beyenburg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25275
+DTSTAMP:20270202T170000Z
+DTSTART:20270202T170000Z
+DTEND:20270201T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25811
+DTSTAMP:20270203T173000Z
+DTSTART:20270203T173000Z
+DTEND:20270202T230000Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25247
+DTSTAMP:20270203T180000Z
+DTSTART:20270203T180000Z
+DTEND:20270202T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25536
+DTSTAMP:20270211T150000Z
+DTSTART:20270211T150000Z
+DTEND:20270210T230000Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wirtschaft\, Bauen und Standortma
+ rketing
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Ausschusses für St
+ adtentwicklung\, Wirtschaft\, Bauen und Standortmarketing\nTagesordnung no
+ ch nicht veröffentlicht.\nQuelle: OParl-API der Stadt Wuppertal (Nutzung 
+ mündlich zugesagt\, schriftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25123
+DTSTAMP:20270218T150000Z
+DTSTART:20270218T150000Z
+DTEND:20270217T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25046
+DTSTAMP:20270222T150000Z
+DTSTART:20270222T150000Z
+DTEND:20270221T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25270
+DTSTAMP:20270406T170000Z
+DTSTART:20270406T170000Z
+DTEND:20270405T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25052
+DTSTAMP:20270406T170000Z
+DTSTART:20270406T170000Z
+DTEND:20270405T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25370
+DTSTAMP:20270407T160000Z
+DTSTART:20270407T160000Z
+DTEND:20270406T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25129
+DTSTAMP:20270408T163000Z
+DTSTART:20270408T163000Z
+DTEND:20270407T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25610
+DTSTAMP:20270413T170000Z
+DTSTART:20270413T170000Z
+DTEND:20270412T220000Z
+SUMMARY:BV Langerfeld-Beyenburg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung L
+ angerfeld-Beyenburg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25276
+DTSTAMP:20270413T160000Z
+DTSTART:20270413T160000Z
+DTEND:20270412T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25812
+DTSTAMP:20270414T163000Z
+DTSTART:20270414T163000Z
+DTEND:20270413T220000Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25248
+DTSTAMP:20270414T170000Z
+DTSTART:20270414T170000Z
+DTEND:20270413T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25483
+DTSTAMP:20270415T140000Z
+DTSTART:20270415T140000Z
+DTEND:20270414T220000Z
+SUMMARY:Betriebsausschuss Gebäudemanagement
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Betriebsausschusses
+  Gebäudemanagement\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25818
+DTSTAMP:20270421T163000Z
+DTSTART:20270421T163000Z
+DTEND:20270420T220000Z
+SUMMARY:BV Vohwinkel
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung V
+ ohwinkel\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25537
+DTSTAMP:20270422T140000Z
+DTSTART:20270422T140000Z
+DTEND:20270421T220000Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wirtschaft\, Bauen und Standortma
+ rketing
+DESCRIPTION:öffentliche Sitzung des Ausschusses für Stadtentwicklung\, Wi
+ rtschaft\, Bauen und Standortmarketing\nTagesordnung noch nicht veröffent
+ licht.\nQuelle: OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\
+ , schriftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25124
+DTSTAMP:20270429T140000Z
+DTSTART:20270429T140000Z
+DTEND:20270428T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25047
+DTSTAMP:20270503T140000Z
+DTSTART:20270503T140000Z
+DTEND:20270502T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25611
+DTSTAMP:20270615T170000Z
+DTSTART:20270615T170000Z
+DTEND:20270614T220000Z
+SUMMARY:BV Langerfeld-Beyenburg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung L
+ angerfeld-Beyenburg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25271
+DTSTAMP:20270615T170000Z
+DTSTART:20270615T170000Z
+DTEND:20270614T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25053
+DTSTAMP:20270615T170000Z
+DTSTART:20270615T170000Z
+DTEND:20270614T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25819
+DTSTAMP:20270616T163000Z
+DTSTART:20270616T163000Z
+DTEND:20270615T220000Z
+SUMMARY:BV Vohwinkel
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung V
+ ohwinkel\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25371
+DTSTAMP:20270616T160000Z
+DTSTART:20270616T160000Z
+DTEND:20270615T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25130
+DTSTAMP:20270617T163000Z
+DTSTART:20270617T163000Z
+DTEND:20270616T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25277
+DTSTAMP:20270622T160000Z
+DTSTART:20270622T160000Z
+DTEND:20270621T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25813
+DTSTAMP:20270623T163000Z
+DTSTART:20270623T163000Z
+DTEND:20270622T220000Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25249
+DTSTAMP:20270623T170000Z
+DTSTART:20270623T170000Z
+DTEND:20270622T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25484
+DTSTAMP:20270624T140000Z
+DTSTART:20270624T140000Z
+DTEND:20270623T220000Z
+SUMMARY:Betriebsausschuss Gebäudemanagement
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Betriebsausschusses
+  Gebäudemanagement\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25538
+DTSTAMP:20270701T140000Z
+DTSTART:20270701T140000Z
+DTEND:20270630T220000Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wirtschaft\, Bauen und Standortma
+ rketing
+DESCRIPTION:öffentliche Sitzung des Ausschusses für Stadtentwicklung\, Wi
+ rtschaft\, Bauen und Standortmarketing\nTagesordnung noch nicht veröffent
+ licht.\nQuelle: OParl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\
+ , schriftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25125
+DTSTAMP:20270708T140000Z
+DTSTART:20270708T140000Z
+DTEND:20270707T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25048
+DTSTAMP:20270712T140000Z
+DTSTART:20270712T140000Z
+DTEND:20270711T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25272
+DTSTAMP:20270831T170000Z
+DTSTART:20270831T170000Z
+DTEND:20270830T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25054
+DTSTAMP:20270831T170000Z
+DTSTART:20270831T170000Z
+DTEND:20270830T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25820
+DTSTAMP:20270901T163000Z
+DTSTART:20270901T163000Z
+DTEND:20270831T220000Z
+SUMMARY:BV Vohwinkel
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung V
+ ohwinkel\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25372
+DTSTAMP:20270901T160000Z
+DTSTART:20270901T160000Z
+DTEND:20270831T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25131
+DTSTAMP:20270902T163000Z
+DTSTART:20270902T163000Z
+DTEND:20270901T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25612
+DTSTAMP:20270907T170000Z
+DTSTART:20270907T170000Z
+DTEND:20270906T220000Z
+SUMMARY:BV Langerfeld-Beyenburg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung L
+ angerfeld-Beyenburg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25278
+DTSTAMP:20270907T160000Z
+DTSTART:20270907T160000Z
+DTEND:20270906T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25814
+DTSTAMP:20270908T163000Z
+DTSTART:20270908T163000Z
+DTEND:20270907T220000Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25250
+DTSTAMP:20270908T170000Z
+DTSTART:20270908T170000Z
+DTEND:20270907T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25485
+DTSTAMP:20270909T140000Z
+DTSTART:20270909T140000Z
+DTEND:20270908T220000Z
+SUMMARY:Betriebsausschuss Gebäudemanagement
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Betriebsausschusses
+  Gebäudemanagement\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25539
+DTSTAMP:20270916T140000Z
+DTSTART:20270916T140000Z
+DTEND:20270915T220000Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wirtschaft\, Bauen und Standortma
+ rketing
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Ausschusses für St
+ adtentwicklung\, Wirtschaft\, Bauen und Standortmarketing\nTagesordnung no
+ ch nicht veröffentlicht.\nQuelle: OParl-API der Stadt Wuppertal (Nutzung 
+ mündlich zugesagt\, schriftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25126
+DTSTAMP:20270923T140000Z
+DTSTART:20270923T140000Z
+DTEND:20270922T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25049
+DTSTAMP:20270927T140000Z
+DTSTART:20270927T140000Z
+DTEND:20270926T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25613
+DTSTAMP:20271012T170000Z
+DTSTART:20271012T170000Z
+DTEND:20271011T220000Z
+SUMMARY:BV Langerfeld-Beyenburg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung L
+ angerfeld-Beyenburg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25273
+DTSTAMP:20271012T170000Z
+DTSTART:20271012T170000Z
+DTEND:20271011T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25055
+DTSTAMP:20271012T170000Z
+DTSTART:20271012T170000Z
+DTEND:20271011T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25821
+DTSTAMP:20271013T163000Z
+DTSTART:20271013T163000Z
+DTEND:20271012T220000Z
+SUMMARY:BV Vohwinkel
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung V
+ ohwinkel\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25373
+DTSTAMP:20271013T160000Z
+DTSTART:20271013T160000Z
+DTEND:20271012T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25132
+DTSTAMP:20271014T163000Z
+DTSTART:20271014T163000Z
+DTEND:20271013T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25279
+DTSTAMP:20271019T160000Z
+DTSTART:20271019T160000Z
+DTEND:20271018T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25815
+DTSTAMP:20271020T163000Z
+DTSTART:20271020T163000Z
+DTEND:20271019T220000Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25251
+DTSTAMP:20271020T170000Z
+DTSTART:20271020T170000Z
+DTEND:20271019T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25486
+DTSTAMP:20271021T140000Z
+DTSTART:20271021T140000Z
+DTEND:20271020T220000Z
+SUMMARY:Betriebsausschuss Gebäudemanagement
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Betriebsausschusses
+  Gebäudemanagement\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25540
+DTSTAMP:20271111T150000Z
+DTSTART:20271111T150000Z
+DTEND:20271110T230000Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wirtschaft\, Bauen und Standortma
+ rketing
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Ausschusses für St
+ adtentwicklung\, Wirtschaft\, Bauen und Standortmarketing\nTagesordnung no
+ ch nicht veröffentlicht.\nQuelle: OParl-API der Stadt Wuppertal (Nutzung 
+ mündlich zugesagt\, schriftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25127
+DTSTAMP:20271118T150000Z
+DTSTART:20271118T150000Z
+DTEND:20271117T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25050
+DTSTAMP:20271122T150000Z
+DTSTART:20271122T150000Z
+DTEND:20271121T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25614
+DTSTAMP:20271123T180000Z
+DTSTART:20271123T180000Z
+DTEND:20271122T230000Z
+SUMMARY:BV Langerfeld-Beyenburg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung L
+ angerfeld-Beyenburg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25274
+DTSTAMP:20271123T180000Z
+DTSTART:20271123T180000Z
+DTEND:20271122T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25056
+DTSTAMP:20271123T180000Z
+DTSTART:20271123T180000Z
+DTEND:20271122T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25822
+DTSTAMP:20271124T173000Z
+DTSTART:20271124T173000Z
+DTEND:20271123T230000Z
+SUMMARY:BV Vohwinkel
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung V
+ ohwinkel\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25374
+DTSTAMP:20271124T170000Z
+DTSTART:20271124T170000Z
+DTEND:20271123T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25133
+DTSTAMP:20271125T173000Z
+DTSTART:20271125T173000Z
+DTEND:20271124T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25280
+DTSTAMP:20271130T170000Z
+DTSTART:20271130T170000Z
+DTEND:20271129T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25816
+DTSTAMP:20271201T173000Z
+DTSTART:20271201T173000Z
+DTEND:20271130T230000Z
+SUMMARY:BV Elberfeld
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der 
+ Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung un
+ d Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25252
+DTSTAMP:20271201T180000Z
+DTSTART:20271201T180000Z
+DTEND:20271130T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25617
+DTSTAMP:20271202T150000Z
+DTSTART:20271202T150000Z
+DTEND:20271201T230000Z
+SUMMARY:Betriebsausschuss Gebäudemanagement
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Betriebsausschusses
+  Gebäudemanagement\nTagesordnung noch nicht veröffentlicht.\nQuelle: OPa
+ rl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Best
+ ätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25541
+DTSTAMP:20271209T150000Z
+DTSTART:20271209T150000Z
+DTEND:20271208T230000Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wirtschaft\, Bauen und Standortma
+ rketing
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Ausschusses für St
+ adtentwicklung\, Wirtschaft\, Bauen und Standortmarketing\nTagesordnung no
+ ch nicht veröffentlicht.\nQuelle: OParl-API der Stadt Wuppertal (Nutzung 
+ mündlich zugesagt\, schriftliche Bestätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25677
+DTSTAMP:20271216T150000Z
+DTSTART:20271216T150000Z
+DTEND:20271215T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25576
+DTSTAMP:20271220T150000Z
+DTSTART:20271220T150000Z
+DTEND:20271219T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25694
+DTSTAMP:20280125T180000Z
+DTSTART:20280125T180000Z
+DTEND:20280124T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25281
+DTSTAMP:20280125T180000Z
+DTSTART:20280125T180000Z
+DTEND:20280124T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25375
+DTSTAMP:20280126T170000Z
+DTSTART:20280126T170000Z
+DTEND:20280125T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25231
+DTSTAMP:20280127T173000Z
+DTSTART:20280127T173000Z
+DTEND:20280126T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25298
+DTSTAMP:20280201T170000Z
+DTSTART:20280201T170000Z
+DTEND:20280131T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25253
+DTSTAMP:20280202T180000Z
+DTSTART:20280202T180000Z
+DTEND:20280201T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25678
+DTSTAMP:20280217T150000Z
+DTSTART:20280217T150000Z
+DTEND:20280216T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25661
+DTSTAMP:20280221T150000Z
+DTSTART:20280221T150000Z
+DTEND:20280220T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25695
+DTSTAMP:20280418T170000Z
+DTSTART:20280418T170000Z
+DTEND:20280417T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25282
+DTSTAMP:20280418T170000Z
+DTSTART:20280418T170000Z
+DTEND:20280417T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25376
+DTSTAMP:20280419T160000Z
+DTSTART:20280419T160000Z
+DTEND:20280418T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25232
+DTSTAMP:20280420T163000Z
+DTSTART:20280420T163000Z
+DTEND:20280419T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25299
+DTSTAMP:20280425T160000Z
+DTSTART:20280425T160000Z
+DTEND:20280424T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25254
+DTSTAMP:20280426T170000Z
+DTSTART:20280426T170000Z
+DTEND:20280425T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25679
+DTSTAMP:20280511T140000Z
+DTSTART:20280511T140000Z
+DTEND:20280510T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25662
+DTSTAMP:20280515T140000Z
+DTSTART:20280515T140000Z
+DTEND:20280514T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25696
+DTSTAMP:20280606T170000Z
+DTSTART:20280606T170000Z
+DTEND:20280605T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25283
+DTSTAMP:20280606T170000Z
+DTSTART:20280606T170000Z
+DTEND:20280605T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25377
+DTSTAMP:20280607T160000Z
+DTSTART:20280607T160000Z
+DTEND:20280606T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25233
+DTSTAMP:20280608T163000Z
+DTSTART:20280608T163000Z
+DTEND:20280607T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25300
+DTSTAMP:20280613T160000Z
+DTSTART:20280613T160000Z
+DTEND:20280612T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25255
+DTSTAMP:20280614T170000Z
+DTSTART:20280614T170000Z
+DTEND:20280613T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25680
+DTSTAMP:20280629T140000Z
+DTSTART:20280629T140000Z
+DTEND:20280628T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25663
+DTSTAMP:20280703T140000Z
+DTSTART:20280703T140000Z
+DTEND:20280702T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25697
+DTSTAMP:20280829T170000Z
+DTSTART:20280829T170000Z
+DTEND:20280828T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25284
+DTSTAMP:20280829T170000Z
+DTSTART:20280829T170000Z
+DTEND:20280828T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25378
+DTSTAMP:20280830T160000Z
+DTSTART:20280830T160000Z
+DTEND:20280829T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25234
+DTSTAMP:20280831T163000Z
+DTSTART:20280831T163000Z
+DTEND:20280830T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25301
+DTSTAMP:20280905T160000Z
+DTSTART:20280905T160000Z
+DTEND:20280904T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25256
+DTSTAMP:20280906T170000Z
+DTSTART:20280906T170000Z
+DTEND:20280905T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25681
+DTSTAMP:20280921T140000Z
+DTSTART:20280921T140000Z
+DTEND:20280920T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25664
+DTSTAMP:20280925T140000Z
+DTSTART:20280925T140000Z
+DTEND:20280924T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25698
+DTSTAMP:20281010T170000Z
+DTSTART:20281010T170000Z
+DTEND:20281009T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25285
+DTSTAMP:20281010T170000Z
+DTSTART:20281010T170000Z
+DTEND:20281009T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25379
+DTSTAMP:20281011T160000Z
+DTSTART:20281011T160000Z
+DTEND:20281010T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25235
+DTSTAMP:20281012T163000Z
+DTSTART:20281012T163000Z
+DTEND:20281011T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25302
+DTSTAMP:20281017T160000Z
+DTSTART:20281017T160000Z
+DTEND:20281016T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25257
+DTSTAMP:20281018T170000Z
+DTSTART:20281018T170000Z
+DTEND:20281017T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25682
+DTSTAMP:20281116T150000Z
+DTSTART:20281116T150000Z
+DTEND:20281115T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25665
+DTSTAMP:20281120T150000Z
+DTSTART:20281120T150000Z
+DTEND:20281119T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25699
+DTSTAMP:20281121T180000Z
+DTSTART:20281121T180000Z
+DTEND:20281120T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25286
+DTSTAMP:20281121T180000Z
+DTSTART:20281121T180000Z
+DTEND:20281120T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25380
+DTSTAMP:20281122T170000Z
+DTSTART:20281122T170000Z
+DTEND:20281121T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25236
+DTSTAMP:20281123T173000Z
+DTSTART:20281123T173000Z
+DTEND:20281122T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25303
+DTSTAMP:20281128T170000Z
+DTSTART:20281128T170000Z
+DTEND:20281127T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25258
+DTSTAMP:20281129T180000Z
+DTSTART:20281129T180000Z
+DTEND:20281128T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25683
+DTSTAMP:20281214T150000Z
+DTSTART:20281214T150000Z
+DTEND:20281213T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25666
+DTSTAMP:20281218T150000Z
+DTSTART:20281218T150000Z
+DTEND:20281217T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25700
+DTSTAMP:20290130T180000Z
+DTSTART:20290130T180000Z
+DTEND:20290129T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25287
+DTSTAMP:20290130T180000Z
+DTSTART:20290130T180000Z
+DTEND:20290129T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25381
+DTSTAMP:20290131T170000Z
+DTSTART:20290131T170000Z
+DTEND:20290130T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25237
+DTSTAMP:20290201T173000Z
+DTSTART:20290201T173000Z
+DTEND:20290131T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25304
+DTSTAMP:20290206T070000Z
+DTSTART:20290206T070000Z
+DTEND:20290205T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25259
+DTSTAMP:20290207T180000Z
+DTSTART:20290207T180000Z
+DTEND:20290206T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25684
+DTSTAMP:20290222T150000Z
+DTSTART:20290222T150000Z
+DTEND:20290221T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25667
+DTSTAMP:20290226T150000Z
+DTSTART:20290226T150000Z
+DTEND:20290225T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25701
+DTSTAMP:20290320T180000Z
+DTSTART:20290320T180000Z
+DTEND:20290319T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25288
+DTSTAMP:20290320T180000Z
+DTSTART:20290320T180000Z
+DTEND:20290319T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25382
+DTSTAMP:20290321T170000Z
+DTSTART:20290321T170000Z
+DTEND:20290320T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25238
+DTSTAMP:20290322T173000Z
+DTSTART:20290322T173000Z
+DTEND:20290321T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25305
+DTSTAMP:20290410T160000Z
+DTSTART:20290410T160000Z
+DTEND:20290409T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25260
+DTSTAMP:20290411T170000Z
+DTSTART:20290411T170000Z
+DTEND:20290410T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25685
+DTSTAMP:20290426T140000Z
+DTSTART:20290426T140000Z
+DTEND:20290425T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25668
+DTSTAMP:20290430T140000Z
+DTSTART:20290430T140000Z
+DTEND:20290429T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25702
+DTSTAMP:20290529T170000Z
+DTSTART:20290529T170000Z
+DTEND:20290528T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25289
+DTSTAMP:20290529T170000Z
+DTSTART:20290529T170000Z
+DTEND:20290528T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25383
+DTSTAMP:20290530T160000Z
+DTSTART:20290530T160000Z
+DTEND:20290529T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25306
+DTSTAMP:20290605T160000Z
+DTSTART:20290605T160000Z
+DTEND:20290604T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25261
+DTSTAMP:20290606T170000Z
+DTSTART:20290606T170000Z
+DTEND:20290605T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25239
+DTSTAMP:20290607T163000Z
+DTSTART:20290607T163000Z
+DTEND:20290606T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25686
+DTSTAMP:20290621T140000Z
+DTSTART:20290621T140000Z
+DTEND:20290620T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25669
+DTSTAMP:20290625T140000Z
+DTSTART:20290625T140000Z
+DTEND:20290624T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25703
+DTSTAMP:20290821T170000Z
+DTSTART:20290821T170000Z
+DTEND:20290820T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25290
+DTSTAMP:20290821T170000Z
+DTSTART:20290821T170000Z
+DTEND:20290820T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25384
+DTSTAMP:20290822T160000Z
+DTSTART:20290822T160000Z
+DTEND:20290821T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25240
+DTSTAMP:20290823T163000Z
+DTSTART:20290823T163000Z
+DTEND:20290822T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25307
+DTSTAMP:20290828T160000Z
+DTSTART:20290828T160000Z
+DTEND:20290827T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25262
+DTSTAMP:20290829T170000Z
+DTSTART:20290829T170000Z
+DTEND:20290828T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25687
+DTSTAMP:20290913T140000Z
+DTSTART:20290913T140000Z
+DTEND:20290912T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25670
+DTSTAMP:20290917T140000Z
+DTSTART:20290917T140000Z
+DTEND:20290916T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25704
+DTSTAMP:20291030T180000Z
+DTSTART:20291030T180000Z
+DTEND:20291029T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25291
+DTSTAMP:20291030T180000Z
+DTSTART:20291030T180000Z
+DTEND:20291029T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25385
+DTSTAMP:20291031T170000Z
+DTSTART:20291031T170000Z
+DTEND:20291030T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25308
+DTSTAMP:20291106T170000Z
+DTSTART:20291106T170000Z
+DTEND:20291105T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25263
+DTSTAMP:20291107T180000Z
+DTSTART:20291107T180000Z
+DTEND:20291106T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25241
+DTSTAMP:20291108T173000Z
+DTSTART:20291108T173000Z
+DTEND:20291107T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25705
+DTSTAMP:20291120T180000Z
+DTSTART:20291120T180000Z
+DTEND:20291119T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25292
+DTSTAMP:20291120T180000Z
+DTSTART:20291120T180000Z
+DTEND:20291119T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25386
+DTSTAMP:20291121T170000Z
+DTSTART:20291121T170000Z
+DTEND:20291120T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25688
+DTSTAMP:20291122T150000Z
+DTSTART:20291122T150000Z
+DTEND:20291121T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25242
+DTSTAMP:20291122T173000Z
+DTSTART:20291122T173000Z
+DTEND:20291121T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25671
+DTSTAMP:20291126T150000Z
+DTSTART:20291126T150000Z
+DTEND:20291125T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25309
+DTSTAMP:20291127T170000Z
+DTSTART:20291127T170000Z
+DTEND:20291126T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25264
+DTSTAMP:20291128T180000Z
+DTSTART:20291128T180000Z
+DTEND:20291127T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25689
+DTSTAMP:20291213T150000Z
+DTSTART:20291213T150000Z
+DTEND:20291212T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25672
+DTSTAMP:20291217T150000Z
+DTSTART:20291217T150000Z
+DTEND:20291216T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25706
+DTSTAMP:20300115T180000Z
+DTSTART:20300115T180000Z
+DTEND:20300114T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25294
+DTSTAMP:20300115T180000Z
+DTSTART:20300115T180000Z
+DTEND:20300114T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25293
+DTSTAMP:20300115T180000Z
+DTSTART:20300115T180000Z
+DTEND:20300114T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25387
+DTSTAMP:20300116T170000Z
+DTSTART:20300116T170000Z
+DTEND:20300115T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25243
+DTSTAMP:20300117T173000Z
+DTSTART:20300117T173000Z
+DTEND:20300116T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25310
+DTSTAMP:20300122T170000Z
+DTSTART:20300122T170000Z
+DTEND:20300121T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25265
+DTSTAMP:20300123T180000Z
+DTSTART:20300123T180000Z
+DTEND:20300122T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25690
+DTSTAMP:20300207T150000Z
+DTSTART:20300207T150000Z
+DTEND:20300206T230000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25673
+DTSTAMP:20300211T150000Z
+DTSTART:20300211T150000Z
+DTEND:20300210T230000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25707
+DTSTAMP:20300312T180000Z
+DTSTART:20300312T180000Z
+DTEND:20300311T230000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25295
+DTSTAMP:20300312T180000Z
+DTSTART:20300312T180000Z
+DTEND:20300311T230000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25388
+DTSTAMP:20300313T170000Z
+DTSTART:20300313T170000Z
+DTEND:20300312T230000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25244
+DTSTAMP:20300314T173000Z
+DTSTART:20300314T173000Z
+DTEND:20300313T230000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25311
+DTSTAMP:20300319T170000Z
+DTSTART:20300319T170000Z
+DTEND:20300318T230000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25266
+DTSTAMP:20300320T180000Z
+DTSTART:20300320T180000Z
+DTEND:20300319T230000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25691
+DTSTAMP:20300404T140000Z
+DTSTART:20300404T140000Z
+DTEND:20300403T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25674
+DTSTAMP:20300408T140000Z
+DTSTART:20300408T140000Z
+DTEND:20300407T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25708
+DTSTAMP:20300521T170000Z
+DTSTART:20300521T170000Z
+DTEND:20300520T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25296
+DTSTAMP:20300521T170000Z
+DTSTART:20300521T170000Z
+DTEND:20300520T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25389
+DTSTAMP:20300522T160000Z
+DTSTART:20300522T160000Z
+DTEND:20300521T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25245
+DTSTAMP:20300523T163000Z
+DTSTART:20300523T163000Z
+DTEND:20300522T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25312
+DTSTAMP:20300528T160000Z
+DTSTART:20300528T160000Z
+DTEND:20300527T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25267
+DTSTAMP:20300529T170000Z
+DTSTART:20300529T170000Z
+DTEND:20300528T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25692
+DTSTAMP:20300613T140000Z
+DTSTART:20300613T140000Z
+DTEND:20300612T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25675
+DTSTAMP:20300617T140000Z
+DTSTART:20300617T140000Z
+DTEND:20300616T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25709
+DTSTAMP:20300813T170000Z
+DTSTART:20300813T170000Z
+DTEND:20300812T220000Z
+SUMMARY:BV Heckinghausen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung H
+ eckinghausen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API 
+ der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigun
+ g und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25297
+DTSTAMP:20300813T170000Z
+DTSTART:20300813T170000Z
+DTEND:20300812T220000Z
+SUMMARY:BV Oberbarmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung O
+ berbarmen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25390
+DTSTAMP:20300814T160000Z
+DTSTART:20300814T160000Z
+DTEND:20300813T220000Z
+SUMMARY:BV Elberfeld-West
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung E
+ lberfeld-West\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API
+  der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigu
+ ng und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25246
+DTSTAMP:20300815T163000Z
+DTSTART:20300815T163000Z
+DTEND:20300814T220000Z
+SUMMARY:BV Uellendahl-Katernberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung U
+ ellendahl-Katernberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OP
+ arl-API der Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bes
+ tätigung und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25313
+DTSTAMP:20300820T160000Z
+DTSTART:20300820T160000Z
+DTEND:20300819T220000Z
+SUMMARY:BV Barmen
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung B
+ armen\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der Sta
+ dt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und L
+ izenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25268
+DTSTAMP:20300821T170000Z
+DTSTART:20300821T170000Z
+DTEND:20300820T220000Z
+SUMMARY:BV Cronenberg
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung der Bezirksvertretung C
+ ronenberg\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der
+  Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung u
+ nd Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25693
+DTSTAMP:20300905T140000Z
+DTSTART:20300905T140000Z
+DTEND:20300904T220000Z
+SUMMARY:Haupt- und Personalausschuss
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Haupt- und Personal
+ ausschusses\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API d
+ er Stadt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung
+  und Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25676
+DTSTAMP:20300909T140000Z
+DTSTART:20300909T140000Z
+DTEND:20300908T220000Z
+SUMMARY:Rat der Stadt Wuppertal
+DESCRIPTION:öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wup
+ pertal\nTagesordnung noch nicht veröffentlicht.\nQuelle: OParl-API der St
+ adt Wuppertal (Nutzung mündlich zugesagt\, schriftliche Bestätigung und 
+ Lizenz ausstehend)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
