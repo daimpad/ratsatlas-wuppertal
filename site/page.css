@@ -423,4 +423,5 @@ i.hh-e9, tr.hh-e9 > th::before { background: #b0a48a; }
   .tn-straenge a.akt span { color: #5b21b6; }
   .tn-trenner { display: block !important; margin-top: 8px; padding: 8px 10px 2px; border-top: 1px solid var(--line); font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
 }
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+/* sanft nur auf Themenseiten (Sprünge aus der Navigation); andere Seiten springen sofort zum Anker, etwa begriffe/#quartier */
+@media (prefers-reduced-motion: no-preference) { html:has(.thema-nav) { scroll-behavior: smooth; } }
