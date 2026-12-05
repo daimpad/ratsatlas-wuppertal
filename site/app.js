@@ -81,10 +81,12 @@
   // Block „Aktuell“ nach Bonn (allris-test @730d593, #221, #222), nur mit Ratsdaten (index.json aktuell)
   // Kein eigener Vorschau-Hinweis im Startfenster (Entscheidung 20.11.2026); indexiert seit 05.12.2026 (ohne
   // RATSATLAS_VORSCHAU), die Lizenzangabe steht in den Quellenhinweisen
-  const INTRO = (offen) => `<div class="intro">${standHinweisHtml()}${gebietskarteHtml()}
+  // Reihenfolge nach Bonn (allris-test @185cecaf2, #249; Entscheidung des Auftraggebers 05.12.2026): Hinweis auf einen
+  // veralteten Datenstand ganz oben, dann „Aktuell in Wuppertal“, danach Leitsatz, Tour und Einfache Sprache
+  const INTRO = (offen) => { const hinweis = standHinweisHtml() + gebietskarteHtml(); return `${hinweis ? `<div class="intro">${hinweis}</div>` : ""}${aktuellHtml(offen)}<div class="intro">
     <p class="intro-lead">Was Rat und Bezirksvertretungen der Stadt Wuppertal beraten – wo, wann und wer.</p>
     <button type="button" class="btn btn-cta tour-cta" data-tour><span class="tour-cta-dot" aria-hidden="true"></span>Tour durch alle Funktionen</button>
-    ${FN.einfache_sprache ? '<p><a href="einfach/">Der Ratsatlas in Einfacher Sprache</a></p>' : ""}</div>${aktuellHtml(offen)}${LIMITS}`;
+    ${FN.einfache_sprache ? '<p><a href="einfach/">Der Ratsatlas in Einfacher Sprache</a></p>' : ""}</div>${LIMITS}`; };
   // Block „Aktuell“ im Startfenster (Entscheidungen des Auftraggebers 17.11.2026): zwei Karten, je drei nächste
   // Sitzungen (Datumskachel, Tagesordnung als Symbol) und neue Vorlagen (Titel höchstens zwei Zeilen, Art und Ort als
   // Chips) aus index.json (pipeline/export._aktuell); auf dem Telefon eingeklappt, außer beim Weg über „Aktuell in Wuppertal“
@@ -93,8 +95,10 @@
   const KURZDATUM = new Intl.DateTimeFormat("de-DE", { timeZone: "Europe/Berlin", day: "2-digit", month: "2-digit" });
   const mittag = (iso) => new Date(iso + "T12:00:00Z");
   const uhr = (t) => (t ? (t.endsWith(":00") ? `${+t.slice(0, 2)} Uhr` : `${t} Uhr`) : "");
-  // Termine unvollständig (Entscheidung 18.11.2026): der Abruf holt nur die ersten Seiten der Sitzungsliste
-  // (config.ABRUF_SITZUNGSSEITEN), die nicht nach Datum sortiert ist, und die von Vorlagen verwiesenen Sitzungen
+  // Termine unvollständig (Entscheidung 18.11.2026): die Sitzungsliste der Stadt ist nicht nach Datum geordnet; seit
+  // dem einmaligen Nachholen (02.12.2026) fehlen kaum noch kommende Sitzungen, ausschließen lässt es sich nicht. Im
+  // Startfenster nur eine kurze Zeile (05.12.2026), die Einschränkung steht auf naechste-sitzungen/ unter „Grenzen“
+  const RIS_LINK = `<a href="https://ris.wuppertal.de/" target="_blank" rel="noopener">Ratsinformationssystem<span class="visually-hidden"> der Stadt (ris.wuppertal.de, neuer Tab)</span></a>`;
   const TERMINE_LUECKE = `Termine unvollständig erfasst: Die Schnittstelle der Stadt liefert die Sitzungen nicht nach Datum geordnet, einzelne kommende Sitzungen können fehlen. Vollständig im <a href="https://ris.wuppertal.de/" target="_blank" rel="noopener">Ratsinformationssystem der Stadt<span class="visually-hidden"> (ris.wuppertal.de, neuer Tab)</span></a>.`;
   function aktuellHtml(offen) {
     const a = index && index.aktuell;
@@ -117,9 +121,10 @@
     const kopf = (icon, titel, zusatz = "") => `<h3 class="akt-h"><span class="akt-icon"><svg class="icon" aria-hidden="true"><use href="#${icon}"/></svg></span>${titel}${zusatz ? ` <span class="akt-zusatz">· ${zusatz}</span>` : ""}</h3>`;
     return `<details class="aktuell" id="aktuell"${offen || !MOBILE.matches ? " open" : ""}><summary>Aktuell in Wuppertal${stand ? ` <span class="akt-stand">Stand ${stand}</span>` : ""}</summary>
       ${s ? `<section class="akt-card akt-card-sitzungen">${kopf("i-calendar", "Nächste Sitzungen")}<ul class="akt-list">${s}</ul>
-        <p class="akt-hinweis">${TERMINE_LUECKE}</p>
-        ${zeit ? '<p class="akt-more"><button type="button" class="link-btn" data-open-termine>Alle Termine →</button></p>' : ""}</section>` : ""}
-      ${v ? `<section class="akt-card akt-card-neu">${kopf("i-doc", "Neu eingereicht", "ganz Wuppertal")}<ul class="akt-list">${v}</ul></section>` : ""}</details>`;
+        <a class="btn btn-soft akt-cta" href="naechste-sitzungen/">Alle Sitzungen der nächsten 8&nbsp;Wochen&nbsp;→</a>
+        <p class="akt-hinweis">Alle Termine auch im ${RIS_LINK}.</p></section>` : ""}
+      ${v ? `<section class="akt-card akt-card-neu">${kopf("i-doc", "Neu eingereicht", "ganz Wuppertal")}<ul class="akt-list">${v}</ul>
+        <a class="btn btn-soft akt-cta" href="neu-eingereicht/">Alle neuen Vorlagen der letzten 30&nbsp;Tage&nbsp;→</a></section>` : ""}</details>`;
   }
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -2557,7 +2562,6 @@
       if (p) select(p); else if (ref.dataset.area) openGlobal(ref.dataset.openRef, ref.dataset.area); else window.risKarte.open(ref.dataset.openRef);
       return;
     }
-    if (e.target.closest("[data-open-termine]") && zeit) { setPanel("panel-termine", true); showTermine(); focusPanel("panel-termine"); return; }
     const erk = e.target.closest(".erkl-btn");
     if (erk) {
       const open = erk.getAttribute("aria-expanded") !== "true";

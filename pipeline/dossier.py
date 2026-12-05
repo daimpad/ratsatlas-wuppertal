@@ -438,28 +438,42 @@ def _ref(root, r):
     return f'<a href="{escape(url)}">{escape(r["reference"])}</a>' if url else escape(r["reference"])
 
 
+def _stand_klasse(stand):
+    """Farbe des Stand-Chips (nur Darstellung; der Text bleibt der abgeleitete Stand). Nach allris-test @5a54ad2 (#252)."""
+    s = (stand or "").lower()
+    if s.startswith("entschieden"):
+        return "st-ent"
+    if "zurückgezogen" in s:
+        return "st-zur"
+    if s.startswith(("in beratung", "offen")):
+        return "st-ber"
+    return "st-neu"
+
+
 def _row(root, r):
+    """Eine Vorlage als kompakte Zeile (nach allris-test @5a54ad2, #252; Entscheidung des Auftraggebers 05.12.2026):
+    Kopf mit Datum, Drucksache, Art und Stand, darunter der Titel, dann „Original“ und „Mehr“ mit Beratungsfolge und
+    Grund. Wuppertal: Die Drucksache führt auf die Karte (kein eigener Link „Karte“)."""
     lb, nb = r.get("letzte_beratung"), r.get("naechste_beratung")
     verlauf = []
     if lb:
         verlauf.append(f'{escape(lb["gremium"] or "")} {_date(lb["date"])}: {escape(lb["result"])}')
     if nb:
         verlauf.append(f'als Nächstes: {escape(nb["gremium"] or "")} am {_date(nb["date"])}')
-    return (f'      <tr><td>{_date(r["date"])}</td><td>{_ref(root, r)}</td>'
-            f'<td>{escape(r["name"] or "")}<br><small>{escape(r["paper_type"] or "")}'
-            + (f' · <a href="{escape(r["web"])}">Original</a>' if r.get("web") else "")
-            + f' · Grund: {escape(r["grund"])}</small></td>'
-            f'<td>{escape(r["stand"] or "")}' + (f'<br><small>{"<br>".join(verlauf)}</small>' if verlauf else "")
-            + "</td></tr>")
+    links = f'<a href="{escape(r["web"])}">Original</a>' if r.get("web") else ""
+    mehr = "".join(f"<p>{v}</p>" for v in verlauf) + f'<p>Grund: {escape(r["grund"])}</p>'
+    stand = escape(r["stand"] or "")
+    return (f'      <li class="vl"><p class="vl-kopf"><span>{_date(r["date"])}</span>'
+            f'<span class="vl-ref">{_ref(root, r)}</span><span>{escape(r["paper_type"] or "")}</span>'
+            + (f'<span class="vl-stand {_stand_klasse(r["stand"])}">{stand}</span>' if stand else "")
+            + f'</p><p class="vl-titel">{escape(r["name"] or "")}</p>'
+            f'<div class="vl-links">{links}<details class="vl-mehr"><summary>Mehr</summary>{mehr}</details></div></li>')
 
 
 def _tabelle(rows):
-    return f"""    <table>
-      <thead><tr><th scope="col">Datum</th><th scope="col">Drucksache</th><th scope="col">Titel</th><th scope="col">Stand</th></tr></thead>
-      <tbody>
+    return f"""    <ol class="vliste">
 {rows}
-      </tbody>
-    </table>"""
+    </ol>"""
 
 
 def _nach_bezirk(root, vorlagen):
@@ -653,7 +667,12 @@ def body(t, d, root):
         + ([("haushalt-produktbereich", "Haushalt")] if hw else []) \
         + ([("fachausschuss", "Wer berät mit")] if a else []) \
         + [("sitzungen", "Nächste Sitzungen"), ("mitwirken", "Mitwirken"), ("vorlagen", "Vorlagen nach Strang")]
-    sprung = " · ".join(f'<a href="#{k}">{x}</a>' for k, x in ziele)
+    # klebende Navigation (nach allris-test @5a54ad2, #252; 05.12.2026): Stränge mit Zahl, auf breiten Bildschirmen
+    # neben dem Text; „Vorlagen nach Strang“ als Trenner vor den Strängen
+    weitere_nav = "".join(f'<li class="tn-weitere"><a href="#{k}">{x}</a></li>' for k, x in ziele[:-1])
+    strang_nav = ('<li class="tn-trenner" aria-hidden="true">Vorlagen nach Strang</li>'
+                  + "".join(f'<li><a href="#{s["key"]}">{escape(s["titel"])} <span>{len(s["vorlagen"])}</span></a></li>'
+                            for s in d["straenge"]))
     nicht = "\n".join(f"      <li>{x}</li>" for x in t.nicht_gezeigt)
     # Akkordeon „Begriffe auf dieser Seite“ (Entscheidung 02.11.2026): Vorlagenarten, Stände und Ergebnisse der Seite
     texte = [x for s in d["straenge"] for r in s["vorlagen"] + s.get("frueher", [])
@@ -667,7 +686,9 @@ def body(t, d, root):
     </div>
     <p class="lead">{escape(t.lead.format(seit=_date(d["meta"]["seit"])))}</p>
     <p class="meta">Die Seite beschreibt Verfahren; sie bewertet keine Entscheidungen. Maßgeblich sind die Originale im Ratsinformationssystem.</p>
-    <nav class="thema-sprung" aria-label="Auf dieser Seite"><span>Auf dieser Seite:</span> {sprung}</nav>
+    <nav class="thema-sprung thema-nav" aria-labelledby="sprung-h"><h2 id="sprung-h">Auf dieser Seite</h2>
+      <p class="tn-filter" hidden><label for="tn-suche">Vorlagen filtern</label><input id="tn-suche" type="search" placeholder="Titel oder Drucksache" autocomplete="off"><span class="tn-treffer" aria-live="polite"></span></p>
+      <ul class="tn-straenge">{weitere_nav}{strang_nav}</ul></nav>
 {prozessbild.abschnitt(t, d, root)}
 {_schritte(t, d, root)}{_haushalt(d, root) or _haushalt_wuppertal(t, root) or _haushalt_link(root)}{vergleich}{_ausschuss(d, root)}    <h2 id="sitzungen">Nächste Sitzungen</h2>
     <p>Sitzungen sind in der Regel öffentlich. Die Tagesordnung erscheint etwa zwei Wochen vorher.{" Die Frist (" + str(FRIST_TAGE) + " Tage vorher, GeschO §§ 26, 27) ist berechnet." if FRIST_TAGE else " " + TERMINE_LUECKE + f' Alle Termine im <a href="{RIS}">Ratsinformationssystem der Stadt</a>.'}</p>
@@ -682,7 +703,7 @@ def body(t, d, root):
       <li><a href="{root}?mitmachen=1">Alle Wege{", Fristen" if FRIST_TAGE else ""} und Sitzungen je Stadtbezirk auf der Karte</a></li>
     </ul>
     <h2 id="vorlagen">Vorlagen nach Strang</h2>
-    <p>{inhalt}</p>
+    <p class="vl-inhalt">{inhalt}</p>
     <p class="meta">Jede Vorlage steht in höchstens einem Strang. Die Zuordnung folgt festen Regeln (Amt, Gremium, Wörter im Titel, Drucksachennummer); der Grund steht je Vorlage dabei. {t.pruefung_text} Der Stand ist aus der Beratungsfolge abgeleitet, Ergebnisse stehen wörtlich wie in der Quelle.</p>
 {chr(10).join(straenge)}
 {begriffe}    <h2>Was diese Seite nicht zeigt</h2>

@@ -102,3 +102,50 @@ test("Kennzahlen und Verfahrenswege von der Liste aus; Tour bis zum Ende ohne Sc
   for (const t_ of ["Menü „Wer entscheidet“", "Menü „Themen“", "Der Ratsassistent", "Wer entscheidet was?"]) assert.ok(!titles.includes(t_), t_);
   await pruefen(s);
 });
+
+test("Startfenster mit fester Uhr (Tag des Datenstands): „Aktuell“ zuerst, zwei Knöpfe, kurze Zeile; Unterseiten, axe bei 1440 und 390 px", async () => {
+  for (const [width, height] of [[1440, 900], [390, 844]]) {
+    const s = await oeffnen(t.browser, t.voll, { width, height });
+    const { page } = s;
+    const heute = await page.evaluate(async () => (await (await fetch("data/export/wuppertal/index.json")).json()).aktuell.heute);
+    await page.clock.setFixedTime(new Date(`${heute}T10:00:00+01:00`));
+    await page.reload({ waitUntil: "networkidle" });
+    await page.waitForFunction(() => document.querySelector("#f-area")?.value && document.querySelector("#detail .aktuell"));
+    assert.equal(await page.evaluate(() => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Berlin" }).format(new Date())), heute);
+    const block = page.locator("#detail .aktuell");
+    if (width < 900) await block.locator(":scope > summary").click();
+    // Reihenfolge: „Aktuell in Wuppertal“ vor Leitsatz, Tour und Grenzen
+    assert.equal(await page.evaluate(() => {
+      const d = document.querySelector("#detail"), a = d.querySelector(".aktuell");
+      return [".intro-lead", ".tour-cta", "details.acc"].every((sel) => a.compareDocumentPosition(d.querySelector(sel)) & Node.DOCUMENT_POSITION_FOLLOWING);
+    }), true, "Aktuell zuerst");
+    // Sitzungen der Testseite: 7 und 12 Tage nach dem Datenstand, die erste mit Tagesordnung
+    assert.equal(await block.locator(".akt-sitzung").count(), 2);
+    assert.equal(await block.locator(".akt-sitzung .akt-to").count(), 1);
+    assert.match(await block.locator(".akt-sitzung").nth(1).textContent(), /Tagesordnung folgt/);
+    assert.equal(await block.locator("[data-open-termine]").count(), 0, "kein „Alle Termine →“");
+    assert.deepEqual(await block.locator("a.akt-cta").evaluateAll((as) => as.map((a) => a.getAttribute("href"))),
+      ["naechste-sitzungen/", "neu-eingereicht/"]);
+    assert.match((await block.locator(".akt-hinweis").textContent()).replace(/\s+/g, " "), /^Alle Termine auch im Ratsinformationssystem/);
+    assert.equal(await block.locator("text=Termine unvollständig").count(), 0, "kein langer Hinweis im Startfenster");
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `waagrechter Bildlauf ${width} px`);
+    assert.deepEqual(await axe(page), [], `Startfenster ${width} px`);
+    // Unterseite „Nächste Sitzungen“
+    await block.locator('a.akt-cta[href="naechste-sitzungen/"]').click();
+    await page.waitForURL(/naechste-sitzungen\/$/);
+    assert.equal(await page.locator("h1").textContent(), "Nächste Sitzungen");
+    assert.equal(await page.locator(".akts-sitzung").count(), 2);
+    assert.equal(await page.locator(".akts-to").count(), 1);
+    assert.match(await page.locator("main").textContent(), /Einzelne kommende Sitzungen können fehlen/);
+    assert.doesNotMatch(await page.locator("main").textContent(), /Frist für Anträge:|berechnet|Bonn/);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `waagrechter Bildlauf ${width} px`);
+    assert.deepEqual(await axe(page), [], `naechste-sitzungen/ ${width} px`);
+    // Unterseite „Neu eingereicht“
+    await page.goto(t.voll + "neu-eingereicht/", { waitUntil: "networkidle" });
+    assert.equal(await page.locator("h1").textContent(), "Neu eingereicht");
+    assert.doesNotMatch(await page.locator("main").textContent(), /Bonn/);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `waagrechter Bildlauf ${width} px`);
+    assert.deepEqual(await axe(page), [], `neu-eingereicht/ ${width} px`);
+    await pruefen(s);
+  }
+});

@@ -228,7 +228,7 @@ def pruefen(ziel, gebietskarte=False):
 
 
 # Seiten aus Ratsdaten (pipeline/vorgangsseiten.py, gebietsseiten): nennen die Quelle der Ratsdaten
-SEITEN_RATSDATEN = ("vorgang", "ortsteil", "stadtbezirk", "gebiete")
+SEITEN_RATSDATEN = ("vorgang", "ortsteil", "stadtbezirk", "gebiete", "neu-eingereicht", "naechste-sitzungen")
 
 
 def namensnennung_pruefen(ziel):
