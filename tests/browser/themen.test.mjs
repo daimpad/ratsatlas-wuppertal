@@ -28,7 +28,7 @@ test("Themenseite Verkehr und Mobilität: Stränge, frühere Wahlperiode, ohne B
   const frueher = page.locator("details.thema-frueher");
   assert.equal(await frueher.count(), 1);
   assert.equal(await frueher.evaluate((d) => d.open), false);
-  await frueher.locator("summary").click();
+  await frueher.locator(":scope > summary").click();
   assert.match(await frueher.textContent(), /Parkplätze im Testquartier/);
   for (const [width, height] of BREITEN) {
     await page.setViewportSize({ width, height });
@@ -48,4 +48,41 @@ test("Übersicht thema/: Kachel Verkehr und Mobilität, axe", async () => {
   assert.doesNotMatch((await page.locator("main").textContent()).replace(/\s+/g, " "), /Bonn/);
   assert.deepEqual(await axe(page), [], "thema/");
   await pruefen(s);
+});
+
+test("Themenseite: Vorlagen als kompakte Zeilen, klebende Navigation mit Filter (05.12.2026), axe bei 1440 und 390 px", async () => {
+  for (const [width, height] of [[1440, 900], [390, 844]]) {
+    const s = await oeffnen(t.browser, t.themen + "thema/verkehr-und-mobilitaet/", { width, height, warten: false });
+    const { page } = s;
+    assert.equal(await page.locator("main table").count(), 0, "keine Tabelle der Vorlagen");
+    const alle = await page.locator("li.vl").count();
+    assert.ok(alle >= 4, `Vorlagen als Zeilen (${alle})`);
+    assert.equal(await page.locator("li.vl .vl-ref a").first().evaluate((a) => a.getAttribute("href").startsWith("../../?gebiet=")), true,
+      "Drucksache führt auf die Karte");
+    assert.equal(await page.locator("li.vl a", { hasText: /^Karte$/ }).count(), 0, "kein eigener Link „Karte“");
+    // Navigation: Stränge mit Zahl, klebend (breit: fest am Rand; schmal: sticky)
+    assert.ok(await page.locator(".tn-straenge a[href='#bus_bahn'] span").count() === 1);
+    const lage = await page.locator(".thema-nav").evaluate((n) => getComputedStyle(n).position);
+    assert.equal(lage, width >= 1260 ? "fixed" : "sticky");
+    await page.locator("#weitere").scrollIntoViewIfNeeded();
+    assert.ok(await page.locator(".thema-nav").isVisible());
+    assert.ok(await page.locator(".thema-nav").evaluate((n) => n.getBoundingClientRect().top < 40), "Navigation bleibt sichtbar");
+    // Filter öffnet eingeklappte Abschnitte mit Treffern (frühere Wahlperiode)
+    assert.equal(await page.locator(".tn-filter").isVisible(), true);
+    await page.fill("#tn-suche", "Parkplätze im Testquartier");
+    assert.equal(await page.locator("li.vl:visible").count(), 1);
+    assert.equal(await page.locator("details.thema-frueher").evaluate((d) => d.open), true);
+    assert.match(await page.locator(".tn-treffer").textContent(), new RegExp(`^1 von ${alle}$`));
+    await page.fill("#tn-suche", "strasse");   // ß wie ss
+    assert.ok(await page.locator("li.vl:visible").count() >= 1);
+    await page.fill("#tn-suche", "");
+    assert.equal(await page.locator("li.vl:visible").count(), alle - 1, "eingeklappt wie vorher");   // frühere Wahlperiode wieder zu
+    assert.equal(await page.locator("details.thema-frueher").evaluate((d) => d.open), false);
+    // „Mehr“ mit Grund
+    await page.locator("li.vl .vl-mehr summary").first().click();
+    assert.match(await page.locator("li.vl .vl-mehr").first().textContent(), /Grund:/);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), `waagrechter Bildlauf bei ${width} px`);
+    assert.deepEqual(await axe(page), [], `Zeilen und Navigation bei ${width} px`);
+    await pruefen(s, [/zeitleiste\.png$/]);
+  }
 });

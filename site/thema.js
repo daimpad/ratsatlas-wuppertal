@@ -228,3 +228,56 @@ document.querySelectorAll(".pb-rahmen[data-start]").forEach((el) => {
   if (filter && schalter.length) filter.hidden = false;
   anwenden();
 })();
+
+// Klebende Navigation (nach allris-test @5a54ad2, #252; Entscheidung des Auftraggebers 05.12.2026): Filter über alle
+// Vorlagen der Seite (öffnet eingeklappte Abschnitte mit Treffern) und Hervorhebung des Strangs im Blick. Ohne Skript
+// bleibt die Navigation eine Liste von Sprungzielen; das Filterfeld erscheint nur mit Skript.
+(() => {
+  const nav = document.querySelector(".thema-nav");
+  if (!nav) return;
+  const feld = nav.querySelector(".tn-filter");
+  const eingabe = nav.querySelector("#tn-suche");
+  const treffer = nav.querySelector(".tn-treffer");
+  const zeilen = [...document.querySelectorAll("li.vl")];
+  const norm = (t) => t.toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const texte = zeilen.map((li) => norm(li.querySelector(".vl-kopf").textContent + " " + li.querySelector(".vl-titel").textContent));
+  if (feld && eingabe && zeilen.length) {
+    feld.hidden = false;
+    let offen = [];
+    eingabe.addEventListener("input", () => {
+      const q = norm(eingabe.value.trim());
+      offen.forEach((d) => { d.open = false; });
+      offen = [];
+      let n = 0;
+      zeilen.forEach((li, i) => {
+        const ja = !q || texte[i].includes(q);
+        li.hidden = !ja;
+        if (ja) n++;
+        if (ja && q) {
+          for (let d = li.closest("details"); d; d = d.parentElement.closest("details")) {
+            if (!d.open) { d.open = true; offen.push(d); }
+          }
+        }
+      });
+      treffer.textContent = q ? `${n} von ${zeilen.length}` : "";
+    });
+  }
+  const links = new Map([...nav.querySelectorAll(".tn-straenge a")].map((a) => [a.getAttribute("href").slice(1), a]));
+  const ziele = [...links.keys()].map((k) => document.getElementById(k)).filter(Boolean);
+  if (!ziele.length) return;
+  // aktiv ist der letzte Abschnitt, dessen Überschrift oberhalb eines Drittels der Fensterhöhe steht
+  let geplant = false;
+  const markiere = () => {
+    geplant = false;
+    const grenze = window.innerHeight / 3;
+    let aktiv = null;
+    for (const z of ziele) { if (z.getBoundingClientRect().top <= grenze) aktiv = z.id; }
+    links.forEach((a, k) => {
+      const ja = k === aktiv;
+      a.classList.toggle("akt", ja);
+      if (ja) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+    });
+  };
+  window.addEventListener("scroll", () => { if (!geplant) { geplant = true; requestAnimationFrame(markiere); } }, { passive: true });
+  markiere();
+})();

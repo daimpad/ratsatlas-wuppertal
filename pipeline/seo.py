@@ -16,7 +16,7 @@ import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from . import (begriffsseite, config, dossier, einfachseite, gebietsseiten, haushaltsseite_wuppertal, rssseite,
+from . import (aktuellseiten, begriffsseite, config, dossier, einfachseite, gebietsseiten, haushaltsseite_wuppertal, rssseite,
                technikseite, vorgangsseiten)
 from .themenseiten import ALLE as THEMENSEITEN
 
@@ -90,6 +90,7 @@ def write(site=Path("_site"), site_url=None):
     # Kern: Feeds, Begriffe, Vorgangsseiten
     themen += rssseite.write(site, site_url, gebietsseiten._page)
     themen += begriffsseite.write(site, site_url, gebietsseiten._page)
+    themen += aktuellseiten.write(site, site_url, gebietsseiten._page)   # Unterseiten zu „Aktuell“ (05.12.2026)
     if an("einfache_sprache"):
         themen += einfachseite.write(site, site_url, gebietsseiten._page)
     if an("technik"):   # beschreibt die Workflows; nach Phase 5

@@ -200,6 +200,20 @@ class TestDaten(Daten):
     # erfundener Personenname im Dateinamen der nachgereichten Anlage (Datenschutz: darf nicht auf die Seite)
     ANLAGE_NAME = "Stellungnahme Erika Mustermann"
 
+    def __init__(self, basis):
+        """Zusätzlich zwei kommende Sitzungen des Rats, 7 und 12 Tage nach dem Erzeugen (der Datenstand der Testseite
+        ist der Tag des Abrufs), eine mit Tagesordnung: für „Aktuell in Wuppertal“ und naechste-sitzungen/ (05.12.2026)."""
+        super().__init__(basis)
+        from datetime import date, timedelta
+        for n, tage, web in ((2, 7, "https://example.org/tagesordnung"), (3, 12, None)):
+            tag = (date.today() + timedelta(days=tage)).isoformat()
+            m = {"id": f"{basis}/meetings/{n}", "type": "https://schema.oparl.org/1.1/Meeting", "name": "Rat",
+                 "start": f"{tag}T16:00:00+01:00", "organization": [f"{basis}/organizations/rat"],
+                 "modified": "2026-10-02T08:00:00+02:00"}
+            if web:
+                m["web"] = web
+            self.meetings.append(m)
+
     def paper(self, i, *a, **k):
         p = super().paper(i, *a, **k)
         if i in self.PUNKTE:
