@@ -2,8 +2,8 @@
 "meta": {
 "inhalt": "aus Volltexten der Anlagen abgeleitete Orte je Vorlage, ohne Text und ohne Zitate",
 "ortsangaben": "Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0",
-"vorlagen_mit_text": 8243,
-"vorlagen_verortet": 615
+"vorlagen_mit_text": 8294,
+"vorlagen_verortet": 616
 },
 "vorlagen": {
 "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/23116": {
@@ -24763,6 +24763,26 @@
 "name": "Carnaper Str.",
 "nennungen": 1,
 "ortsteil": "Sedansberg",
+"source": "adressen-wuppertal",
+"teil": "Hauptteil"
+}
+]
+},
+"http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36709": {
+"befund": "verortet",
+"teil": "Hauptteil",
+"zeilen": [
+{
+"bezirk": "Barmen",
+"confidence": "mittel",
+"evidence": "im Hauptteil des Hauptdokuments genannt: Siegesstr.",
+"lat": 51.259223,
+"level": "strasse",
+"lon": 7.180382,
+"method": "volltext_strasse",
+"name": "Siegesstr.",
+"nennungen": 1,
+"ortsteil": "Kothen",
 "source": "adressen-wuppertal",
 "teil": "Hauptteil"
 }
