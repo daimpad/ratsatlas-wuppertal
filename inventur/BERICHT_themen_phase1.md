@@ -220,5 +220,29 @@ Spalten.
 - Prüfbogen `inventur/themen_pruefbogen_3.tsv`. Vorschläge von Claude (noch kein Urteil): 74 passend, 16 teilweise,
   8 unpassend, 2 nicht prüfbar; Gegenprobe 11 richtig ausgelassen.
 
-Die Präzision wird erst aus den Urteilen des Auftraggebers berechnet (mit 95-%-Intervall, Vergleich mit dem
-02.12.2026); Korrekturen folgen nur nach Freigabe.
+### Ergebnis der Prüfung von Hand (Auftraggeber, 08.12.2026)
+
+Urteile des Auftraggebers in `inventur/themen_pruefbogen_3.tsv` (Spalten „urteil“, „richtiger strang“, „anmerkung“);
+sie bestätigen die Vorschläge bis auf drei Fälle, in denen ein abweichender Strang zu „teilweise“ statt „passend“ führt
+(Nr. 4, 31, 86). Einzelne Anmerkungen stützen sich auf eine Recherche des Auftraggebers außerhalb des Ratsatlas.
+
+| Maß (100 Zuordnungen, 2 nicht prüfbar, n = 98) | Anteil | 95-%-Intervall (Wilson) |
+|---|---|---|
+| passend | 71 (0,72) | 0,63–0,80 |
+| passend oder teilweise | 90 (0,92) | 0,85–0,96 |
+| Thema richtig (passend, nur Strang abweichend, teilweise ohne besseres Thema) | 83 (0,85) | 0,76–0,90 |
+
+- „teilweise“ (19): 8 mit richtigem Thema, aber anderem Strang (Nr. 3, 4, 13, 17, 31, 53, 83, 86); 7, bei denen ein
+  anderes Thema näher läge (Nr. 27, 32, 38, 43, 49, 54, 93); 4 ohne bessere Alternative (Nr. 57, 91, 95, 97).
+- „unpassend“ (8): Zuordnung nur über ein breit zuständiges Gremium oder Amt (Nr. 14, 18, 29, 88, 96) und Fehltreffer
+  über ein Stichwort (Nr. 56 „Pflege“, 74 „Veranstaltungen“, 75 „Sport“).
+- Gegenprobe: 11 von 11 richtig ausgelassen.
+- Je Seite: Beteiligung 10 von 10 passend; die meisten Abweichungen bei Bauen (2 unpassend, 2 nicht prüfbar) und
+  Sicherheit (2 unpassend, 4 teilweise, davon 3 Eigenbetrieb Straßenreinigung).
+
+Vergleich mit dem 02.12.2026 (Vorschläge von Claude als Urteil, je Strang geschichtet, n = 215): passend 0,74
+(0,68–0,79), mit Teiltreffern 0,92 (0,88–0,95). Die Werte nach den Korrekturen liegen gleichauf; eine Verbesserung ist
+mit dieser Stichprobengröße nicht nachweisbar, eine Verschlechterung auch nicht. Die Urteile vom 02.12. stammen von
+Claude, die heutigen vom Auftraggeber; beide Runden sind deshalb nur eingeschränkt vergleichbar.
+
+Korrekturen nur nach Freigabe durch den Auftraggeber.
