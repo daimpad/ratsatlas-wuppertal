@@ -192,3 +192,27 @@ def test_stellen_nur_mit_weiterem_hinweis():
     assert "beteiligung" in themen(name="Verwendung des Bürger*innenbudgets 2025", amt=stelle)
     assert "soziales" not in themen(name="Entlastung der Betriebsleitung KIJU", gremien=ausschuss)
     assert "soziales" in themen(name="Monitoring APH 03/2026", gremien=ausschuss)
+
+
+def test_dritte_stichprobe_fehltreffer():
+    """Fehltreffer der dritten Stichprobe (Prüfung von Hand, Auswahl des Auftraggebers 08.12.2026). Erfundene Titel."""
+    themen = lambda name, **kw: {t["theme"] for t in vorlage(name, **kw)["themes"]}
+    assert "soziales" not in themen("Nutzung und Pflege des Platzes an der Musterstraße")
+    assert "soziales" not in themen("Grünpflege im Musterpark")
+    assert "soziales" in themen("Pflegesatzverhandlungen der Altenpflegeheime")
+    assert "kultur" not in themen("Bündnis gegen Sexismus – aktuelle Veranstaltungen im Oktober")
+    assert "kultur" in themen("Veranstaltung „Familienfest“ am Musterplatz")
+    assert themen("Streichung der Beigeordneten-Stelle für Kultur und Sport sowie Sicherheit und Ordnung") == set()
+    assert themen("Wahl eines Beigeordneten für den Geschäftsbereich Soziales, Jugend und Schule") == set()
+
+
+def test_ordnungsausschuss_nicht_bei_digitalisierung():
+    """Der Ausschuss für Ordnung, Bürgerservice und Digitalisierung vergibt kein Thema bei Digitalisierung und
+    Bürgerservice, wohl aber bei Ordnungsthemen ohne eigenes Stichwort (08.12.2026)."""
+    ausschuss = [topics.ORDNUNGSAUSSCHUSS]
+    themen = lambda name: {t["theme"] for t in vorlage(name, gremien=ausschuss)["themes"]}
+    assert "sicherheit" not in themen("Stand des geförderten Glasfaserausbaus in Wuppertal")
+    assert "sicherheit" not in themen("Vorstellung der Smart City-App")
+    assert "sicherheit" not in themen("Sachstandsbericht zur Situation im Einwohnermeldeamt")
+    assert "sicherheit" in themen("Betteln und Darbietungen an der Musterstraße")
+    assert "sicherheit" in themen("Digitale Parkraumkontrolle")
