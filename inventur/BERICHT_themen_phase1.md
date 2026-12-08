@@ -245,4 +245,20 @@ Vergleich mit dem 02.12.2026 (Vorschläge von Claude als Urteil, je Strang gesch
 mit dieser Stichprobengröße nicht nachweisbar, eine Verschlechterung auch nicht. Die Urteile vom 02.12. stammen von
 Claude, die heutigen vom Auftraggeber; beide Runden sind deshalb nur eingeschränkt vergleichbar.
 
-Korrekturen nur nach Freigabe durch den Auftraggeber.
+### Korrekturen (Auswahl des Auftraggebers 08.12.2026)
+
+Umgesetzt in `pipeline/topics.py`, nur mit `RATSATLAS_THEMEN_WUPPERTAL`:
+
+- Stichwort-Fehltreffer: „Pflege“ von Dingen (Pflege des Platzes, Grünpflege, Denkmalpflege) ergibt nicht Soziales;
+  „Veranstaltung“ bei Sexismus, Rassismus, Diskriminierung oder Gleichstellung ergibt nicht Kultur; Titel zur
+  Verwaltungsorganisation (Beigeordnete, Dezernate, Geschäftsverteilung) erhalten kein Thema über Stichwörter.
+- Gremium: Der Ausschuss für Ordnung, Bürgerservice und Digitalisierung vergibt „Sicherheit und Ordnung“ nicht bei
+  Titeln zu Digitalisierung, IT und Bürgerservice (Glasfaser, Smart City, Software, KI, Einwohnermeldeamt u. a.).
+  Ausgewählt war „nur mit weiterem Hinweis“ für diesen Ausschuss und den Betriebsausschuss Gebäudemanagement; die
+  Messung zeigte, dass dabei 170 überwiegend richtige Zuordnungen zu Bauen (Sanierungen, Schulbauten, Monitoring des
+  Gebäudemanagements) und richtige Ordnungsthemen ohne eigenes Stichwort (Betteln, Alkoholverbot, Diebstähle)
+  verloren gingen. Deshalb die engere Regel für den Ordnungsausschuss; das Gebäudemanagement bleibt unverändert
+  (Nr. 14 bleibt ein Fehltreffer).
+
+Wirkung (lokaler Stand 08.12.2026, 8.723 Vorlagen): 25 Vorlagen verlieren ein Thema (Sicherheit 17, Soziales 4,
+Kultur 3, übrige je 1, davon 4 Wahlen von Beigeordneten), keine gewinnt eines; ohne Thema 1.296 statt 1.278.

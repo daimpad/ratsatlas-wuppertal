@@ -152,6 +152,14 @@ QUERSCHNITT_AUSSCHUESSE = 4
 # und Grundstücke) und die Stelle Bürgerbeteiligung (Federführung auch fachfremder Vorlagen). Ihr Thema zählt nur, wenn
 # ein weiterer Hinweis (Amt, Gremium oder Stichwort) dasselbe Thema ergibt.
 NUR_MIT_WEITEREM_HINWEIS = frozenset({"Betriebsausschuss APH und KIJU", "001.11 Bürgerbeteiligung und Bürgerengagement"})
+# Der Ausschuss für Ordnung, Bürgerservice und Digitalisierung vergibt „Sicherheit und Ordnung“ nicht bei Vorlagen zu
+# Digitalisierung, IT und Bürgerservice (dritte Stichprobe, Auswahl des Auftraggebers 08.12.2026: Glasfaser,
+# Smart-City-App). Enger als NUR_MIT_WEITEREM_HINWEIS, weil der Ausschuss sonst überwiegend Ordnungsthemen ohne
+# eigenes Stichwort berät (Betteln, Alkoholverbot, Diebstähle); der Betriebsausschuss Gebäudemanagement bleibt, weil
+# er fast nur Bauvorhaben berät (Messung 08.12.2026: 170 Vorlagen hätten Bauen verloren)
+ORDNUNGSAUSSCHUSS = "Ausschuss für öffentliche Ordnung, Bürgerservice und Digitalisierung & Betriebsausschuss ESW"
+DIGITAL_BUERGERSERVICE = re.compile(r"digitalisierung|software|glasfaser|smart|\bki\b|urban\.ki|\bsap\b|\bit-|"
+                                    r"einwohnermeldeamt|straßenverkehrsamt|bürgerservice|bürgerbüro|k4k|abstimmung")
 # Barrierefreiheit an Haltestellen, Kreuzungen und Bordsteinen gehört zu Verkehr, nicht zu Soziales (Prüfung 01.12.2026)
 BARRIEREFREI_VERKEHR = re.compile(r"haltestelle|kreuzung|bordstein|querung|ampel|gehweg")
 # - Wörter, die nur einen Ort benennen („am Wilhelm-Dörpfeld-Gymnasium“, „im Bereich von Ampelkreuzungen“): zählen
@@ -162,6 +170,15 @@ ORT_DAVOR = re.compile(r"\b(?:am|an der|an den|im bereich (?:von|der)|in höhe|n
 PLAN = re.compile(r"bebauungsplan|flächennutzungsplan")
 # Bürgeranträge und Bürgeranregungen nach § 24 GO NRW: zusätzlich „Beteiligung“ (Entscheidung 01.12.2026). Enger als
 # maske.EINWOHNER_TITEL, das auch „Einwohnermeldeamt“ und jede „Anregung“ trifft
+# Fehltreffer über Stichwörter nach der dritten Stichprobe (Auswahl des Auftraggebers 08.12.2026), nur mit WUPPERTAL:
+# - „Pflege“ von Dingen (Pflege des Platzes, Grünpflege, Denkmalpflege) ist keine Pflege von Menschen
+PFLEGE_SACHE = re.compile(r"(?:grün|baum|denkmal|landschafts|brauchtums|straßen|park|beet|biotop)pflege|"
+                          r"pflege (?:des|der|von|und unterhaltung)\b")
+# - Veranstaltungen gegen Sexismus, Rassismus oder Diskriminierung sind kein Thema Kultur
+VERANSTALTUNG_ANLASS = re.compile(r"sexismus|rassismus|diskriminierung|gleichstellung")
+# - Verwaltungsorganisation (Beigeordnete, Dezernate, Geschäftsverteilung): die Namen der Geschäftsbereiche („für
+#   Kultur und Sport sowie Sicherheit und Ordnung“) ergeben kein Thema
+VERWALTUNGSORGANISATION = re.compile(r"beigeordnete|dezernat|geschäftsverteilung")
 PARAGRAPH_24 = re.compile(r"§ ?24 go|bürgerantrag|bürgeranregung|anregungen? und beschwerden?")
 KEYWORD_RX = {k: re.compile(v) for k, v in KEYWORDS.items()}
 KEYWORD_RX_WUPPERTAL = {k: re.compile(KEYWORDS_WUPPERTAL.get(k, v)) for k, v in KEYWORDS.items()}
@@ -197,6 +214,12 @@ def _nur_ort(title, m, thema):
     Titel eines Bebauungs- oder Flächennutzungsplans (Prüfung 01.12.2026)."""
     if thema == "verkehr" and PLAN.search(title):
         return True
+    if VERWALTUNGSORGANISATION.search(title):
+        return True
+    if thema == "soziales" and m.group(0) == "pflege" and PFLEGE_SACHE.search(title):
+        return True
+    if thema == "kultur" and m.group(0) == "veranstaltung" and VERANSTALTUNG_ANLASS.search(title):
+        return True
     if thema == "soziales" and m.group(0).startswith("barriere") and BARRIEREFREI_VERKEHR.search(title):
         return True
     # „Sicherheit“ in einem Titel über Verkehr („Sicherheit auf unseren Straßen – … Verkehrssituation“; zweite
@@ -223,6 +246,8 @@ def themes(p):
     gremien = {s.get("gremium"): _gremium_theme(s.get("gremium")) for s in p["process"]}
     querschnitt = WUPPERTAL and sum(1 for t in gremien.values() if t) >= QUERSCHNITT_AUSSCHUESSE
     for g, t in gremien.items():
+        if WUPPERTAL and g == ORDNUNGSAUSSCHUSS and DIGITAL_BUERGERSERVICE.search(title):
+            continue
         if t and not formalie and not querschnitt:
             hints.append((t, "gremium", g, "mittel", WUPPERTAL and g in NUR_MIT_WEITEREM_HINWEIS))
     for t, rx in (KEYWORD_RX_WUPPERTAL if WUPPERTAL else KEYWORD_RX).items():
