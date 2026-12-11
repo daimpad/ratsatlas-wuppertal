@@ -1,0 +1,711 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/thema/wirtschaft</id>
+<title>Ratsatlas Wuppertal – Wirtschaft und Finanzen</title>
+<subtitle>Neue Vorlagen und Beratungsergebnisse: Wirtschaft und Finanzen (Zuordnung abgeleitet)</subtitle>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/dossiers/wirtschaft.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/thema/wirtschaft-und-finanzen/"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36772#beratung-2026-12-09-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Gesundheit%2C%20Klima%2C%20Verbraucherschutz%20und%20Nachhaltigkeit</id>
+<title>Ausschuss für Umwelt, Gesundheit, Klima, Verbraucherschutz und Nachhaltigkeit: „geändert beschlossen“ – VO/1206/26/1-Neuf. Forstbetriebshof Oberbergische Straße [Hausnummer ausgelassen], Grundsatzbeschluss Vergabe der Planungsleistungen</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:hesselnberg#VO/1206/26/1-Neuf."/>
+<summary>Empfehlung/Anhörung am 2026-12-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36793#vorlage</id>
+<title>Neue Vorlage VO/1550/26: Neufassung der Gebührensatzung für den Friedhof der Stadt Wuppertal</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1550/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 103 - Grünflächen und Forsten · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36772#beratung-2026-12-03-Betriebsausschuss%20Geb%C3%A4udemanagement</id>
+<title>Betriebsausschuss Gebäudemanagement: „ungeändert beschlossen“ – VO/1206/26/1-Neuf. Forstbetriebshof Oberbergische Straße [Hausnummer ausgelassen], Grundsatzbeschluss Vergabe der Planungsleistungen</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:hesselnberg#VO/1206/26/1-Neuf."/>
+<summary>Empfehlung/Anhörung am 2026-12-03; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36727#beratung-2026-12-03-Betriebsausschuss%20Geb%C3%A4udemanagement</id>
+<title>Betriebsausschuss Gebäudemanagement: „Entgegennahme ohne Beschluss“ – VO/1489/26 Einbringung Wirtschaftsplan GMW 2027 im Kontext zum HSK</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1489/26"/>
+<summary>Entgegennahme o. B. am 2026-12-03; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36674#beratung-2026-12-03-Betriebsausschuss%20Geb%C3%A4udemanagement</id>
+<title>Betriebsausschuss Gebäudemanagement: „Entgegennahme ohne Beschluss“ – VO/1439/26 Monitoringbericht des Gebäudemanagements der Stadt Wuppertal (GMW) zum 30.09.2026</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1439/26"/>
+<summary>Entgegennahme o. B. am 2026-12-03; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36564#beratung-2026-12-03-Betriebsausschuss%20Geb%C3%A4udemanagement</id>
+<title>Betriebsausschuss Gebäudemanagement: „ungeändert beschlossen“ – VO/1346/26 Bestellung der stellvertretenden Betriebsleitung des Gebäudemanagements Wuppertal (GMW)</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1346/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-03; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36389#vorlage</id>
+<title>Neue Vorlage VO/1179/26: Wirtschaftsplan der Alten- und Altenpflegeheime der Stadt Wuppertal (APH) für das Jahr 2027 - stationärer Bereich und Fachbereich Senioren und Freizeit -</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1179/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb APH (Alten-u. Altenpflegeheime) · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36023#beratung-2026-12-03-Betriebsausschuss%20Geb%C3%A4udemanagement</id>
+<title>Betriebsausschuss Gebäudemanagement: „zur Beratung und Entscheidung verwiesen“ – VO/0838/26 Beschluss zur Finanzierung von Bau und Betrieb des Pina Bausch Zentrums</title>
+<updated>2026-12-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/0838/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-03; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36783#vorlage</id>
+<title>Neue Vorlage VO/1540/26: Wirtschaftlicher Schulbau in Wuppertal – verbindliche Standards, langfristige Bedarfsplanung und Kostenkontrolle für künftige Schulbauprojekte</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1540/26"/>
+<summary>Antrag FDP / WfW Rat AU · federführend: unbekannt · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36661#beratung-2026-12-02-BV%20Cronenberg</id>
+<title>BV Cronenberg: „geändert beschlossen“ – VO/1427/26 Verwendung von GFG Mitteln der Bezirksvertretung</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:cronenberg#VO/1427/26"/>
+<summary>Entscheidung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36597#beratung-2026-12-02-Betriebsausschuss%20APH%20und%20KIJU</id>
+<title>Betriebsausschuss APH und KIJU: „ungeändert beschlossen“ – VO/1373/26 Wirtschaftsplan 2027 KIJU</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1373/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36487#beratung-2026-12-02-Rechnungspr%C3%BCfungsausschuss</id>
+<title>Rechnungsprüfungsausschuss: „ungeändert beschlossen“ – VO/1272/26 Überprüfung der Wirtschaftlichen Jugendhilfe mit dem Fokus auf Vermögensschäden, Kostenerstattungen und Schnittstellenprozesse</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1272/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-12-02-BV%20Elberfeld</id>
+<title>BV Elberfeld: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-12-02-BV%20Cronenberg</id>
+<title>BV Cronenberg: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36772#beratung-2026-12-01-BV%20Barmen</id>
+<title>BV Barmen: „ungeändert beschlossen“ – VO/1206/26/1-Neuf. Forstbetriebshof Oberbergische Straße [Hausnummer ausgelassen], Grundsatzbeschluss Vergabe der Planungsleistungen</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:hesselnberg#VO/1206/26/1-Neuf."/>
+<summary>Empfehlung/Anhörung am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36703#beratung-2026-12-01-Ausschuss%20f%C3%BCr%20Soziales%2C%20Gleichstellung%20und%20Inklusion</id>
+<title>Ausschuss für Soziales, Gleichstellung und Inklusion: „Entgegennahme ohne Beschluss“ – VO/1467/26 Arbeitsmarktkonferenz "Künstliche Intelligenz und Gleichstellung"</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1467/26"/>
+<summary>Entgegennahme o. B. am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36701#beratung-2026-12-01-Ausschuss%20f%C3%BCr%20Soziales%2C%20Gleichstellung%20und%20Inklusion</id>
+<title>Ausschuss für Soziales, Gleichstellung und Inklusion: „Entgegennahme ohne Beschluss“ – VO/1465/26 Bericht zur Netzwerkveranstaltung „Perspektivwechsel - Begegnungen rund um Unternehmensnachfolge" am 22.10.2026</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1465/26"/>
+<summary>Entgegennahme o. B. am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-12-01-BV%20Ronsdorf</id>
+<title>BV Ronsdorf: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-12-01-BV%20Barmen</id>
+<title>BV Barmen: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36774#vorlage</id>
+<title>Neue Vorlage VO/1534/26: Wahl der Verbandsvorsteherin und des stellvertretenden Verbandsvorstehers des Zweckverbandes Bergisches Studieninstitut für kommunale Verwaltung (BSI)</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1534/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36772#vorlage</id>
+<title>Neue Vorlage VO/1206/26/1-Neuf.: Forstbetriebshof Oberbergische Straße [Hausnummer ausgelassen], Grundsatzbeschluss Vergabe der Planungsleistungen</title>
+<updated>2026-11-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:hesselnberg#VO/1206/26/1-Neuf."/>
+<summary>Beschlussvorlage · federführend: Ressort 103 - Grünflächen und Forsten · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36764#vorlage</id>
+<title>Neue Vorlage VO/1525/26: Gesellschafterversammlungen der Neue Effizienz gemeinnützige GmbH und Realer Wandel GmbH - Wirtschaftspläne 2027 und Abspaltung des operativen Geschäfts der Realer Wandel GmbH an die Neue Effizienz gemeinnützige GmbH</title>
+<updated>2026-11-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1525/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36759#vorlage</id>
+<title>Neue Vorlage VO/1520/26: Veräußerung der von der WSW Wuppertaler Stadtwerke GmbH mittelbar über die Gemeinschaftswerk Hattingen GmbH (GWH) gehaltenen Beteiligung an der Hochtemperatur-Kernkraftwerk GmbH (HKG) an die EWN Entsorgungswerk für Nuklearanlagen GmbH (EWN)</title>
+<updated>2026-11-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1520/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36743#vorlage</id>
+<title>Neue Vorlage VO/1504/26: Partielle Finanzierung von Fehlfahrten und Fehleinsätzen im Rettungsdienst durch die Kostenträger im Jahr 2026</title>
+<updated>2026-11-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1504/26"/>
+<summary>Beschlussvorlage · federführend: Geschäftsbereich 2.2 - Kultur und Sport &amp; Sicherheit und Ordnung · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36541#vorlage</id>
+<title>Neue Vorlage VO/1326/26: 14. Änderung der Gebührensatzung zur Wasserversorgungssatzung der Stadt Wuppertal</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1326/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb WAW (Wasser und Abwasser Wuppertal) · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-11-26-BV%20Uellendahl-Katernberg</id>
+<title>BV Uellendahl-Katernberg: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-26; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36739#vorlage</id>
+<title>Neue Vorlage VO/1463/26/1-A: Beantwortung der Anfrage der CDU-Fraktion "Sachstand Grundstück "Gelbe Villa" auch bekannt als Villa Lenzner, Robert-Koch-Platz [Hausnummer ausgelassen] vom 20.11.2026</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:clausen#VO/1463/26/1-A"/>
+<summary>Antwort auf Anfragen · federführend: Ressort 105 - Bauen und Wohnen · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36730#vorlage</id>
+<title>Neue Vorlage VO/1492/26: Wirtschaftsplan der Bundesgartenschau Wuppertal 2031 gGmbH für das Geschäftsjahr 2027</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1492/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36727#vorlage</id>
+<title>Neue Vorlage VO/1489/26: Einbringung Wirtschaftsplan GMW 2027 im Kontext zum HSK</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1489/26"/>
+<summary>Bericht · federführend: Eigenbetrieb GMW (Gebäudemanagement Wuppertal) · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-11-25-BV%20Vohwinkel</id>
+<title>BV Vohwinkel: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-25; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-11-25-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-25; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36154#vorlage</id>
+<title>Neue Vorlage VO/0959/26: Fünfte Satzung zur Änderung der Hundesteuersatzung der Stadt Wuppertal vom 16.12.2008</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0959/26"/>
+<summary>Beschlussvorlage · federführend: 400.1 Geschäftsbereichsbüro 4 · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36023#vorlage</id>
+<title>Neue Vorlage VO/0838/26: Beschluss zur Finanzierung von Bau und Betrieb des Pina Bausch Zentrums</title>
+<updated>2026-11-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/0838/26"/>
+<summary>Beschlussvorlage · federführend: Geschäftsbereich 2.2 - Kultur und Sport &amp; Sicherheit und Ordnung · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36724#vorlage</id>
+<title>Neue Vorlage VO/1486/26: Jahresabschluss der Windpark Westpfalz RMG Risk Management GmbH &amp; Co. KG für das Geschäftsjahr 2025</title>
+<updated>2026-11-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1486/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36659#vorlage</id>
+<title>Neue Vorlage VO/1425/26: Richtlinie für Beschaffungen der Bergischen Struktur- und Wirtschaftsförderungsgesellschaft mbH</title>
+<updated>2026-11-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1425/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-11-24-BV%20Oberbarmen</id>
+<title>BV Oberbarmen: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-11-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-11-24-BV%20Langerfeld-Beyenburg</id>
+<title>BV Langerfeld-Beyenburg: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-11-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-11-24-BV%20Heckinghausen</id>
+<title>BV Heckinghausen: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-11-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36703#vorlage</id>
+<title>Neue Vorlage VO/1467/26: Arbeitsmarktkonferenz "Künstliche Intelligenz und Gleichstellung"</title>
+<updated>2026-11-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1467/26"/>
+<summary>Bericht · federführend: Gleichstellungsstelle für Frau und Mann · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36701#vorlage</id>
+<title>Neue Vorlage VO/1465/26: Bericht zur Netzwerkveranstaltung „Perspektivwechsel - Begegnungen rund um Unternehmensnachfolge" am 22.10.2026</title>
+<updated>2026-11-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1465/26"/>
+<summary>Bericht · federführend: Gleichstellungsstelle für Frau und Mann · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36686#vorlage</id>
+<title>Neue Vorlage VO/1450/26: Wirtschaftsplan 2027 des Eigenbetriebes Wasser und Abwasser Wuppertal (WAW)</title>
+<updated>2026-11-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1450/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb WAW (Wasser und Abwasser Wuppertal) · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36583#vorlage</id>
+<title>Neue Vorlage VO/1363/26: Jahresabschluss der Lokalfunk Wuppertal Beteiligungsgesellschaft mbH für das Geschäftsjahr 2025</title>
+<updated>2026-11-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1363/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36459#vorlage</id>
+<title>Neue Vorlage VO/1247/26: Jahresabschluss des Zweckverbandes Bergische Volkshochschule für das Geschäftsjahr 2025</title>
+<updated>2026-11-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1247/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36699#vorlage</id>
+<title>Neue Vorlage VO/1463/26: Sachstand Grundstück „Gelbe Villa“, auch bekannt als Villa Lenzner, Robert-Koch-Platz [Hausnummer ausgelassen]</title>
+<updated>2026-11-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:clausen#VO/1463/26"/>
+<summary>Große Anfrage CDU · federführend: Ressort 000 - Büro OB · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36689#vorlage</id>
+<title>Neue Vorlage VO/1453/26: Neubestellung des Liquidators der Delphin Vermögensverwaltung GmbH &amp; Co. KG und der Delphin Verwaltungs GmbH</title>
+<updated>2026-11-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1453/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36652#vorlage</id>
+<title>Neue Vorlage VO/1420/26: Satzung über die Erhebung von Kostenersatz und Gebühren bei Einsätzen der Feuerwehr (Feuerwehrsatzung) vom 21.12.2026</title>
+<updated>2026-11-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1420/26"/>
+<summary>Beschlussvorlage · federführend: Stadtbetrieb 304 - Feuerwehr · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36684#vorlage</id>
+<title>Neue Vorlage VO/1448/26: Wirtschaftsplan der Historische Stadthalle Wuppertal Service GmbH für das Geschäftsjahr 2027</title>
+<updated>2026-11-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1448/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36683#vorlage</id>
+<title>Neue Vorlage VO/1447/26: Wirtschaftsplan der Historische Stadthalle Wuppertal GmbH für das Geschäftsjahr 2027</title>
+<updated>2026-11-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1447/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36682#vorlage</id>
+<title>Neue Vorlage VO/1446/26: Schloss Burg: Aktueller Stand zur Gründung einer gemeinnützigen Gesellschaft mit beschränkter Haftung (gGmbH)</title>
+<updated>2026-11-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1446/26"/>
+<summary>Bericht · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36678#vorlage</id>
+<title>Neue Vorlage VO/1443/26: 1. Fortschreibung 2027 Haushaltssicherungskonzept 2026-2036</title>
+<updated>2026-11-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1443/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 403 - Kämmerei · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36582#vorlage</id>
+<title>Neue Vorlage VO/1362/26: Jahresabschluss der Lokalfunk Wuppertal GmbH &amp; Co. KG für das Geschäftsjahr 2025</title>
+<updated>2026-11-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1362/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36543#vorlage</id>
+<title>Neue Vorlage VO/1328/26: 2. Satzung zur Änderung der Satzung über die Erhebung von Anschlussbeiträgen, Abwassergebühren und Kostenersatz für Grundstücksanschlüsse der Stadt Wuppertal</title>
+<updated>2026-11-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1328/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb WAW (Wasser und Abwasser Wuppertal) · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36674#vorlage</id>
+<title>Neue Vorlage VO/1439/26: Monitoringbericht des Gebäudemanagements der Stadt Wuppertal (GMW) zum 30.09.2026</title>
+<updated>2026-11-18T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1439/26"/>
+<summary>Bericht · federführend: 403.5 Beteiligungsmanagement · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36564#vorlage</id>
+<title>Neue Vorlage VO/1346/26: Bestellung der stellvertretenden Betriebsleitung des Gebäudemanagements Wuppertal (GMW)</title>
+<updated>2026-11-18T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1346/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36661#vorlage</id>
+<title>Neue Vorlage VO/1427/26: Verwendung von GFG Mitteln der Bezirksvertretung</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:cronenberg#VO/1427/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 000 - Büro OB · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36648#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1380/26/1-A Antwort auf die große Anfrage der Fraktion Die Linke - BUGA. Stand der Finanzplanung und mögliche Alternativen der Realisierung</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1380/26/1-A"/>
+<summary>Entgegennahme o. B. am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36625#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1396/26 Benennung eines weiteren Stellvertreter für den Ausschuss Stadtentwicklung, Wirtschaft Bauen und Standortmarketing</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1396/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36606#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1380/26 BuGa. Stand der Finanzplanung und mögliche Alternativen der Realisierung</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1380/26"/>
+<summary>Entgegennahme o. B. am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36521#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1306/26 Ergänzung zu VO/0608/26 – Finanzierung des Gesellschafterdarlehens an die Gemeinnützige Wohnungsbaugesellschaft mbH Wuppertal (gwg) aus der fortgeltenden Kreditermächtigung 2025</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1306/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36513#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1298/26 Änderung des Gesellschaftsvertrages der Versorger-Allianz 450 Beteiligungs GmbH &amp; Co. KG (VA 450)</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1298/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36512#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1297/26 Veräußerung der von der Trianel GmbH gehaltenen Beteiligung an der Trianel Gasspeicher Epe GmbH &amp; Co. KG (TGE)</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1297/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36504#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1289/26 Durchführungsbeschluss zum Bergischen Studieninstitut (BSI) - Überführung in einen Zweckverband zum 01.01.2027</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1289/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36498#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1283/26 Entlastung des Betriebsausschusses der Kinder- und Jugendwohngruppen der Stadt Wuppertal (KIJU) für das Geschäftsjahr 2025</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1283/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36453#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1242/26 Zusammenstellung der unerheblichen über- und außerplanmäßigen Mittelbereitstellungen gemäß § 83 GO NRW für den Zeitraum 18.04.2026 - 23.10.2026</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1242/26"/>
+<summary>Entgegennahme o. B. am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36290#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1086/26 Änderung des Gesellschaftsvertrages der Kooperationsgesellschaft Stadtwerke Bergisches Land mbH</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1086/26"/>
+<summary>Entgegennahme o. B. am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36110#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0917/26 Wirtschaftsplan der Alten- und Altenpflegeheime der Stadt Wuppertal (APH) für das Jahr 2026 - stationärer Bereich und Fachbereich Senioren und Freizeit -</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0917/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36648#vorlage</id>
+<title>Neue Vorlage VO/1380/26/1-A: Antwort auf die große Anfrage der Fraktion Die Linke - BUGA. Stand der Finanzplanung und mögliche Alternativen der Realisierung</title>
+<updated>2026-11-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1380/26/1-A"/>
+<summary>Antwort auf Anfragen · federführend: Geschäftsbereichsbüro 300 · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36636#vorlage</id>
+<title>Neue Vorlage VO/1406/26: Quartalsbericht III/2026 zum Handlungsprogramm Gewerbeflächen</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1406/26"/>
+<summary>Bericht · federführend: 101 Stadtentwicklung und Städtebau · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36634#vorlage</id>
+<title>Neue Vorlage VO/1404/26: Neufassung der Verwaltungsgebührensatzung</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1404/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 403 - Finanzen · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36625#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1396/26 Benennung eines weiteren Stellvertreter für den Ausschuss Stadtentwicklung, Wirtschaft Bauen und Standortmarketing</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1396/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36521#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1306/26 Ergänzung zu VO/0608/26 – Finanzierung des Gesellschafterdarlehens an die Gemeinnützige Wohnungsbaugesellschaft mbH Wuppertal (gwg) aus der fortgeltenden Kreditermächtigung 2025</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1306/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36513#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1298/26 Änderung des Gesellschaftsvertrages der Versorger-Allianz 450 Beteiligungs GmbH &amp; Co. KG (VA 450)</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1298/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36512#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1297/26 Veräußerung der von der Trianel GmbH gehaltenen Beteiligung an der Trianel Gasspeicher Epe GmbH &amp; Co. KG (TGE)</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1297/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36504#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1289/26 Durchführungsbeschluss zum Bergischen Studieninstitut (BSI) - Überführung in einen Zweckverband zum 01.01.2027</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1289/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36498#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1283/26 Entlastung des Betriebsausschusses der Kinder- und Jugendwohngruppen der Stadt Wuppertal (KIJU) für das Geschäftsjahr 2025</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1283/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36453#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „Entgegennahme ohne Beschluss“ – VO/1242/26 Zusammenstellung der unerheblichen über- und außerplanmäßigen Mittelbereitstellungen gemäß § 83 GO NRW für den Zeitraum 18.04.2026 - 23.10.2026</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1242/26"/>
+<summary>Entgegennahme o. B. am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36290#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „Entgegennahme ohne Beschluss“ – VO/1086/26 Änderung des Gesellschaftsvertrages der Kooperationsgesellschaft Stadtwerke Bergisches Land mbH</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1086/26"/>
+<summary>Entgegennahme o. B. am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36110#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/0917/26 Wirtschaftsplan der Alten- und Altenpflegeheime der Stadt Wuppertal (APH) für das Jahr 2026 - stationärer Bereich und Fachbereich Senioren und Freizeit -</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0917/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36568#beratung-2026-11-11-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „vertagen“ – VO/1350/26 Hilfen zur Erziehung in Wuppertal weiterentwickeln – passgenaue Hilfen, spezialisierte Angebote und wirksame Steuerung stärken</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1350/26"/>
+<summary>Entscheidung am 2026-11-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36625#vorlage</id>
+<title>Neue Vorlage VO/1396/26: Benennung eines weiteren Stellvertreter für den Ausschuss Stadtentwicklung, Wirtschaft Bauen und Standortmarketing</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1396/26"/>
+<summary>Antrag FDP / WfW Rat AU · federführend: unbekannt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36590#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/1302/26/1-A Antwort auf die Große Anfrage zum Investorenverfahren Zoosäle und weiteres Vorgehen</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1302/26/1-A"/>
+<summary>Entgegennahme o. B. am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36549#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/1332/26/1-A Antwort auf die Große Anfrage zur Umstellung auf das Abrechnungssystem SAP der Fraktion Die Linke</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1332/26/1-A"/>
+<summary>Entgegennahme o. B. am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36521#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1306/26 Ergänzung zu VO/0608/26 – Finanzierung des Gesellschafterdarlehens an die Gemeinnützige Wohnungsbaugesellschaft mbH Wuppertal (gwg) aus der fortgeltenden Kreditermächtigung 2025</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1306/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36513#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1298/26 Änderung des Gesellschaftsvertrages der Versorger-Allianz 450 Beteiligungs GmbH &amp; Co. KG (VA 450)</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1298/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36512#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1297/26 Veräußerung der von der Trianel GmbH gehaltenen Beteiligung an der Trianel Gasspeicher Epe GmbH &amp; Co. KG (TGE)</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1297/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36505#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/1290/26 Jahresabschluss der Regiobahn GmbH für das Geschäftsjahr 2025</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1290/26"/>
+<summary>Entgegennahme o. B. am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36504#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1289/26 Durchführungsbeschluss zum Bergischen Studieninstitut (BSI) - Überführung in einen Zweckverband zum 01.01.2027</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1289/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36498#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1283/26 Entlastung des Betriebsausschusses der Kinder- und Jugendwohngruppen der Stadt Wuppertal (KIJU) für das Geschäftsjahr 2025</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1283/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36495#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/1280/26 Bericht zur finanziellen Lage der Stadt Wuppertal zum 30.09.2026 (Finco)</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1280/26"/>
+<summary>Entgegennahme o. B. am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36489#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1274/26 Wirtschaftsplan 2027 der Bergischen Struktur- und Wirtschaftsförderungsgesellschaft mbH</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1274/26"/>
+<summary>Entscheidung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36483#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/1268/26 Sachstandsbericht zur HSK-Fortschreibung 2027</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1268/26"/>
+<summary>Entgegennahme o. B. am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36463#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1250/26 Entlastung des Aufsichtsrates der Bergischen Struktur- und Wirtschaftsförderungsgesellschaft mbH für das Geschäftsjahr 2025</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1250/26"/>
+<summary>Entscheidung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36461#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1249/26 Jahresabschluss der Bergischen Struktur- und Wirtschaftsförderungsgesellschaft mbH für das Geschäftsjahr 2025</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1249/26"/>
+<summary>Entscheidung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36453#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/1242/26 Zusammenstellung der unerheblichen über- und außerplanmäßigen Mittelbereitstellungen gemäß § 83 GO NRW für den Zeitraum 18.04.2026 - 23.10.2026</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1242/26"/>
+<summary>Entgegennahme o. B. am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#vorlage</id>
+<title>Neue Vorlage VO/1214/26: Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb ESW (Eigenbetrieb Straßenreinigung Wuppertal) · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36421#vorlage</id>
+<title>Neue Vorlage VO/1211/26: Wirtschaftsplan 2027 des Eigenbetriebes Straßenreinigung Wuppertal (ESW)</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1211/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb ESW (Eigenbetrieb Straßenreinigung Wuppertal) · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36290#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/1086/26 Änderung des Gesellschaftsvertrages der Kooperationsgesellschaft Stadtwerke Bergisches Land mbH</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1086/26"/>
+<summary>Entgegennahme o. B. am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36110#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/0917/26 Wirtschaftsplan der Alten- und Altenpflegeheime der Stadt Wuppertal (APH) für das Jahr 2026 - stationärer Bereich und Fachbereich Senioren und Freizeit -</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0917/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36606#vorlage</id>
+<title>Neue Vorlage VO/1380/26: BuGa. Stand der Finanzplanung und mögliche Alternativen der Realisierung</title>
+<updated>2026-11-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1380/26"/>
+<summary>Große Anfrage die Linke · federführend: unbekannt · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36597#vorlage</id>
+<title>Neue Vorlage VO/1373/26: Wirtschaftsplan 2027 KIJU</title>
+<updated>2026-11-06T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1373/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb KIJU (Kinder-und Jugendwohngruppen) · Stand: in Beratung</summary>
+</entry>
+</feed>

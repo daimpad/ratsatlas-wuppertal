@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0283-20-1-erg</id>
+<title>Vorlage VO/0283/20/1-Erg.: Bestellung der Mitglieder für den Aufsichtsrat der Tanztheater Wuppertal Pina Bausch GmbH</title>
+<subtitle>Verlauf der Vorlage VO/0283/20/1-Erg.: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2020-05-11T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0283-20-1-erg.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/0283/20/1-Erg."/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/23950#beratung-2020-05-11-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/0283/20/1-Erg. Bestellung der Mitglieder für den Aufsichtsrat der Tanztheater Wuppertal Pina Bausch GmbH</title>
+<updated>2020-05-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/0283/20/1-Erg."/>
+<summary>Entgegennahme o. B. am 2020-05-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/23950#beratung-2020-05-05-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/0283/20/1-Erg. Bestellung der Mitglieder für den Aufsichtsrat der Tanztheater Wuppertal Pina Bausch GmbH</title>
+<updated>2020-05-05T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/0283/20/1-Erg."/>
+<summary>Entgegennahme o. B. am 2020-05-05; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/23950#vorlage</id>
+<title>Neue Vorlage VO/0283/20/1-Erg.: Bestellung der Mitglieder für den Aufsichtsrat der Tanztheater Wuppertal Pina Bausch GmbH</title>
+<updated>2020-05-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/0283/20/1-Erg."/>
+<summary>Bericht · federführend: 403.5 Beteiligungsmanagement · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/23950#folge-VO%2F0283%2F20</id>
+<title>Beschlussvorlage VO/0283/20: Bestellung der Mitglieder für den Aufsichtsrat der Tanztheater Wuppertal Pina Bausch GmbH</title>
+<updated>2020-04-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/0283/20/1-Erg."/>
+<summary>Folgevorlage zu VO/0283/20/1-Erg.</summary>
+</entry>
+</feed>

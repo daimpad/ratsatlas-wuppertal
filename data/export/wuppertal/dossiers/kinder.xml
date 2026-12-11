@@ -1,0 +1,711 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/thema/kinder</id>
+<title>Ratsatlas Wuppertal – Kinder, Jugend und Familie</title>
+<subtitle>Neue Vorlagen und Beratungsergebnisse: Kinder, Jugend und Familie (Zuordnung abgeleitet)</subtitle>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/dossiers/kinder.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/thema/kinder-jugend-und-familie/"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36810#vorlage</id>
+<title>Neue Vorlage VO/1565/26: Ergebnis der Prüfung des gemeinsamen Antrags der Fraktionen die Linke und Bündnis90/Die Grünen vom 04.11.2026</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1565/26"/>
+<summary>Bericht · federführend: Ressort 208 - Kinder, Jugend und Familie · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36797#vorlage</id>
+<title>Neue Vorlage VO/1553/26: Online Wahl des Wuppertaler Jugendrats im November 2027</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1553/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 208 - Kinder, Jugend und Familie · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36597#beratung-2026-12-02-Betriebsausschuss%20APH%20und%20KIJU</id>
+<title>Betriebsausschuss APH und KIJU: „ungeändert beschlossen“ – VO/1373/26 Wirtschaftsplan 2027 KIJU</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1373/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36557#beratung-2026-12-02-Betriebsausschuss%20APH%20und%20KIJU</id>
+<title>Betriebsausschuss APH und KIJU: „Entgegennahme ohne Beschluss“ – VO/1339/26 III. Quartalsbericht 2026 KIJU</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1339/26"/>
+<summary>Entgegennahme o. B. am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36522#beratung-2026-12-02-Betriebsausschuss%20APH%20und%20KIJU</id>
+<title>Betriebsausschuss APH und KIJU: „ungeändert beschlossen“ – VO/1307/26 Entlastung der Betriebsleitung KIJU für das Geschäftsjahr 2025</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1307/26"/>
+<summary>Entscheidung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36487#beratung-2026-12-02-Rechnungspr%C3%BCfungsausschuss</id>
+<title>Rechnungsprüfungsausschuss: „ungeändert beschlossen“ – VO/1272/26 Überprüfung der Wirtschaftlichen Jugendhilfe mit dem Fokus auf Vermögensschäden, Kostenerstattungen und Schnittstellenprozesse</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1272/26"/>
+<summary>Empfehlung/Anhörung am 2026-12-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36721#beratung-2026-12-01-BV%20Barmen</id>
+<title>BV Barmen: „Entgegennahme ohne Beschluss“ – VO/1483/26 Bericht zum Jugendbudget Barmen</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:barmen#VO/1483/26"/>
+<summary>Entgegennahme o. B. am 2026-12-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36721#vorlage</id>
+<title>Neue Vorlage VO/1483/26: Bericht zum Jugendbudget Barmen</title>
+<updated>2026-11-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:barmen#VO/1483/26"/>
+<summary>Bericht · federführend: Ressort 000 - Büro OB · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36660#vorlage</id>
+<title>Neue Vorlage VO/1426/26: Sanierung Kinderspielplatz Weidenplatz</title>
+<updated>2026-11-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:friedrichsberg#VO/1426/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 103 - Grünflächen und Forsten · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36595#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1313/26/1-A Folgeanfrage zu Gewaltvorfällen in Wuppertaler Kindertageseinrichtungen - Antwort auf die große Anfrage</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1313/26/1-A"/>
+<summary>Entgegennahme o. B. am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36528#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1313/26 Folgeanfrage zu Gewaltvorfällen in Kindertageseinrichtungen</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1313/26"/>
+<summary>Entgegennahme o. B. am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36498#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1283/26 Entlastung des Betriebsausschusses der Kinder- und Jugendwohngruppen der Stadt Wuppertal (KIJU) für das Geschäftsjahr 2025</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1283/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36372#beratung-2026-11-16-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1154/26 Jahresabschluss Kinder- und Jugendwohngruppen der Stadt Wuppertal 2025</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1154/26"/>
+<summary>Entscheidung am 2026-11-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36498#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1283/26 Entlastung des Betriebsausschusses der Kinder- und Jugendwohngruppen der Stadt Wuppertal (KIJU) für das Geschäftsjahr 2025</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1283/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36372#beratung-2026-11-12-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1154/26 Jahresabschluss Kinder- und Jugendwohngruppen der Stadt Wuppertal 2025</title>
+<updated>2026-11-12T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1154/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-12; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36577#beratung-2026-11-11-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „ungeändert beschlossen“ – VO/1308/26/1-Neuf. Prüfauftrag: Personalausstattung von 120% im Bezirkssozialdienst (BSD) zur Sicherung des Kinderschutzes - Gemeinsamer Antrag der Fraktionen Die Linke und Bündnis 90/Die Grünen</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1308/26/1-Neuf."/>
+<summary>Entscheidung am 2026-11-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36568#beratung-2026-11-11-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „vertagen“ – VO/1350/26 Hilfen zur Erziehung in Wuppertal weiterentwickeln – passgenaue Hilfen, spezialisierte Angebote und wirksame Steuerung stärken</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1350/26"/>
+<summary>Entscheidung am 2026-11-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36545#beratung-2026-11-11-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1330/26 Einführung des Systems "LITTLE BIRD" als Digitalisierungslösung für den Bereich der Kinderbetreuung</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1330/26"/>
+<summary>Entgegennahme o. B. am 2026-11-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36539#beratung-2026-11-11-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „ungeändert beschlossen“ – VO/1324/26 Einrichtung einer öffentlich zugänglichen Outdoor-Gymbox für Jugendliche in Wuppertal</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1324/26"/>
+<summary>Entscheidung am 2026-11-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36509#beratung-2026-11-11-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1294/26 Vorstellung der Veranstaltungsreihe für Eltern in Migrant*innenselbstorganisationen  „Elternwissen gemeinsam Stärken“  – Präsentation</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1294/26"/>
+<summary>Entgegennahme o. B. am 2026-11-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36360#beratung-2026-11-11-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1146/26 Bericht zum Sachstand der Jugendberufsagentur (JUBA)</title>
+<updated>2026-11-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1146/26"/>
+<summary>Entgegennahme o. B. am 2026-11-11; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36498#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1283/26 Entlastung des Betriebsausschusses der Kinder- und Jugendwohngruppen der Stadt Wuppertal (KIJU) für das Geschäftsjahr 2025</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1283/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36372#beratung-2026-11-10-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „ungeändert beschlossen“ – VO/1154/26 Jahresabschluss Kinder- und Jugendwohngruppen der Stadt Wuppertal 2025</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1154/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36557#vorlage</id>
+<title>Neue Vorlage VO/1339/26: III. Quartalsbericht 2026 KIJU</title>
+<updated>2026-11-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1339/26"/>
+<summary>Bericht · federführend: Eigenbetrieb KIJU (Kinder-und Jugendwohngruppen) · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36597#vorlage</id>
+<title>Neue Vorlage VO/1373/26: Wirtschaftsplan 2027 KIJU</title>
+<updated>2026-11-06T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1373/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb KIJU (Kinder-und Jugendwohngruppen) · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36595#vorlage</id>
+<title>Neue Vorlage VO/1313/26/1-A: Folgeanfrage zu Gewaltvorfällen in Wuppertaler Kindertageseinrichtungen - Antwort auf die große Anfrage</title>
+<updated>2026-11-06T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1313/26/1-A"/>
+<summary>Antwort auf Anfragen · federführend: Stadtbetrieb 202 - Tageseinrichtungen für Kinder · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36509#beratung-2026-11-05-Ausschuss%20f%C3%BCr%20Chancengerechtigkeit%20und%20Integration</id>
+<title>Ausschuss für Chancengerechtigkeit und Integration: „Entgegennahme ohne Beschluss“ – VO/1294/26 Vorstellung der Veranstaltungsreihe für Eltern in Migrant*innenselbstorganisationen  „Elternwissen gemeinsam Stärken“  – Präsentation</title>
+<updated>2026-11-05T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1294/26"/>
+<summary>Entgegennahme o. B. am 2026-11-05; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36577#vorlage</id>
+<title>Neue Vorlage VO/1308/26/1-Neuf.: Prüfauftrag: Personalausstattung von 120% im Bezirkssozialdienst (BSD) zur Sicherung des Kinderschutzes - Gemeinsamer Antrag der Fraktionen Die Linke und Bündnis 90/Die Grünen</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1308/26/1-Neuf."/>
+<summary>Gemeinsamer Antrag Rat · federführend: unbekannt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36068#beratung-2026-11-04-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Gesundheit%2C%20Klima%2C%20Verbraucherschutz%20und%20Nachhaltigkeit</id>
+<title>Ausschuss für Umwelt, Gesundheit, Klima, Verbraucherschutz und Nachhaltigkeit: „geändert beschlossen“ – VO/0879/26 Hitzeschutz an Kitas, Schulen sowie Alten- und Pflegeeinrichtungen konsequent ausbauen</title>
+<updated>2026-11-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0879/26"/>
+<summary>Empfehlung/Anhörung am 2026-11-04; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36568#vorlage</id>
+<title>Neue Vorlage VO/1350/26: Hilfen zur Erziehung in Wuppertal weiterentwickeln – passgenaue Hilfen, spezialisierte Angebote und wirksame Steuerung stärken</title>
+<updated>2026-11-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1350/26"/>
+<summary>Gemeinsamer Antrag Rat · federführend: unbekannt · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36487#vorlage</id>
+<title>Neue Vorlage VO/1272/26: Überprüfung der Wirtschaftlichen Jugendhilfe mit dem Fokus auf Vermögensschäden, Kostenerstattungen und Schnittstellenprozesse</title>
+<updated>2026-11-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1272/26"/>
+<summary>Antrag CDU · federführend: unbekannt · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36545#vorlage</id>
+<title>Neue Vorlage VO/1330/26: Einführung des Systems "LITTLE BIRD" als Digitalisierungslösung für den Bereich der Kinderbetreuung</title>
+<updated>2026-10-29T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1330/26"/>
+<summary>Bericht · federführend: Stadtbetrieb 202 - Tageseinrichtungen für Kinder · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36539#vorlage</id>
+<title>Neue Vorlage VO/1324/26: Einrichtung einer öffentlich zugänglichen Outdoor-Gymbox für Jugendliche in Wuppertal</title>
+<updated>2026-10-29T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1324/26"/>
+<summary>Antrag CDU · federführend: unbekannt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36528#vorlage</id>
+<title>Neue Vorlage VO/1313/26: Folgeanfrage zu Gewaltvorfällen in Kindertageseinrichtungen</title>
+<updated>2026-10-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1313/26"/>
+<summary>Große Anfrage AfD · federführend: unbekannt · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36522#vorlage</id>
+<title>Neue Vorlage VO/1307/26: Entlastung der Betriebsleitung KIJU für das Geschäftsjahr 2025</title>
+<updated>2026-10-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1307/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb KIJU (Kinder-und Jugendwohngruppen) · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36509#vorlage</id>
+<title>Neue Vorlage VO/1294/26: Vorstellung der Veranstaltungsreihe für Eltern in Migrant*innenselbstorganisationen  „Elternwissen gemeinsam Stärken“  – Präsentation</title>
+<updated>2026-10-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1294/26"/>
+<summary>Bericht · federführend: Ressort 204 - Zuwanderung und Integration · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36498#vorlage</id>
+<title>Neue Vorlage VO/1283/26: Entlastung des Betriebsausschusses der Kinder- und Jugendwohngruppen der Stadt Wuppertal (KIJU) für das Geschäftsjahr 2025</title>
+<updated>2026-10-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1283/26"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36438#beratung-2026-10-14-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „ungeändert beschlossen“ – VO/1227/26 Instandsetzung der Rutsche auf dem „Spielplatz Gutenbergplatz“ - Gemeinsamer Antrag der Fraktionen SPD, CDU, BÜNDNIS 90/DIE GRÜNEN, Die Linke und des Vertreters der FDP</title>
+<updated>2026-10-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:arrenberg#VO/1227/26"/>
+<summary>Entscheidung am 2026-10-14; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36436#beratung-2026-10-14-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „Entgegennahme ohne Beschluss“ – VO/1225/26 Rutenbecker Weg - Verkehrssicherheit Radverkehr und Jugendfarm</title>
+<updated>2026-10-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:sonnborn#VO/1225/26"/>
+<summary>Entgegennahme o. B. am 2026-10-14; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36372#beratung-2026-10-14-Betriebsausschuss%20APH%20und%20KIJU</id>
+<title>Betriebsausschuss APH und KIJU: „ungeändert beschlossen“ – VO/1154/26 Jahresabschluss Kinder- und Jugendwohngruppen der Stadt Wuppertal 2025</title>
+<updated>2026-10-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1154/26"/>
+<summary>Empfehlung/Anhörung am 2026-10-14; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36036#beratung-2026-10-13-Ausschuss%20f%C3%BCr%20Soziales%2C%20Gleichstellung%20und%20Inklusion</id>
+<title>Ausschuss für Soziales, Gleichstellung und Inklusion: „Entgegennahme ohne Beschluss“ – VO/0851/26 Regierungsentwurf eines Ersten Gesetzes zur Strukturreform der Kinder- und Jugendhilfe (1. KJHSRG)</title>
+<updated>2026-10-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0851/26"/>
+<summary>Entgegennahme o. B. am 2026-10-13; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36438#vorlage</id>
+<title>Neue Vorlage VO/1227/26: Instandsetzung der Rutsche auf dem „Spielplatz Gutenbergplatz“ - Gemeinsamer Antrag der Fraktionen SPD, CDU, BÜNDNIS 90/DIE GRÜNEN, Die Linke und des Vertreters der FDP</title>
+<updated>2026-10-06T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:arrenberg#VO/1227/26"/>
+<summary>Gemeinsamer Antrag BV · federführend: Ressort 000 - Büro OB · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36436#vorlage</id>
+<title>Neue Vorlage VO/1225/26: Rutenbecker Weg - Verkehrssicherheit Radverkehr und Jugendfarm</title>
+<updated>2026-10-06T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:sonnborn#VO/1225/26"/>
+<summary>Bericht · federführend: Ressort 104 - Straßen und Verkehr · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36372#vorlage</id>
+<title>Neue Vorlage VO/1154/26: Jahresabschluss Kinder- und Jugendwohngruppen der Stadt Wuppertal 2025</title>
+<updated>2026-09-29T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1154/26"/>
+<summary>Beschlussvorlage · federführend: Eigenbetrieb KIJU (Kinder-und Jugendwohngruppen) · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36188#beratung-2026-09-28-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0988/26 ISEK Barmen – Umsetzung des Teilprojektes Mehrgenerationenpark am Heubruch "Felssporn"</title>
+<updated>2026-09-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:barmen-mitte#VO/0988/26"/>
+<summary>Entscheidung am 2026-09-28; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36120#beratung-2026-09-28-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0926/26 Annahme einer Sachspende in Form von 300 Eintrittskarten für eine Vorstellung des Weihnachtscircus Wuppertal für einkommensschwache und bedürftige Familien</title>
+<updated>2026-09-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0926/26"/>
+<summary>Entscheidung am 2026-09-28; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36188#beratung-2026-09-24-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/0988/26 ISEK Barmen – Umsetzung des Teilprojektes Mehrgenerationenpark am Heubruch "Felssporn"</title>
+<updated>2026-09-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:barmen-mitte#VO/0988/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36120#beratung-2026-09-24-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/0926/26 Annahme einer Sachspende in Form von 300 Eintrittskarten für eine Vorstellung des Weihnachtscircus Wuppertal für einkommensschwache und bedürftige Familien</title>
+<updated>2026-09-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0926/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36365#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1088/26-A Antwort auf die Große Anfrage der Fraktion Bündnis 90/Die Grünen vom 03.09.2026</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1088/26-A"/>
+<summary>Entgegennahme o. B. am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36348#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1137/26 Bericht zur Umsetzung der Verfahrenslotsung Inklusion und zum Stand einer inklusiven Jugendhilfeentwicklung</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1137/26"/>
+<summary>Entgegennahme o. B. am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36326#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1115/26 Anfrage des Jugendrings Wuppertal e. V. "Sozialverträglicher Zugang zu Wuppertaler Freibädern"</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1115/26"/>
+<summary>Entgegennahme o. B. am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36323#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1115/26-A Antwort auf die Anfrage des Jugendrings Wuppertal e. V. vom 31.08.2026 - Sozialverträglicher Zugang zu Wuppertaler Freibädern</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1115/26-A"/>
+<summary>Entgegennahme o. B. am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36293#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/1088/26 Aktuelle Situation in den Bezirkssozialdiensten</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1088/26"/>
+<summary>Entgegennahme o. B. am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36188#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „ungeändert beschlossen“ – VO/0988/26 ISEK Barmen – Umsetzung des Teilprojektes Mehrgenerationenpark am Heubruch "Felssporn"</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:barmen-mitte#VO/0988/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36120#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „ungeändert beschlossen“ – VO/0926/26 Annahme einer Sachspende in Form von 300 Eintrittskarten für eine Vorstellung des Weihnachtscircus Wuppertal für einkommensschwache und bedürftige Familien</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0926/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36096#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/0856/26/1-A Antwort auf die Große Anfrage der Ratsfraktion die Linke</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0856/26/1-A"/>
+<summary>Entgegennahme o. B. am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36041#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/0856/26 Umsetzungsstand, Rahmenbedingungen und Kriterien zur bedarfsgerechten Ausgestaltung der Offenen Ganztagsschule (OGS) in Wuppertal</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0856/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36036#beratung-2026-09-23-Jugendhilfeausschuss</id>
+<title>Jugendhilfeausschuss: „Entgegennahme ohne Beschluss“ – VO/0851/26 Regierungsentwurf eines Ersten Gesetzes zur Strukturreform der Kinder- und Jugendhilfe (1. KJHSRG)</title>
+<updated>2026-09-23T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0851/26"/>
+<summary>Entgegennahme o. B. am 2026-09-23; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36365#vorlage</id>
+<title>Neue Vorlage VO/1088/26-A: Antwort auf die Große Anfrage der Fraktion Bündnis 90/Die Grünen vom 03.09.2026</title>
+<updated>2026-09-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1088/26-A"/>
+<summary>Antwort auf Anfragen · federführend: Ressort 208 - Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36360#vorlage</id>
+<title>Neue Vorlage VO/1146/26: Bericht zum Sachstand der Jugendberufsagentur (JUBA)</title>
+<updated>2026-09-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1146/26"/>
+<summary>Bericht · federführend: 400.1 Geschäftsbereichsbüro 4 · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36327#beratung-2026-09-22-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Controlling%20%26%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Controlling &amp; Betriebsausschuss WAW: „Entgegennahme ohne Beschluss“ – VO/1100/26-A Antwort auf die Große Anfrage der CDU-Fraktion vom 08.09.2026 - Offene Unterhaltsanforderungen im Bereich Unterhaltsvorschuss</title>
+<updated>2026-09-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1100/26-A"/>
+<summary>Entgegennahme o. B. am 2026-09-22; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36327#vorlage</id>
+<title>Neue Vorlage VO/1100/26-A: Antwort auf die Große Anfrage der CDU-Fraktion vom 08.09.2026 - Offene Unterhaltsanforderungen im Bereich Unterhaltsvorschuss</title>
+<updated>2026-09-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1100/26-A"/>
+<summary>Antwort auf Anfragen · federführend: Ressort 208 - Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36348#vorlage</id>
+<title>Neue Vorlage VO/1137/26: Bericht zur Umsetzung der Verfahrenslotsung Inklusion und zum Stand einer inklusiven Jugendhilfeentwicklung</title>
+<updated>2026-09-18T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1137/26"/>
+<summary>Bericht · federführend: Ressort 208 - Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36188#beratung-2026-09-17-Ausschuss%20f%C3%BCr%20Stadtentwicklung%2C%20Wirtschaft%2C%20Bauen%20und%20Standortmarketing</id>
+<title>Ausschuss für Stadtentwicklung, Wirtschaft, Bauen und Standortmarketing: „ungeändert beschlossen“ – VO/0988/26 ISEK Barmen – Umsetzung des Teilprojektes Mehrgenerationenpark am Heubruch "Felssporn"</title>
+<updated>2026-09-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:barmen-mitte#VO/0988/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36326#vorlage</id>
+<title>Neue Vorlage VO/1115/26: Anfrage des Jugendrings Wuppertal e. V. "Sozialverträglicher Zugang zu Wuppertaler Freibädern"</title>
+<updated>2026-09-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1115/26"/>
+<summary>Antrag gewähltes Mitglied · federführend: Ressort 208 - Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36096#beratung-2026-09-16-Ausschuss%20f%C3%BCr%20Schule%20und%20Bildung</id>
+<title>Ausschuss für Schule und Bildung: „Entgegennahme ohne Beschluss“ – VO/0856/26/1-A Antwort auf die Große Anfrage der Ratsfraktion die Linke</title>
+<updated>2026-09-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0856/26/1-A"/>
+<summary>Entgegennahme o. B. am 2026-09-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36068#beratung-2026-09-16-Ausschuss%20f%C3%BCr%20Umwelt%2C%20Gesundheit%2C%20Klima%2C%20Verbraucherschutz%20und%20Nachhaltigkeit</id>
+<title>Ausschuss für Umwelt, Gesundheit, Klima, Verbraucherschutz und Nachhaltigkeit: „vertagen“ – VO/0879/26 Hitzeschutz an Kitas, Schulen sowie Alten- und Pflegeeinrichtungen konsequent ausbauen</title>
+<updated>2026-09-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0879/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36068#beratung-2026-09-16-Ausschuss%20f%C3%BCr%20Schule%20und%20Bildung</id>
+<title>Ausschuss für Schule und Bildung: „vertagen“ – VO/0879/26 Hitzeschutz an Kitas, Schulen sowie Alten- und Pflegeeinrichtungen konsequent ausbauen</title>
+<updated>2026-09-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0879/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36041#beratung-2026-09-16-Ausschuss%20f%C3%BCr%20Schule%20und%20Bildung</id>
+<title>Ausschuss für Schule und Bildung: „Entgegennahme ohne Beschluss“ – VO/0856/26 Umsetzungsstand, Rahmenbedingungen und Kriterien zur bedarfsgerechten Ausgestaltung der Offenen Ganztagsschule (OGS) in Wuppertal</title>
+<updated>2026-09-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0856/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36323#vorlage</id>
+<title>Neue Vorlage VO/1115/26-A: Antwort auf die Anfrage des Jugendrings Wuppertal e. V. vom 31.08.2026 - Sozialverträglicher Zugang zu Wuppertaler Freibädern</title>
+<updated>2026-09-11T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1115/26-A"/>
+<summary>Antwort auf Anfragen · federführend: Ressort 208 - Kinder, Jugend und Familie · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36306#beratung-2026-09-09-BV%20Cronenberg</id>
+<title>BV Cronenberg: „Entgegennahme ohne Beschluss“ – VO/1012/26 1-A Antwort auf Umgestürzter Baum in unmittelbarer Nähe des Kinderspielplatzes "Cronenfeld-Samba Trasse" - Große Anfrage der CDU-Fraktion</title>
+<updated>2026-09-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenfeld#VO/1012/26%201-A"/>
+<summary>Entgegennahme o. B. am 2026-09-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36286#beratung-2026-09-09-BV%20Elberfeld</id>
+<title>BV Elberfeld: „geändert beschlossen“ – VO/1083/26 Attraktivierung des Spielplatzes im Von-der-Heydt-Park: Ergänzung von Spiel-, Sport- und Bewegungsangeboten für ältere Kinder und Jugendliche (inkl. Prüfauftrag Minitore) - Antrag der CDU Fraktion</title>
+<updated>2026-09-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:elberfeld#VO/1083/26"/>
+<summary>Entscheidung am 2026-09-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36272#beratung-2026-09-09-BV%20Elberfeld</id>
+<title>BV Elberfeld: „ungeändert beschlossen“ – VO/1069/26 Veranstaltung "Kinderrechtetag 2026" am 18.09.2026 auf dem Laurentiusplatz</title>
+<updated>2026-09-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/1069/26"/>
+<summary>Entscheidung am 2026-09-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36210#beratung-2026-09-09-BV%20Cronenberg</id>
+<title>BV Cronenberg: „Entgegennahme ohne Beschluss“ – VO/1012/26 Umgestürzter Baum in unmittelbarer Nähe des Kinderspielplatzes "Cronenfeld-Samba Trasse" - Große Anfrage der CDU-Fraktion</title>
+<updated>2026-09-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenfeld#VO/1012/26"/>
+<summary>Entgegennahme o. B. am 2026-09-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36157#beratung-2026-09-09-BV%20Cronenberg</id>
+<title>BV Cronenberg: „vertagen“ – VO/0962/26 Fußballtore, Ballspielfläche Unterkirchen, Spielplatz Unterkirchen - Antrag der AfD-Fraktion</title>
+<updated>2026-09-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenberg#VO/0962/26"/>
+<summary>Entscheidung am 2026-09-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36306#vorlage</id>
+<title>Neue Vorlage VO/1012/26 1-A: Antwort auf Umgestürzter Baum in unmittelbarer Nähe des Kinderspielplatzes "Cronenfeld-Samba Trasse" - Große Anfrage der CDU-Fraktion</title>
+<updated>2026-09-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenfeld#VO/1012/26%201-A"/>
+<summary>Antwort auf Anfragen · federführend: Ressort 103 - Grünflächen und Forsten · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36188#beratung-2026-09-08-BV%20Barmen</id>
+<title>BV Barmen: „ungeändert beschlossen“ – VO/0988/26 ISEK Barmen – Umsetzung des Teilprojektes Mehrgenerationenpark am Heubruch "Felssporn"</title>
+<updated>2026-09-08T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:barmen-mitte#VO/0988/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-08; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36096#vorlage</id>
+<title>Neue Vorlage VO/0856/26/1-A: Antwort auf die Große Anfrage der Ratsfraktion die Linke</title>
+<updated>2026-09-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0856/26/1-A"/>
+<summary>Bericht · federführend: Stadtbetrieb 206 - Schulen · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36293#vorlage</id>
+<title>Neue Vorlage VO/1088/26: Aktuelle Situation in den Bezirkssozialdiensten</title>
+<updated>2026-09-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1088/26"/>
+<summary>Große Anfrage B90/Grüne · federführend: unbekannt · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36286#vorlage</id>
+<title>Neue Vorlage VO/1083/26: Attraktivierung des Spielplatzes im Von-der-Heydt-Park: Ergänzung von Spiel-, Sport- und Bewegungsangeboten für ältere Kinder und Jugendliche (inkl. Prüfauftrag Minitore) - Antrag der CDU Fraktion</title>
+<updated>2026-09-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:elberfeld#VO/1083/26"/>
+<summary>Antrag CDU · federführend: Ressort 000 - Büro OB · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36188#vorlage</id>
+<title>Neue Vorlage VO/0988/26: ISEK Barmen – Umsetzung des Teilprojektes Mehrgenerationenpark am Heubruch "Felssporn"</title>
+<updated>2026-09-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:barmen-mitte#VO/0988/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 103 - Grünflächen und Forsten · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36272#vorlage</id>
+<title>Neue Vorlage VO/1069/26: Veranstaltung "Kinderrechtetag 2026" am 18.09.2026 auf dem Laurentiusplatz</title>
+<updated>2026-09-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/1069/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 104 - Straßen und Verkehr · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36218#beratung-2026-09-02-BV%20Elberfeld-West</id>
+<title>BV Elberfeld-West: „ungeändert beschlossen“ – VO/1018/26 Prüfauftrag zur Wiederherstellung der Nutzungsfähigkeit bzw. Verbesserung des Spielplatzes Garterlaie - Gemeinsamer Antrag der Fraktionen SPD, CDU, BÜNDNIS90/DIE GRÜNEN, Die Linke und des Vertreters der FDP</title>
+<updated>2026-09-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:sonnborn#VO/1018/26"/>
+<summary>Entscheidung am 2026-09-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36189#beratung-2026-09-02-Betriebsausschuss%20APH%20und%20KIJU</id>
+<title>Betriebsausschuss APH und KIJU: „Entgegennahme ohne Beschluss“ – VO/0989/26 II. Quartalsbericht 2026 KIJU</title>
+<updated>2026-09-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0989/26"/>
+<summary>Entgegennahme o. B. am 2026-09-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36068#beratung-2026-09-02-Betriebsausschuss%20APH%20und%20KIJU</id>
+<title>Betriebsausschuss APH und KIJU: „abgelehnt“ – VO/0879/26 Hitzeschutz an Kitas, Schulen sowie Alten- und Pflegeeinrichtungen konsequent ausbauen</title>
+<updated>2026-09-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0879/26"/>
+<summary>Empfehlung/Anhörung am 2026-09-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36203#beratung-2026-09-01-BV%20Heckinghausen</id>
+<title>BV Heckinghausen: „ungeändert beschlossen“ – VO/1005/26 Trinkwasserbrunnen am Spielplatz gegenüber des Toelleturms</title>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:heckinghausen#VO/1005/26"/>
+<summary>Entscheidung am 2026-09-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36218#vorlage</id>
+<title>Neue Vorlage VO/1018/26: Prüfauftrag zur Wiederherstellung der Nutzungsfähigkeit bzw. Verbesserung des Spielplatzes Garterlaie - Gemeinsamer Antrag der Fraktionen SPD, CDU, BÜNDNIS90/DIE GRÜNEN, Die Linke und des Vertreters der FDP</title>
+<updated>2026-08-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:sonnborn#VO/1018/26"/>
+<summary>Gemeinsamer Antrag BV · federführend: Ressort 000 - Büro OB · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36210#vorlage</id>
+<title>Neue Vorlage VO/1012/26: Umgestürzter Baum in unmittelbarer Nähe des Kinderspielplatzes "Cronenfeld-Samba Trasse" - Große Anfrage der CDU-Fraktion</title>
+<updated>2026-08-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenfeld#VO/1012/26"/>
+<summary>Große Anfrage CDU · federführend: Ressort 000 - Büro OB · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36203#vorlage</id>
+<title>Neue Vorlage VO/1005/26: Trinkwasserbrunnen am Spielplatz gegenüber des Toelleturms</title>
+<updated>2026-08-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:heckinghausen#VO/1005/26"/>
+<summary>Gemeinsamer Antrag BV · federführend: unbekannt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36189#vorlage</id>
+<title>Neue Vorlage VO/0989/26: II. Quartalsbericht 2026 KIJU</title>
+<updated>2026-08-20T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0989/26"/>
+<summary>Bericht · federführend: Eigenbetrieb KIJU (Kinder-und Jugendwohngruppen) · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36157#vorlage</id>
+<title>Neue Vorlage VO/0962/26: Fußballtore, Ballspielfläche Unterkirchen, Spielplatz Unterkirchen - Antrag der AfD-Fraktion</title>
+<updated>2026-08-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:cronenberg#VO/0962/26"/>
+<summary>Antrag AfD · federführend: Ressort 000 - Büro OB · Stand: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36120#vorlage</id>
+<title>Neue Vorlage VO/0926/26: Annahme einer Sachspende in Form von 300 Eintrittskarten für eine Vorstellung des Weihnachtscircus Wuppertal für einkommensschwache und bedürftige Familien</title>
+<updated>2026-08-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0926/26"/>
+<summary>Beschlussvorlage · federführend: Ressort 000 - Büro OB · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36068#beratung-2026-07-13-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „zur Vorberatung verwiesen“ – VO/0879/26 Hitzeschutz an Kitas, Schulen sowie Alten- und Pflegeeinrichtungen konsequent ausbauen</title>
+<updated>2026-07-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0879/26"/>
+<summary>Entscheidung am 2026-07-13; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35963#beratung-2026-07-13-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0782/26 Einrichtung von Familiengrundschulzentren in Wuppertal</title>
+<updated>2026-07-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0782/26"/>
+<summary>Entscheidung am 2026-07-13; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35952#beratung-2026-07-13-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0771/26 Betriebskostenzuschüsse 2026 an die Träger der offenen Kinder- und Jugendarbeit</title>
+<updated>2026-07-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0771/26"/>
+<summary>Entscheidung am 2026-07-13; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35800#beratung-2026-07-13-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0629/26 Kinderspielplatz Klippe – Sozialer Zusammenhalt Heckinghausen/Langerfeld-West</title>
+<updated>2026-07-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:rauental#VO/0629/26"/>
+<summary>Entscheidung am 2026-07-13; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35779#beratung-2026-07-13-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0609/26 ISEK Vohwinkel – Aufwertung Corneliuspark und Kinderspielplatz Corneliusstraße</title>
+<updated>2026-07-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:vohwinkel-mitte#VO/0609/26"/>
+<summary>Entscheidung am 2026-07-13; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35552#beratung-2026-07-13-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0406/26 Änderung der Satzung über die Erhebung von Elternbeiträgen für den Besuch von Angeboten der offenen Ganztagsschule im Primarbereich der Stadt Wuppertal (Elternbeitragssatzung OGS)</title>
+<updated>2026-07-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0406/26"/>
+<summary>Entscheidung am 2026-07-13; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36068#beratung-2026-07-09-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „zur Vorberatung verwiesen“ – VO/0879/26 Hitzeschutz an Kitas, Schulen sowie Alten- und Pflegeeinrichtungen konsequent ausbauen</title>
+<updated>2026-07-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0879/26"/>
+<summary>Entgegennahme o. B. am 2026-07-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35963#beratung-2026-07-09-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/0782/26 Einrichtung von Familiengrundschulzentren in Wuppertal</title>
+<updated>2026-07-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0782/26"/>
+<summary>Empfehlung/Anhörung am 2026-07-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+</feed>
