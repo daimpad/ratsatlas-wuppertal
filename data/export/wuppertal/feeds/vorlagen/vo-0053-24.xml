@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0053-24</id>
+<title>Vorlage VO/0053/24: Verkehrslenkungsplanungen während der Zeit des Ausbaus der L 419</title>
+<subtitle>Verlauf der Vorlage VO/0053/24: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2024-02-13T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0053-24.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:ronsdorf#VO/0053/24"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/31214#beratung-2024-02-13-Ausschuss%20f%C3%BCr%20Verkehr</id>
+<title>Ausschuss für Verkehr: „Entgegennahme ohne Beschluss“ – VO/0053/24 Verkehrslenkungsplanungen während der Zeit des Ausbaus der L 419</title>
+<updated>2024-02-13T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:ronsdorf#VO/0053/24"/>
+<summary>Entgegennahme o. B. am 2024-02-13; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/31214#folge-VO%2F0053%2F24%2F1-A</id>
+<title>Antwort auf Anfragen VO/0053/24/1-A: Antwort auf die Große Anfrage zur Verkehrsplanung während der Zeit des Ausbaus der L 419" (VO/0053/24)</title>
+<updated>2024-01-18T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:ronsdorf#VO/0053/24"/>
+<summary>Folgevorlage zu VO/0053/24 (aus der Referenz abgeleitet; Zusatz „1-A“ (A: vermutlich Antwort))</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/31214#vorlage</id>
+<title>Neue Vorlage VO/0053/24: Verkehrslenkungsplanungen während der Zeit des Ausbaus der L 419</title>
+<updated>2024-01-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=bezirk:ronsdorf#VO/0053/24"/>
+<summary>Große Anfrage B90/Grüne · federführend: Ressort 000 - Büro OB · Stand: in Beratung</summary>
+</entry>
+</feed>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0103-22</id>
+<title>Vorlage VO/0103/22: Große Anfrage: "Missbrauch im Sport"</title>
+<subtitle>Verlauf der Vorlage VO/0103/22: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2022-02-10T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0103-22.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0103/22"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/26791#beratung-2022-02-10-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/0103/22 Große Anfrage: "Missbrauch im Sport"</title>
+<updated>2022-02-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0103/22"/>
+<summary>Entgegennahme o. B. am 2022-02-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/26791#folge-VO%2F0103%2F22-1-A</id>
+<title>Antwort auf Anfragen VO/0103/22-1-A: Antwort auf die Große Anfrage: "Missbrauch im Sport"</title>
+<updated>2022-02-07T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0103/22"/>
+<summary>Folgevorlage zu VO/0103/22 (aus der Referenz abgeleitet; Zusatz „1-A“ (A: vermutlich Antwort))</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/26791#vorlage</id>
+<title>Neue Vorlage VO/0103/22: Große Anfrage: "Missbrauch im Sport"</title>
+<updated>2022-01-31T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0103/22"/>
+<summary>Große Anfrage Freie Wähler · federführend: unbekannt · Stand: in Beratung</summary>
+</entry>
+</feed>

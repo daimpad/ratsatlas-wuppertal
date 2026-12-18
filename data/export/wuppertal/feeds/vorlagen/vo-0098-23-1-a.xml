@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0098-23-1-a</id>
+<title>Vorlage VO/0098/23/1-A: Pina Bausch Zentrum Antwort auf die Große Anfrage der Fraktion DIE LINKE vom 15.03.2023</title>
+<subtitle>Verlauf der Vorlage VO/0098/23/1-A: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2023-05-03T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0098-23-1-a.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/0098/23/1-A"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/29807#beratung-2023-05-03-Ausschuss%20f%C3%BCr%20Kultur</id>
+<title>Ausschuss für Kultur: „Entgegennahme ohne Beschluss“ – VO/0098/23/1-A Pina Bausch Zentrum Antwort auf die Große Anfrage der Fraktion DIE LINKE vom 15.03.2023</title>
+<updated>2023-05-03T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/0098/23/1-A"/>
+<summary>Entgegennahme o. B. am 2023-05-03; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/29807#beratung-2023-03-27-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „zur Beratung und Entscheidung verwiesen“ – VO/0098/23/1-A Pina Bausch Zentrum Antwort auf die Große Anfrage der Fraktion DIE LINKE vom 15.03.2023</title>
+<updated>2023-03-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/0098/23/1-A"/>
+<summary>Entgegennahme o. B. am 2023-03-27; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/29807#vorlage</id>
+<title>Neue Vorlage VO/0098/23/1-A: Pina Bausch Zentrum Antwort auf die Große Anfrage der Fraktion DIE LINKE vom 15.03.2023</title>
+<updated>2023-03-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ortsteil:elberfeld#VO/0098/23/1-A"/>
+<summary>Antwort auf Anfragen · federführend: Geschäftsbereich 2.2 - Kultur und Sport &amp; Sicherheit und Ordnung · Stand: in Beratung</summary>
+</entry>
+</feed>

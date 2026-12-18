@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0191-22</id>
+<title>Vorlage VO/0191/22: Mittel für den Integrationsausschuss</title>
+<subtitle>Verlauf der Vorlage VO/0191/22: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2022-03-24T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0191-22.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0191/22"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/26886#beratung-2022-03-24-Integrationsausschuss</id>
+<title>Integrationsausschuss: „vertagen“ – VO/0191/22 Mittel für den Integrationsausschuss</title>
+<updated>2022-03-24T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0191/22"/>
+<summary>Entscheidung am 2022-03-24; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/26886#vorlage</id>
+<title>Neue Vorlage VO/0191/22: Mittel für den Integrationsausschuss</title>
+<updated>2022-02-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0191/22"/>
+<summary>Antrag gewähltes Mitglied · federführend: Ressort 204 - Zuwanderung und Integration · Stand: in Beratung</summary>
+</entry>
+</feed>

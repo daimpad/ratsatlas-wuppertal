@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-1660-23</id>
+<title>Vorlage VO/1660/23: Smart-City-Strategie</title>
+<subtitle>Verlauf der Vorlage VO/1660/23: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2023-03-06T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-1660-23.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2023#VO/1660/23"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/28509#beratung-2023-03-06-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „vertagen“ – VO/1660/23 Smart-City-Strategie</title>
+<updated>2023-03-06T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2023#VO/1660/23"/>
+<summary>Entscheidung am 2023-03-06; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/28509#beratung-2023-03-02-Hauptausschuss</id>
+<title>Hauptausschuss: „zurückgestellt“ – VO/1660/23 Smart-City-Strategie</title>
+<updated>2023-03-02T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2023#VO/1660/23"/>
+<summary>Empfehlung/Anhörung am 2023-03-02; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/28509#beratung-2023-02-28-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Betriebsausschuss WAW: „vertagen“ – VO/1660/23 Smart-City-Strategie</title>
+<updated>2023-02-28T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2023#VO/1660/23"/>
+<summary>Empfehlung/Anhörung am 2023-02-28; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/28509#vorlage</id>
+<title>Neue Vorlage VO/1660/23: Smart-City-Strategie</title>
+<updated>2023-01-25T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2023#VO/1660/23"/>
+<summary>Beschlussvorlage · federführend: 402 - Amt für Informationstechnik und Digitalisierung · Stand: in Beratung</summary>
+</entry>
+</feed>

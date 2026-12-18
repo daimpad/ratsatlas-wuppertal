@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0819-21</id>
+<title>Vorlage VO/0819/21: Klimafolgenanpassung -  Hitze in der Stadt</title>
+<subtitle>Verlauf der Vorlage VO/0819/21: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2021-08-19T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0819-21.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0819/21"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/25543#beratung-2021-08-19-Ausschuss%20f%C3%BCr%20Wirtschaft%2C%20Arbeit%20und%20Nachhaltigkeit</id>
+<title>Ausschuss für Wirtschaft, Arbeit und Nachhaltigkeit: „Entgegennahme ohne Beschluss“ – VO/0819/21 Klimafolgenanpassung -  Hitze in der Stadt</title>
+<updated>2021-08-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0819/21"/>
+<summary>Entgegennahme o. B. am 2021-08-19; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/25543#beratung-2021-05-27-Ausschuss%20f%C3%BCr%20Wirtschaft%2C%20Arbeit%20und%20Nachhaltigkeit</id>
+<title>Ausschuss für Wirtschaft, Arbeit und Nachhaltigkeit: „vertagen“ – VO/0819/21 Klimafolgenanpassung -  Hitze in der Stadt</title>
+<updated>2021-05-27T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0819/21"/>
+<summary>Entgegennahme o. B. am 2021-05-27; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/25543#folge-VO%2F0819%2F21%2F1-A</id>
+<title>Antwort auf Anfragen VO/0819/21/1-A: Klimafolgenanpassung -  Hitze in der Stadt</title>
+<updated>2021-05-26T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0819/21"/>
+<summary>Folgevorlage zu VO/0819/21 (aus der Referenz abgeleitet; Zusatz „1-A“ (A: vermutlich Antwort))</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/25543#vorlage</id>
+<title>Neue Vorlage VO/0819/21: Klimafolgenanpassung -  Hitze in der Stadt</title>
+<updated>2021-05-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0819/21"/>
+<summary>Große Anfrage B90/Grüne · federführend: unbekannt · Stand: in Beratung</summary>
+</entry>
+</feed>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0073-22</id>
+<title>Vorlage VO/0073/22: Antrag gem. § 24 GO NRW -  Angemessene Kalkulation der Fernwärmepreise unter Berücksichtigung der tatsächlichen Beschaffungskosten</title>
+<subtitle>Verlauf der Vorlage VO/0073/22: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2022-02-09T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0073-22.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0073/22"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/26755#beratung-2022-02-09-Hauptausschuss</id>
+<title>Hauptausschuss: „Entgegennahme ohne Beschluss“ – VO/0073/22 Antrag gem. § 24 GO NRW -  Angemessene Kalkulation der Fernwärmepreise unter Berücksichtigung der tatsächlichen Beschaffungskosten</title>
+<updated>2022-02-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0073/22"/>
+<summary>Entgegennahme o. B. am 2022-02-09; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/26755#vorlage</id>
+<title>Neue Vorlage VO/0073/22: Antrag gem. § 24 GO NRW -  Angemessene Kalkulation der Fernwärmepreise unter Berücksichtigung der tatsächlichen Beschaffungskosten</title>
+<updated>2022-01-19T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0073/22"/>
+<summary>Bericht · federführend: 403.5 Beteiligungsmanagement · Stand: in Beratung</summary>
+</entry>
+</feed>
