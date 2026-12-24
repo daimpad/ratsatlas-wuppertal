@@ -6,6 +6,7 @@ __pycache__/
 # Rohdaten (Cache des Abrufs, nur lokal bzw. im Workflow-Zwischenspeicher) und Build wie in Köln;
 # OParl-Lizenz ungeklärt (CLAUDE.md 8), daher nichts aus data/raw, data/build oder data/export versionieren
 data/raw/
+data/nachtrag/
 data/build/
 data/export/
 dist/
