@@ -1,0 +1,165 @@
+"""Nachtrag: Antworten der OParl-Schnittstelle, die der Auftraggeber im Browser gespeichert hat, in den Bestand
+einspielen (`python3 -m pipeline nachtrag`). Übergangsweg, solange der automatische Abruf an der Browserprüfung vor
+oparl.wuppertal.de scheitert (HTTP 403, `cf-mitigated: challenge`, festgestellt 24.12.2026; Auswahl des Auftraggebers).
+
+Dieser Schritt stellt keine Anfrage und umgeht die Prüfung nicht: Er liest nur Dateien aus config.NACHTRAG_ORDNER.
+- Eingelesen werden Listenseiten (`data`: Vorlagen oder Sitzungen) und einzelne Vorlagen oder Sitzungen des Bodys der
+  Stadt. Eine gespeicherte Prüfseite („Just a moment…“), anderes HTML, unlesbares JSON oder Objekte einer anderen
+  Quelle brechen den ganzen Schritt ab, bevor etwas geschrieben wird.
+- Vorhandenes wird nur durch eine neuere Fassung ersetzt (`modified`), der Schritt ist daher beliebig wiederholbar, und
+  ein später gelungener Abruf wird nicht überschrieben. Zeitraum und Beratungen wie beim Abruf (sessionnet).
+- Der Abrufzustand (config.ZUSTAND) bleibt unverändert: Der nächste gelungene Abruf holt alles seit dem letzten
+  eigenen Abruf erneut. In STAND.json zählt `abruf_ok` weiter als letzter vollständiger Abruf.
+- In den Ordner gehören nur die Dateien eines Durchgangs, sonst täuscht eine alte Seite 2 über eine fehlende hinweg.
+- Am Ende stehen die Adressen, die noch fehlen (Folgeseiten der Vorlagenliste, verwiesene unbekannte Sitzungen).
+
+`python3 -m pipeline nachtrag-adressen` nennt die Adresse, mit der man beginnt."""
+import json
+from datetime import datetime, timedelta, timezone
+
+from . import config, sessionnet
+from .fetch import _write
+
+LISTEN = {"papers": "Vorlagen", "meetings": "Sitzungen"}
+PRUEFSEITE = ("just a moment", "challenges.cloudflare.com", "cf-chl")
+
+
+class NachtragUngueltig(ValueError):
+    """Eine Datei ist kein brauchbarer Nachtrag; es wurde nichts geschrieben."""
+
+
+def _basis():
+    """Adresse des Bodys ohne Schema: Die Kennungen der Quelle beginnen mit http://, die Abrufe mit https://."""
+    return config.OPARL_BODY.partition("://")[2].rstrip("/") + "/"
+
+
+def _liste_von(kennung):
+    """„papers“ oder „meetings“ einer Kennung oder Listenadresse dieses Bodys, sonst None."""
+    if not isinstance(kennung, str) or not kennung.partition("://")[2].startswith(_basis()):
+        return None
+    name = kennung.partition("://")[2][len(_basis()):].replace("?", "/").split("/")[0]
+    return name if name in LISTEN else None
+
+
+def _https(url):
+    return "https://" + url.partition("://")[2] if config.OPARL_BODY.startswith("https://") else url
+
+
+def _lesen(pfad):
+    """(Liste, Objekte, Seitenzahl, Folgeadresse) einer Datei; ohne Seitenzahl bei einzelnen Objekten."""
+    text = pfad.read_text(encoding="utf-8-sig", errors="replace")
+    if any(z in text[:20000].lower() for z in PRUEFSEITE):
+        raise NachtragUngueltig(f"{pfad.name}: gespeicherte Browserprüfung statt der Daten; die Seite nach bestandener "
+                                "Prüfung erneut speichern")
+    try:
+        d = json.loads(text)
+    except (ValueError, RecursionError) as e:
+        art = "HTML-Seite" if text.lstrip().startswith("<") else "kein lesbares JSON"
+        raise NachtragUngueltig(f"{pfad.name}: {art}; bitte die Rohdaten speichern (Seite speichern als …)") from e
+    seite = folge = None
+    if isinstance(d, dict) and isinstance(d.get("data"), list):
+        objekte = d["data"]
+        links = d.get("links") if isinstance(d.get("links"), dict) else {}
+        folge = links["next"] if isinstance(links.get("next"), str) else None
+        blatt = d["pagination"].get("currentPage") if isinstance(d.get("pagination"), dict) else None
+        seite = blatt if isinstance(blatt, int) else _seite(links["self"] if isinstance(links.get("self"), str) else "")
+    else:
+        objekte = [d]
+    namen = {_liste_von(o.get("id")) if isinstance(o, dict) else None for o in objekte}
+    if None in namen or len(namen) > 1:
+        raise NachtragUngueltig(f"{pfad.name}: keine Vorlagen oder Sitzungen aus {config.OPARL_BODY}")
+    return (namen.pop() if namen else None), objekte, seite, folge
+
+
+def _neuer(neu, alt):
+    """Ersetzt `neu` die vorhandene Fassung? Bei unlesbarem Zeitpunkt nur, wenn es noch keine Fassung gibt."""
+    if alt is None:
+        return True
+    a, n = sessionnet._zeit(alt.get("modified")), sessionnet._zeit(neu.get("modified"))
+    return a is not None and n is not None and n > a
+
+
+def _auswahl(objekte, bestand):
+    """Je Kennung die neueste Fassung, soweit neuer als der Bestand."""
+    wahl = {}
+    for o in objekte:
+        if _neuer(o, wahl.get(o["id"], bestand.get(o["id"]))):
+            wahl[o["id"]] = o
+    return list(wahl.values())
+
+
+def _seite(url):
+    """Seitenzahl einer Listenadresse (ohne `page`: 1)."""
+    teil = [t[5:] for t in url.partition("?")[2].split("&") if t.startswith("page=")]
+    return int(teil[0]) if teil and teil[0].isdigit() else 1
+
+
+def startadresse(seit=None):
+    """Vorlagen, die seit dem letzten eigenen Abruf (abzüglich der Überlappung) geändert wurden. Ohne Abrufzustand
+    (Arbeitsumgebung) muss RATSATLAS_NACHTRAG_SEIT den Zeitpunkt nennen."""
+    seit = seit or config.NACHTRAG_SEIT or sessionnet._zustand().get("papers")
+    t = sessionnet._zeit(seit)
+    if t is None:
+        raise SystemExit("Kein Zeitpunkt des letzten Abrufs: RATSATLAS_NACHTRAG_SEIT setzen, z. B. "
+                         "2026-12-09T22:00:00+00:00")
+    t = t.astimezone(timezone.utc) - (timedelta() if config.NACHTRAG_SEIT else sessionnet.UEBERLAPPUNG)
+    return sessionnet._mit_parametern(f"{config.OPARL_BODY}/papers",
+                                      modified_since=t.strftime("%Y-%m-%dT%H:%M:%S+00:00"))
+
+
+def adressen():
+    print("Im Browser öffnen und als Datei speichern:\n  " + startadresse())
+
+
+def _fehlende_seiten(seiten):
+    """Folgeseiten der Vorlagenliste, die nicht unter den Dateien sind; `seiten`: (Seitenzahl, Folgeadresse). Den
+    Filter `modified_since` gibt die Quelle in Folgeadressen womöglich nicht oder unkodiert weiter (sessionnet.
+    _filter_in_folgeadresse), er wird deshalb aus der Startadresse ergänzt."""
+    da = {n for n, _ in seiten}
+    fehlt = sorted((f for _, f in seiten if f and _seite(f) not in da), key=_seite)
+    try:
+        gesetzt = startadresse().partition("?")[2]
+    except SystemExit:
+        return [_https(f) for f in fehlt]
+    return [f"{config.OPARL_BODY}/papers?{gesetzt}&page={_seite(f)}" for f in fehlt]
+
+
+def einspielen():
+    """Führt alle Dateien aus config.NACHTRAG_ORDNER mit dem Bestand zusammen; liefert die Zahlen des Laufs."""
+    dateien = sorted(config.NACHTRAG_ORDNER.glob("*.json")) if config.NACHTRAG_ORDNER.is_dir() else []
+    if not dateien:
+        print(f"Kein Nachtrag in {config.NACHTRAG_ORDNER}; Bestand unverändert.")
+        return None
+    if not config.PAPERS.exists():
+        raise SystemExit(f"Fehlt: {config.PAPERS} – ein Nachtrag ergänzt nur einen vorhandenen Bestand.")
+    gelesen, seiten = {k: [] for k in LISTEN}, []
+    for pfad in dateien:   # erst alles prüfen, dann schreiben
+        name, objekte, seite, folge = _lesen(pfad)
+        if name:
+            gelesen[name] += objekte
+        if name == "papers" and seite:   # Listenseite, keine einzelne Vorlage
+            seiten.append((seite, folge))
+
+    neue = _auswahl(gelesen["papers"], sessionnet._jsonl_lesen(config.PAPERS))
+    papers, neu, geaendert, geloescht, draussen = sessionnet._zusammenfuehren(config.PAPERS, neue, voll=False,
+                                                                              zeitraum=True)
+    pfad = config.RAW / "meetings_roh.jsonl"
+    sitzungen = sessionnet._jsonl_lesen(pfad)
+    neue_sitzungen = _auswahl(gelesen["meetings"], sitzungen)
+    sitzungen.update({m["id"]: m for m in neue_sitzungen})
+    if neue or neue_sitzungen:
+        _write(config.PAPERS, "".join(json.dumps(p, ensure_ascii=False) + "\n" for p in papers))
+        _write(pfad, "".join(json.dumps(m, ensure_ascii=False) + "\n" for m in sitzungen.values()))
+        sessionnet.beratungen(papers, sessionnet.sitzungen_kurz(sitzungen.values()))
+        # `papers` nach `abruf_ok`: Die Seite nennt den Datenstand dann „teilweise aktualisiert“ (export._abruf_teilweise)
+        jetzt = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        sessionnet._stand_setzen(papers=jetzt, nachtrag={"zeit": jetzt, "vorlagen": len(neue),
+                                                         "sitzungen": len(neue_sitzungen)})
+    fehlende_sitzungen = [_https(k) for k in sessionnet.sitzungsverweise(neue)
+                          if k not in sitzungen and _liste_von(k) == "meetings"]
+    fehlt = _fehlende_seiten(seiten) + fehlende_sitzungen
+    print(f"Nachtrag aus {len(dateien)} Dateien: {neu} neue, {geaendert} geänderte, {geloescht} gelöschte Vorlagen, "
+          f"{draussen} außerhalb des Zeitraums; {len(neue_sitzungen)} neue oder geänderte Sitzungen.")
+    if fehlt:
+        print("Noch fehlend, im Browser öffnen und speichern:\n  " + "\n  ".join(fehlt))
+    return {"neu": neu, "geaendert": geaendert, "sitzungen": len(neue_sitzungen), "fehlt": fehlt}

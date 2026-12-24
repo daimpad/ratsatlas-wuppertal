@@ -5,7 +5,7 @@ import sys
 # Jeder Schritt, der externe Server abfragt, läuft über pipeline/abruf.py (fetch) oder ist abgeschaltet: ersetzt
 # (Bonner Quelle bzw. später Phase) oder Zusatzthema in config.ZUSATZTHEMEN aus. Nicht übernommen: geo-koeln,
 # bplan-koeln, ebenen, ebenen-laden, verify-bonn (Kölner Module bzw. Bonner Verifikation; Inventur Phase 0, Abschnitt 4).
-from . import aenderungen, amtskopf, anliegen, dokumente, paket, verifikation, baustellen, besetzung, build, check, config, dossier, export, kandidaten, kontext, haushaltsplan, haushalt_wuppertal, kurzfassung, seo, sessionnet, soll, wahlen
+from . import aenderungen, amtskopf, anliegen, dokumente, nachtrag, paket, verifikation, baustellen, besetzung, build, check, config, dossier, export, kandidaten, kontext, haushaltsplan, haushalt_wuppertal, kurzfassung, seo, sessionnet, soll, wahlen
 from . import themenseiten
 from .themenseiten import digital, kinder, klima, kultur, schule, sicherheit, soziales, verkehr_wuppertal, wirtschaft, wohnen
 
@@ -23,6 +23,9 @@ STEPS = {
     "schaetzung": sessionnet.schaetzung_ausgeben,
     # Änderungsprotokoll (CLAUDE.md 5.1): papers.jsonl gegen den Stand des vorigen Laufs, keine Anfrage
     "aenderungen": aenderungen.protokollieren,
+    # im Browser gespeicherte Antworten einspielen (24.12.2026, Übergang bei HTTP 403), ohne Netz; danach `aenderungen`
+    "nachtrag": nachtrag.einspielen,
+    "nachtrag-adressen": nachtrag.adressen,
     # Anlagen der Vorlagen (auxiliaryFile): laden, Text nur lokal, PDF löschen; eigener Lauf nach `fetch`, gesperrt ohne
     # RATSATLAS_STADT_INFORMIERT=ja und RATSATLAS_PDF_FREIGEGEBEN=ja (pipeline/dokumente.py)
     "dokumente": dokumente.holen,

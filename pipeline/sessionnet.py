@@ -997,6 +997,18 @@ def _jsonl_lesen(pfad):
         return {o["id"]: o for o in map(json.loads, f) if isinstance(o, dict) and isinstance(o.get("id"), str)}
 
 
+def sitzungen_kurz(sitzungen):
+    """Schreibt `meetings.json` (Bonner Kurzformat) ohne gelöschte Sitzungen; liefert die ungekürzten Sitzungen (für
+    beratungen). Auch für den Nachtrag aus dem Browser (nachtrag.py)."""
+    meetings = [m for m in sitzungen if not m.get("deleted")]
+    keep = ("id", "name", "meetingState", "cancelled", "start", "end", "organization", "web")
+    _write(config.MEETINGS, json.dumps(
+        [{**{k: m.get(k) for k in keep}, "cancelled": bool(absage(m)), "cancelled_quelle": absage(m),
+          "invitation": _einladung(m),
+          "agenda_items": len(m.get("agendaItem") or [])} for m in meetings], ensure_ascii=False))
+    return meetings
+
+
 def fetch_meetings(body, papers):
     """Sitzungen (Entscheidung 13.11.2026), nicht die ganze Liste:
     1. die ersten config.ABRUF_SITZUNGSSEITEN Seiten der Sitzungsliste (künftige Termine; Stufe 4); einmal, solange der
@@ -1135,12 +1147,7 @@ def fetch_meetings(body, papers):
             geholt.add(m["id"])
             fehlend.pop(k, None)
             verweigert.pop(k, None)
-        meetings = [m for m in cache.values() if not m.get("deleted")]
-        keep = ("id", "name", "meetingState", "cancelled", "start", "end", "organization", "web")
-        _write(config.MEETINGS, json.dumps(
-            [{**{k: m.get(k) for k in keep}, "cancelled": bool(absage(m)), "cancelled_quelle": absage(m),
-              "invitation": _einladung(m),
-              "agenda_items": len(m.get("agendaItem") or [])} for m in meetings], ensure_ascii=False))
+        meetings = sitzungen_kurz(cache.values())
         terms = body.get("legislativeTerm") or []
         terms = [t for t in terms if isinstance(t, dict)]
         _write(config.LEGISLATIVE_TERMS, json.dumps(terms, ensure_ascii=False))
