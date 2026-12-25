@@ -219,3 +219,31 @@ def test_fehlende_folgeseite_der_sitzungen(lage):
     datei("p.json", seite([vorlage(1)], nummer=2))   # Seite 2 der anderen Liste zählt nicht
     adresse, = nachtrag.kuerzen()
     assert adresse.startswith(f"{BODY}/meetings?") and adresse.endswith("&page=2")
+
+
+def test_termin_aus_der_tagesordnung(lage):
+    """Vorlage unverändert (`modified`), aber nachträglich auf Tagesordnungen: offener Termin und erneute Beratung."""
+    v = vorlage(1)
+    v["consultation"] = [{"id": f"{B}/consultations/1", "role": "Entscheidung"},
+                         {**vorlage(1)["consultation"][0], "id": f"{B}/consultations/2"}]
+    config.PAPERS.write_text(json.dumps(v) + "\n", encoding="utf-8")
+
+    def top(i, beratung, angelegt):
+        return {"id": f"{B}/agendaitems/{i}", "number": "1", "result": f"Ergebnis {i}", "public": True,
+                "consultation": f"{B}/consultations/{beratung}", "created": angelegt}
+    rat = {**sitzung(7), "agendaItem": [top(70, 1, "2026-11-01T10:00:00+01:00"),
+                                        top(71, 2, "2026-12-05T10:00:00+01:00")]}
+    alt = {**sitzung(8), "agendaItem": [top(80, 2, "2026-11-01T10:00:00+01:00")]}   # älter als die Vorlage
+    datei("m.json", seite([rat, alt]))
+    for _ in range(2):   # wiederholbar
+        lauf()
+        sessionnet.beratungen(list(jsonl(config.PAPERS).values()),
+                              sessionnet.sitzungen_kurz(sessionnet._jsonl_lesen(config.RAW / "meetings_roh.jsonl").values()))
+        folge = jsonl(config.PAPERS)[f"{B}/papers/vo/1"]["consultation"]
+        assert [(c["id"][-1], c["agendaItem"].rpartition("/")[2], c.get("_aus_sitzung")) for c in folge] == \
+            [("1", "70", "termin"), ("2", "1", None), ("2", "71", "neu")]
+        zeilen = [json.loads(z) for z in config.BERATUNGEN.read_text(encoding="utf-8").splitlines()]
+        assert [z["uri"].rpartition("/")[2] for z in zeilen] == ["1", "2", "2#2"]
+        assert (zeilen[0]["agendaItem"]["result"], zeilen[2]["agendaItem"]["result"]) == ("Ergebnis 70", "Ergebnis 71")
+    from pipeline import aenderungen
+    assert aenderungen._beratungen(jsonl(config.PAPERS)[f"{B}/papers/vo/1"]) == aenderungen._beratungen(v)
