@@ -45,7 +45,7 @@ EINWOHNER_TITEL = re.compile(r"bürgerantrag|einwohner|anregung|beschwerde", re.
 OHNE_NR = "[Hausnummer ausgelassen]"
 NAME_AUS = "[Name ausgelassen]"
 # Vorlagen, deren Titel eine Privatperson nennt; gilt auch für Zusätze derselben Nummer („…/1-Neuf.“)
-OHNE_NAME = frozenset({"VO/1456/26"})
+OHNE_NAME = frozenset({"VO/0266/25", "VO/1456/26"})
 PERSON = re.compile(r"\b(?:Herrn?|Frau)(?:(?:\s+(?:von|van|vom|de|der|den))*\s+[A-ZÄÖÜ][\w.’'-]*)+")
 # Bauaufsicht, Umwelt und Grünflächen sowie Umweltschutz (Wuppertal, Ressorts 103, 105 und 106; siehe oben): Titel nennen oft private
 # Baugrundstücke mit Hausnummer. Namen laut Quelle z. B. „Ressort 105 - Baurecht, Grundstücke und Wohnen“.
