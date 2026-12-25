@@ -26,8 +26,8 @@ jede Angabe verweist auf ihr Quellobjekt.
   ris.wuppertal.de.
 - Erster Vollabruf (Nacht 16./17.11.2026): 1.311 Anfragen in gut einer Stunde, ohne Fehler; mittlere Antwortzeit
   4,6 s je Vorlagenseite.
-- Danach täglich nachts zwischen 23 und 1 Uhr aus GitHub Actions, nur geänderte Objekte (`modified_since`); eine
-  Verbindung, Abstand zwischen den Anfragen, Pausen und Abbruch bei Fehlern oder Anzeichen einer Überlastung.
+- Danach täglich nachts zwischen 23 und 1 Uhr aus GitHub Actions, nur geänderte Objekte (`modified_since`),
+  einmal je Woche zusätzlich die ersten zehn Seiten der Vorlagenliste vollständig; eine Verbindung, Abstand zwischen den Anfragen, Pausen und Abbruch bei Fehlern oder Anzeichen einer Überlastung.
 - Dokumente (Anlagen der Vorlagen seit 2020): einmal vollständig abgerufen vom 17. bis 25.11.2026, 15.777 Dateien,
   eine Verbindung, höchstens 2.000 Dateien je Tag. Nach einem Verbindungsabbruch in der Nacht zum 18.11.2026 liefen
   die Abrufe nur noch tagsüber (6–23 Uhr) mit mindestens 10 s Abstand; danach gab es keinen weiteren Abbruch. Künftig
