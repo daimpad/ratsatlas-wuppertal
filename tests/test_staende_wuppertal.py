@@ -2,9 +2,11 @@
 
 Gemessen an den lokalen Daten vom 30.11.2026: „vertagen“, „zurückgestellt“, „abgesetzt“ und „Entgegennahme ohne
 Beschluss“ machten 2.891 Vorlagen fälschlich zu „entschieden“; Absagen stehen nur im Namen der Sitzung."""
+import sqlite3
+
 import pytest
 
-from pipeline import glossar, process as proc, sessionnet
+from pipeline import build, config, export, glossar, process as proc, sessionnet
 
 
 def _p(*beratungen):
@@ -66,3 +68,28 @@ def test_keine_absage(name):
 def test_absage_belegt_geht_vor():
     assert sessionnet.absage({"name": "Sitzung des Rates", "cancelled": True}) == "belegt"
     assert sessionnet.absage(None) is None
+
+
+@pytest.mark.parametrize("rolle, erwartet", [
+    ("Entscheidung", True), ("Genehmigung einer Dringlichkeitsentscheidung", True), ("Empfehlung/Anhörung", False),
+    ("Entgegennahme o. B.", False), ("Beschlussempfehlung", False), ("-----", False), (None, False)])
+def test_entscheidend_nach_der_rolle(rolle, erwartet):
+    assert proc.entscheidend(rolle) is erwartet
+
+
+def test_export_nimmt_die_rolle_statt_des_feldes_der_quelle(oparl):
+    """`authoritative` der Quelle steht auch bei Empfehlungen und fehlt bei Entscheidungen des Rates (25.12.2026)."""
+    oparl.papers[0]["consultation"][0].update(role="Empfehlung/Anhörung", authoritative=True)
+    zweite = oparl.papers[1]["consultation"][0]
+    zweite.update(role="Entscheidung", authoritative=None, meeting=f"{oparl.b}/meetings/1",
+                  agendaItem=f"{oparl.b}/agendaitems/1")
+    sessionnet.fetch_all()
+    build.build()
+    db = sqlite3.connect(config.DB)
+    db.row_factory = sqlite3.Row
+    staende = {}
+    for i in (1, 2):
+        p = export._paper_detail(db, f"{oparl.b}/papers/{i}")
+        assert p["process"][0]["result"] == "ungeändert beschlossen"
+        staende[i] = (proc.stand(p), [s["typ"] for s in proc.steps(p) if s["typ"] in ("beratung", "entscheidung")])
+    assert staende == {1: ("beraten, ohne Entscheidung", ["beratung"]), 2: ("entschieden", ["entscheidung"])}

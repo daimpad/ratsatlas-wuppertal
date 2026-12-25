@@ -175,7 +175,7 @@ SCHRITTE_TEXT = {
     "vorbereitung": "Arbeit der Verwaltung, bevor eine Vorlage erscheint; von außen nicht einsehbar.",
     "veroeffentlichung": "Datum, unter dem die Vorlage im Ratsinformationssystem steht.",
     "beratung": "Ein Gremium berät die Vorlage; das Ergebnis steht wörtlich wie in der Quelle.",
-    "entscheidung": "Beratung in dem Gremium, das abschließend entscheidet.",
+    "entscheidung": "Beratung in dem Gremium, das abschließend entscheidet; erkannt an der Beratungsrolle „Entscheidung“.",
     "folgevorlage": "Spätere Vorlage zum selben Vorgang, etwa eine Stellungnahme der Verwaltung oder ein Änderungsantrag.",
     "vollzug": "Umsetzung eines Beschlusses durch die Verwaltung; ob und wann sie geschieht, lässt sich aus öffentlichen "
                "Quellen nicht bestimmen.",
@@ -230,7 +230,8 @@ EVIDENZ = {  # Wortlaut wie in der Legende der Seite
 }
 
 STAENDE = {
-    "entschieden": "Eine entscheidende Beratung hat ein abschließendes Ergebnis.",
+    "entschieden": "Ein Gremium mit der Beratungsrolle „Entscheidung“ hat ein abschließendes Ergebnis, zum "
+                   "Beispiel „ungeändert beschlossen“ oder „abgelehnt“.",
     # Wuppertal (process.ZURUECKGEZOGEN, Entscheidung 01.12.2026)
     "zurückgezogen": "Die Vorlage wurde in einer Beratung zurückgezogen, ohne dass ein Gremium entschieden hat; "
                      "weitere Beratungen finden nicht mehr statt.",

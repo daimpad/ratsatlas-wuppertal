@@ -104,7 +104,9 @@ def _paper_detail(db, pid):
         "originators": [dict(r) for r in orig],
         # Rolle ohne Platzhalter (Strichreihe → None, proc.rolle); Prozesslinie, Vorgangsseite, Feeds und Audits lesen
         # die Rolle von hier
-        "process": [{**dict(r), "role": proc.rolle(r["role"]), "status": _status(r)} for r in process],
+        # `authoritative` nach der Rolle, nicht nach dem Feld der Quelle (proc.entscheidend); die Datenbank behält dieses
+        "process": [{**dict(r), "role": proc.rolle(r["role"]), "authoritative": int(proc.entscheidend(r["role"])),
+                     "status": _status(r)} for r in process],
         "superordinated": rel("SELECT p.reference, p.paper_type, p.name, p.date, r.method, r.derived "
                               "FROM paper_relation r JOIN paper p ON p.id = r.parent_id WHERE r.child_id = ?", False),
         "subordinated": rel("SELECT p.reference, p.paper_type, p.name, p.date, r.method, r.derived "

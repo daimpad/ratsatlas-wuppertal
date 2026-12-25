@@ -70,6 +70,17 @@ def rolle(wert):
     return None if not zeichen or zeichen <= STRICHE else wert
 
 
+# Rollen, mit denen ein Gremium entscheidet (Entscheidung des Auftraggebers 25.12.2026). Das OParl-Feld `authoritative`
+# taugt in Wuppertal nicht dafür: Es steht auch bei 5.267 von 6.127 Beratungen „Empfehlung/Anhörung“ und fehlt bei fast
+# allen Entscheidungen des Rates vom 21.12.2026 (gezählt am 25.12.2026). Abweichung für den gemeinsamen Kern.
+ENTSCHEIDUNGSROLLEN = frozenset({"Entscheidung", "Genehmigung einer Dringlichkeitsentscheidung"})
+
+
+def entscheidend(rolle_quelle):
+    """Entscheidet das Gremium in dieser Beratung? Maßgeblich ist allein die Beratungsrolle; ohne Rolle: nein."""
+    return (rolle_quelle or "").strip() in ENTSCHEIDUNGSROLLEN
+
+
 def local_day(ts):
     """Kalendertag in Europe/Berlin; Sitzungszeiten können in UTC stehen (z. B. 22:30Z = 00:30 Uhr)."""
     if not ts:
@@ -178,7 +189,7 @@ STAENDE = ("entschieden", "zurückgezogen", "beraten, ohne Entscheidung", "in Be
 
 def stand(p):
     """Stand des Verfahrens (STAENDE):
-    - entschieden: eine entscheidende Beratung hat ein abschließendes Ergebnis
+    - entschieden: eine entscheidende Beratung (`entscheidend`, nach der Rolle) hat ein abschließendes Ergebnis
     - zurückgezogen: eine Beratung hat das Ergebnis „zurückgezogen“ und keine hat entschieden; ausstehende
       Beratungen zählen nicht mehr (Wuppertal, Entscheidung des Auftraggebers 01.12.2026)
     - beraten, ohne Entscheidung: alle Beratungen abgeschlossen, keine davon entscheidend
