@@ -1,6 +1,6 @@
 # Lizenzen der Daten
 
-> **Entwurf – Lizenz der Ratsdaten ausstehend (Feld `license` der Schnittstelle leer; Nutzung mündlich zugesagt, schriftliche Bestätigung ausstehend).** Stand 17.11.2026. Ab dem 19.11.2026 zeigt die Seite die Ratsdaten als nicht indexierte Vorschau; Ratsdaten liegen nicht im Repository, nur abgeleitete Ortsangaben aus Volltexten (`volltext/orte_volltext.json`).
+> **Entwurf – Lizenz der Ratsdaten ausstehend (Feld `license` der Schnittstelle leer; Nutzung mündlich zugesagt, schriftliche Bestätigung ausstehend).** Stand 17.11.2026. Ab dem 19.11.2026 zeigt die Seite die Ratsdaten als nicht indexierte Vorschau; Ratsdaten liegen nicht im Repository, nur abgeleitete Ortsangaben aus Volltexten (`volltext/orte_volltext.json`) und seit dem 25.12.2026 als Übergang der gekürzte Nachtrag `nachtrag/oparl.json`.
 
 Der Code steht unter MIT ([LICENSE im Repository](https://github.com/daimpad/ratsatlas-wuppertal/blob/main/LICENSE)). Für die Daten in `data/` und im Datenpaket gilt:
 
@@ -24,6 +24,8 @@ Haushalt (seit 17.11.2026, noch nicht auf der Seite): `haushalt/produktbereiche.
 Stand 17.11.2026: Die Quartiere, Stadtbezirke, rechtsverbindlichen Bebauungspläne und laufenden Verfahren liegen im Repository unter `data/geo/` (vom Auftraggeber am 16.11.2026 von den Servern der Stadt geladen, übernommen mit `tools/geodaten_uebernehmen.py`). Bei Quartieren und Stadtbezirken sind nur die Eigenschaften umbenannt und der Stadtbezirk der Quartiere abgeleitet (Feld `meta`, Angabe `aenderung`); die Geometrien sind unverändert. Seit 17.11.2026 (Phase 3) liegen dort auch das Straßenverzeichnis mit der Straße-zu-Quartier-Tabelle (`geo/strassen_wuppertal.json`) und der Adressindex aus den georeferenzierten Bestandsadressen (`geo/hausnummern_wuppertal.json`: Straßenschlüssel, Hausnummer, Zusatz, Quartier, Stadtbezirk, Koordinate; Entscheidung des Auftraggebers). Beide dienen der Verortung und werden nicht mit der Seite ausgeliefert; auf der Seite erscheint eine Hauskoordinate nur bei einzelnen Vorlagen, wo sie erlaubt ist (nicht bei Eingaben aus der Einwohnerschaft, Bauaufsicht und Umwelt).
 
 `volltext/orte_volltext.json` (seit 17.11.2026): je Vorlage die aus dem Volltext ihrer Anlagen erkannten Orte (Name, Ebene, Quartier, Stadtbezirk, Punkt aus den Geodaten der Stadt), Methode, Konfidenz und Dokumentteil; kein Text, keine Zitate. Erzeugt lokal aus dem Dokumentabruf, gelesen vom Seitenbau in GitHub Actions. Ortsangaben: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; die Zuordnung zur Vorlage stammt aus den Ratsdaten (Lizenz ausstehend).
+
+`nachtrag/oparl.json` (seit 25.12.2026, als Übergang, solange der automatische Abruf an der Browserprüfung der Schnittstelle scheitert): vom Auftraggeber im Browser geöffnete Antworten der OParl-Schnittstelle, auf die für den Seitenbau nötigen Felder gekürzt, ohne Namen von Dateien und Tagesordnungspunkten, Hausnummern in Titeln aus der Einwohnerschaft ausgelassen (`pipeline/nachtrag.py`). Quelle: Ratsinformationssystem der Stadt Wuppertal (OParl-API); Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend. Einzige Datei mit Ratsdaten im Repository; sie steht unter keiner offenen Lizenz und ist nicht im Datenpaket.
 
 ## Datenpaket
 

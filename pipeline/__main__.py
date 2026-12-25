@@ -23,7 +23,8 @@ STEPS = {
     "schaetzung": sessionnet.schaetzung_ausgeben,
     # Änderungsprotokoll (CLAUDE.md 5.1): papers.jsonl gegen den Stand des vorigen Laufs, keine Anfrage
     "aenderungen": aenderungen.protokollieren,
-    # im Browser gespeicherte Antworten einspielen (24.12.2026, Übergang bei HTTP 403), ohne Netz; danach `aenderungen`
+    # im Browser geöffnete Antworten kürzen und einspielen (25.12.2026, Übergang bei HTTP 403), ohne Netz
+    "nachtrag-kuerzen": nachtrag.kuerzen,
     "nachtrag": nachtrag.einspielen,
     "nachtrag-adressen": nachtrag.adressen,
     # Anlagen der Vorlagen (auxiliaryFile): laden, Text nur lokal, PDF löschen; eigener Lauf nach `fetch`, gesperrt ohne

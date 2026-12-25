@@ -1,26 +1,42 @@
-"""Nachtrag: Antworten der OParl-Schnittstelle, die der Auftraggeber im Browser gespeichert hat, in den Bestand
-einspielen (`python3 -m pipeline nachtrag`). Übergangsweg, solange der automatische Abruf an der Browserprüfung vor
-oparl.wuppertal.de scheitert (HTTP 403, `cf-mitigated: challenge`, festgestellt 24.12.2026; Auswahl des Auftraggebers).
+"""Nachtrag: Antworten der OParl-Schnittstelle, die der Auftraggeber im Browser geöffnet hat, in den Bestand
+einspielen. Übergangsweg, solange der automatische Abruf an der Browserprüfung vor oparl.wuppertal.de scheitert
+(HTTP 403, `cf-mitigated: challenge`, festgestellt 24.12.2026; Auswahl des Auftraggebers). Kein Schritt stellt eine
+Anfrage oder umgeht die Prüfung.
 
-Dieser Schritt stellt keine Anfrage und umgeht die Prüfung nicht: Er liest nur Dateien aus config.NACHTRAG_ORDNER.
-- Eingelesen werden Listenseiten (`data`: Vorlagen oder Sitzungen) und einzelne Vorlagen oder Sitzungen des Bodys der
-  Stadt. Eine gespeicherte Prüfseite („Just a moment…“), anderes HTML, unlesbares JSON oder Objekte einer anderen
-  Quelle brechen den ganzen Schritt ab, bevor etwas geschrieben wird.
-- Vorhandenes wird nur durch eine neuere Fassung ersetzt (`modified`), der Schritt ist daher beliebig wiederholbar, und
-  ein später gelungener Abruf wird nicht überschrieben. Zeitraum und Beratungen wie beim Abruf (sessionnet).
-- Der Abrufzustand (config.ZUSTAND) bleibt unverändert: Der nächste gelungene Abruf holt alles seit dem letzten
-  eigenen Abruf erneut. In STAND.json zählt `abruf_ok` weiter als letzter vollständiger Abruf.
-- In den Ordner gehören nur die Dateien eines Durchgangs, sonst täuscht eine alte Seite 2 über eine fehlende hinweg.
-- Am Ende stehen die Adressen, die noch fehlen (Folgeseiten der Vorlagenliste, verwiesene unbekannte Sitzungen).
-
-`python3 -m pipeline nachtrag-adressen` nennt die Adresse, mit der man beginnt."""
+1. `python3 -m pipeline nachtrag-adressen` nennt die Adressen, mit denen man beginnt.
+2. `python3 -m pipeline nachtrag-kuerzen` (Arbeitsumgebung) liest die Rohdateien aus config.NACHTRAG_ROH (nie
+   versioniert) und schreibt config.NACHTRAG, die einzige versionierte Datei mit Ratsdaten (Ausnahme, Entscheidung des
+   Auftraggebers 25.12.2026, bis der Abruf wieder läuft). Darin stehen nur die Felder, die der Aufbau liest: keine Namen
+   von Dateien und Tagesordnungspunkten (dort können Personen stehen), keine Hausnummern in Titeln aus der
+   Einwohnerschaft, der Bauaufsicht und dem Umweltschutz (wie maske.py). Eine gespeicherte Prüfseite („Just a
+   moment…“), anderes HTML, unlesbares JSON oder Objekte einer anderen Quelle brechen ab, bevor etwas geschrieben wird.
+   Ein weiterer Durchgang ergänzt die Datei; in den Rohordner gehören nur die Dateien eines Durchgangs, sonst täuscht
+   eine alte Seite 2 über eine fehlende hinweg.
+3. `python3 -m pipeline nachtrag` (GitHub Actions, nach dem Sichern des Abrufstands) führt config.NACHTRAG mit dem
+   Bestand zusammen. Vorhandenes wird nur durch eine neuere Fassung ersetzt (`modified`), der Schritt ist daher beliebig
+   wiederholbar, und ein später gelungener Abruf wird nicht überschrieben. Zeitraum und Beratungen wie beim Abruf
+   (sessionnet). Der Abrufzustand bleibt unverändert: Der nächste gelungene Abruf holt alles seit dem letzten eigenen
+   Abruf erneut. In STAND.json zählt `abruf_ok` weiter als letzter vollständiger Abruf; `papers` trägt den Zeitpunkt, zu
+   dem die Antworten geöffnet wurden, nicht den des Laufs. `aenderungen` läuft danach nicht: Der Vorstand gehört zum
+   eigenen Abruf, sonst entstünde das Protokoll jede Nacht neu mit falschem Datum.
+Nach dem ersten gelungenen Abruf ist config.NACHTRAG überholt und wird gelöscht."""
+import csv
 import json
 from datetime import datetime, timedelta, timezone
 
-from . import config, sessionnet
+from . import config, maske, referenz, sessionnet
 from .fetch import _write
 
 LISTEN = {"papers": "Vorlagen", "meetings": "Sitzungen"}
+# Felder, die build.py, aenderungen.py und sessionnet.py lesen
+FELDER = {"papers": ("id", "reference", "name", "paperType", "date", "created", "modified", "deleted", "web",
+                     "underDirectionOf", "superordinatedPaper", "subordinatedPaper"),
+          "meetings": ("id", "name", "meetingState", "cancelled", "start", "end", "organization", "web", "created",
+                       "modified", "deleted")}
+BERATUNG = ("id", "meeting", "agendaItem", "organization", "role", "authoritative")
+DATEI = ("id", "accessUrl", "downloadUrl", "mimeType", "date", "modified", "deleted")
+TOP = ("id", "number", "result", "public")
+AEMTER = config.ROOT / "explore" / "ergebnisse" / "aemter.tsv"
 PRUEFSEITE = ("just a moment", "challenges.cloudflare.com", "cf-chl")
 
 
@@ -108,7 +124,8 @@ def startadresse(seit=None):
 
 
 def adressen():
-    print("Im Browser öffnen und als Datei speichern:\n  " + startadresse())
+    a = startadresse()
+    print("Im Browser öffnen, „Kopieren“ und als Datei speichern:\n  " + a + "\n  " + a.replace("/papers?", "/meetings?"))
 
 
 def _fehlende_seiten(seiten):
@@ -124,42 +141,110 @@ def _fehlende_seiten(seiten):
     return [f"{config.OPARL_BODY}/papers?{gesetzt}&page={_seite(f)}" for f in fehlt]
 
 
-def einspielen():
-    """Führt alle Dateien aus config.NACHTRAG_ORDNER mit dem Bestand zusammen; liefert die Zahlen des Laufs."""
-    dateien = sorted(config.NACHTRAG_ORDNER.glob("*.json")) if config.NACHTRAG_ORDNER.is_dir() else []
+def _verweis(wert):
+    """Eingebettete Objekte (etwa eine verknüpfte Vorlage mit Titel) nur als Kennung."""
+    if isinstance(wert, list):
+        return [_verweis(w) for w in wert]
+    return wert.get("id") if isinstance(wert, dict) else wert
+
+
+def _teil(objekt, felder):
+    return {k: _verweis(objekt[k]) for k in felder if objekt.get(k) is not None}
+
+
+def _teile(liste, felder):
+    return [_teil(x, felder) for x in liste or [] if isinstance(x, dict)]
+
+
+def _maskiert(papers):
+    """Titel ohne Hausnummer nach maske.py. Die Datenbank mit allen Beziehungen fehlt hier: Betroffen sind Vorlagen aus
+    der Einwohnerschaft (Titel, Vorlagenart), mit einem Amt nach maske.AMT_PRIVAT und alle mit derselben Stammnummer."""
+    with open(AEMTER, encoding="utf-8", newline="") as f:
+        privat = {z["id"] for z in csv.DictReader(f, delimiter="\t") if maske.AMT_PRIVAT.match(z["name"])}
+    def stamm(p):
+        r = referenz.zerlege(p.get("reference"))
+        return r.basis if r else p.get("reference")
+
+    betroffen = {stamm(p) for p in papers
+                 if maske.EINGABE.search(p.get("name") or "") or p.get("paperType") in maske.EINWOHNER
+                 or privat & set(p.get("underDirectionOf") or [])}
+    m = maske.Maske(p.get("reference") for p in papers if stamm(p) in betroffen)
+    return [{**p, "name": m(p.get("name"), p.get("reference"))} for p in papers]
+
+
+def _roh_lesen():
+    """Alle Rohdateien geprüft: ({Liste: Objekte}, Seiten der Vorlagenliste, Zeitpunkt der ältesten Datei)."""
+    dateien = sorted(config.NACHTRAG_ROH.glob("*.json")) if config.NACHTRAG_ROH.is_dir() else []
     if not dateien:
-        print(f"Kein Nachtrag in {config.NACHTRAG_ORDNER}; Bestand unverändert.")
-        return None
-    if not config.PAPERS.exists():
-        raise SystemExit(f"Fehlt: {config.PAPERS} – ein Nachtrag ergänzt nur einen vorhandenen Bestand.")
+        raise SystemExit(f"Keine Dateien in {config.NACHTRAG_ROH}")
     gelesen, seiten = {k: [] for k in LISTEN}, []
-    for pfad in dateien:   # erst alles prüfen, dann schreiben
+    for pfad in dateien:
         name, objekte, seite, folge = _lesen(pfad)
         if name:
             gelesen[name] += objekte
         if name == "papers" and seite:   # Listenseite, keine einzelne Vorlage
             seiten.append((seite, folge))
+    zeit = datetime.fromtimestamp(min(p.stat().st_mtime for p in dateien), timezone.utc)
+    return gelesen, seiten, zeit.isoformat(timespec="seconds")
 
-    neue = _auswahl(gelesen["papers"], sessionnet._jsonl_lesen(config.PAPERS))
+
+def _nachtrag():
+    return json.loads(config.NACHTRAG.read_text(encoding="utf-8")) if config.NACHTRAG.exists() else {}
+
+
+def kuerzen():
+    """Schritt 2: Rohdateien prüfen, kürzen und mit einem vorhandenen Nachtrag zusammenführen."""
+    gelesen, seiten, zeit = _roh_lesen()
+    papers = [{**_teil(p, FELDER["papers"]), "consultation": _teile(p.get("consultation"), BERATUNG),
+               "auxiliaryFile": _teile(p.get("auxiliaryFile"), DATEI)} for p in gelesen["papers"]]
+    meetings = [{**_teil(m, FELDER["meetings"]), "agendaItem": _teile(m.get("agendaItem"), TOP)}
+                for m in gelesen["meetings"]]
+    alt, neu = _nachtrag(), {"papers": _maskiert(papers), "meetings": meetings}
+    ergebnis = {"abgerufen": max(zeit, alt.get("abgerufen") or ""),
+                "quelle": f"Ratsinformationssystem der Stadt {config.STADT_NAME} (OParl-API), im Browser geöffnet; Felder "
+                          "gekürzt, Hausnummern in Titeln aus der Einwohnerschaft ausgelassen",
+                "lizenz": "Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend"}
+    for name in LISTEN:
+        stand = {o["id"]: o for o in alt.get(name) or []}
+        stand.update({o["id"]: o for o in _auswahl(neu[name], stand)})
+        ergebnis[name] = [stand[k] for k in sorted(stand)]
+    config.NACHTRAG.parent.mkdir(parents=True, exist_ok=True)
+    _write(config.NACHTRAG, json.dumps(ergebnis, ensure_ascii=False, indent=1) + "\n")
+    print(f"{len(ergebnis['papers'])} Vorlagen und {len(ergebnis['meetings'])} Sitzungen → {config.NACHTRAG}")
+    fehlt = _fehlende_seiten(seiten)
+    if fehlt:
+        print("Noch fehlend:\n  " + "\n  ".join(fehlt))
+    return fehlt
+
+
+def einspielen():
+    """Schritt 3: config.NACHTRAG mit dem Bestand zusammenführen; liefert die Zahlen des Laufs."""
+    nachtrag = _nachtrag()
+    if not nachtrag:
+        print(f"Kein Nachtrag ({config.NACHTRAG}); Bestand unverändert.")
+        return None
+    if not config.PAPERS.exists():
+        raise SystemExit(f"Fehlt: {config.PAPERS} – ein Nachtrag ergänzt nur einen vorhandenen Bestand.")
+    fremd = [o.get("id") for name in LISTEN for o in nachtrag[name] if _liste_von(o.get("id")) != name]
+    if fremd:
+        raise NachtragUngueltig(f"{config.NACHTRAG.name}: fremde Kennungen {fremd[:3]}")
+    neue = _auswahl(nachtrag["papers"], sessionnet._jsonl_lesen(config.PAPERS))
     papers, neu, geaendert, geloescht, draussen = sessionnet._zusammenfuehren(config.PAPERS, neue, voll=False,
                                                                               zeitraum=True)
     pfad = config.RAW / "meetings_roh.jsonl"
     sitzungen = sessionnet._jsonl_lesen(pfad)
-    neue_sitzungen = _auswahl(gelesen["meetings"], sitzungen)
+    neue_sitzungen = _auswahl(nachtrag["meetings"], sitzungen)
     sitzungen.update({m["id"]: m for m in neue_sitzungen})
     if neue or neue_sitzungen:
         _write(config.PAPERS, "".join(json.dumps(p, ensure_ascii=False) + "\n" for p in papers))
         _write(pfad, "".join(json.dumps(m, ensure_ascii=False) + "\n" for m in sitzungen.values()))
         sessionnet.beratungen(papers, sessionnet.sitzungen_kurz(sitzungen.values()))
         # `papers` nach `abruf_ok`: Die Seite nennt den Datenstand dann „teilweise aktualisiert“ (export._abruf_teilweise)
-        jetzt = datetime.now(timezone.utc).isoformat(timespec="seconds")
-        sessionnet._stand_setzen(papers=jetzt, nachtrag={"zeit": jetzt, "vorlagen": len(neue),
-                                                         "sitzungen": len(neue_sitzungen)})
-    fehlende_sitzungen = [_https(k) for k in sessionnet.sitzungsverweise(neue)
-                          if k not in sitzungen and _liste_von(k) == "meetings"]
-    fehlt = _fehlende_seiten(seiten) + fehlende_sitzungen
-    print(f"Nachtrag aus {len(dateien)} Dateien: {neu} neue, {geaendert} geänderte, {geloescht} gelöschte Vorlagen, "
+        sessionnet._stand_setzen(papers=nachtrag["abgerufen"], nachtrag={
+            "zeit": nachtrag["abgerufen"], "vorlagen": len(neue), "sitzungen": len(neue_sitzungen)})
+    fehlt = [_https(k) for k in sessionnet.sitzungsverweise(neue) if k not in sitzungen and _liste_von(k) == "meetings"]
+    print(f"Nachtrag vom {nachtrag['abgerufen']}: {neu} neue, {geaendert} geänderte, {geloescht} gelöschte Vorlagen, "
           f"{draussen} außerhalb des Zeitraums; {len(neue_sitzungen)} neue oder geänderte Sitzungen.")
     if fehlt:
-        print("Noch fehlend, im Browser öffnen und speichern:\n  " + "\n  ".join(fehlt))
+        print("Unbekannte Sitzungen, im Browser zu öffnen:\n  " + "\n  ".join(fehlt))
     return {"neu": neu, "geaendert": geaendert, "sitzungen": len(neue_sitzungen), "fehlt": fehlt}

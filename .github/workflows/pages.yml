@@ -126,6 +126,12 @@ jobs:
             data/export/audit_aenderungen.tsv
           key: raw-${{ github.run_id }}-${{ github.run_attempt }}
 
+      # Übergang bei HTTP 403 (25.12.2026, pipeline/nachtrag.py): vom Auftraggeber im Browser geöffnete Antworten, gekürzt
+      # versioniert, ohne Netz. Nach dem Sichern des Abrufstands, damit der Zwischenspeicher nur eigene Abrufe enthält
+      - name: Nachtrag aus dem Browser einspielen
+        if: hashFiles('data/nachtrag/oparl.json') != '' && hashFiles('data/raw/papers.jsonl') != ''
+        run: python -m pipeline nachtrag
+
       # Ratsdaten erst nach einem vollständigen Abruf (abruf_ok) und nie mit Testdaten
       - name: Gibt es Ratsdaten zum Veröffentlichen?
         id: daten
