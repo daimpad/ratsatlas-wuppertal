@@ -2,7 +2,7 @@
 
 Technische Beschreibung von Pipeline, Seite und Betrieb, Stand 10.11.2026. Worum es inhaltlich geht, steht in der [README](README.md); Auftrag, Abrufpolitik und Entscheidungen stehen in [CLAUDE.md](CLAUDE.md), die Herkunft des Codes in [NOTICE](NOTICE).
 
-**Stand 17.11.2026: Gebietskarte ohne Ratsdaten.** Die Seite zeigt die Stadtbezirke, Quartiere, rechtsverbindlichen Bebauungspläne und laufenden Verfahren aus `data/geo/` mit dem Hinweis „Ratsdaten folgen“ und ist indexiert. Die Ratsdaten folgen nach der geprüften Verortung (Phase 3; CLAUDE.md 9).
+**Stand 25.12.2026:** Die Seite zeigt die Ratsdaten ab 2020 mit Verortung, Haushalt und zehn Themenseiten und ist indexiert. Der automatische Abruf ist seit der Nacht 10./11.12.2026 durch eine Browserprüfung vor der Schnittstelle unterbrochen (CLAUDE.md 9, 24.12.2026); bis zu einer Ausnahme durch die Stadt gilt der letzte Abruf mit dem Nachtrag `data/nachtrag/oparl.json`.
 
 ## Aufbau des Repositorys
 
@@ -51,22 +51,22 @@ Aufruf der Pipeline: `python3 -m pipeline <schritt>`. Aktiv sind `fetch` (Adapte
 
 ## Zusatzthemen
 
-Die Bonner Zusatzthemen bleiben im Code, sind aber über `ZUSATZTHEMEN` in `pipeline/config.py` abgeschaltet (CLAUDE.md 9): `haushalt`, `baustellen`, `anliegen` (Mängelmelder), `wahlen`, `themenseiten`, `kontext` (Kennzahlen je Gebiet), `soll` (Prozesse, Soll-Modell), `chat` (Ratsassistent), `einfache_sprache`, `kurzfassungen`, `mitmachen`, `besetzung` und `technik` (Seite „So funktioniert der Ratsatlas“). Ihre Schritte in `pipeline/__main__.py` brechen ab, ihre Module liefert `tools/seite_bauen.py` nicht aus, ihre Elemente auf der Seite tragen `data-funktion` und bleiben verborgen.
+Die Bonner Zusatzthemen bleiben im Code, sind aber über `ZUSATZTHEMEN` in `pipeline/config.py` in der Vorgabe abgeschaltet (CLAUDE.md 9). `pages.yml` schaltet `haushalt` und `themenseiten` in den Wuppertaler Fassungen mit `RATSATLAS_ZUSATZTHEMEN` ein. Alle Themen: `haushalt`, `baustellen`, `anliegen` (Mängelmelder), `wahlen`, `themenseiten`, `kontext` (Kennzahlen je Gebiet), `soll` (Prozesse, Soll-Modell), `chat` (Ratsassistent), `einfache_sprache`, `kurzfassungen`, `mitmachen`, `besetzung` und `technik` (Seite „So funktioniert der Ratsatlas“). Bei abgeschalteten Themen brechen die Schritte in `pipeline/__main__.py` ab, die Module liefert `tools/seite_bauen.py` nicht aus, die Elemente auf der Seite tragen `data-funktion` und bleiben verborgen.
 
 ## Geokodierung
 
-Stufe B für Wuppertal entsteht in `pipeline/ortsnamen.py` (CLAUDE.md 5.2; vorgezogen ohne Geodaten der Stadt, Freigabe 10.11.2026). Das Modul liest keine Dateien von selbst und ruft nichts ab; geprüft ist es nur mit erfundenen Daten (`tests/test_ortsnamen.py`). In `pipeline/build.py` ist es noch nicht eingebunden: Bis Phase 3 arbeitet `pipeline/geocode.py` unverändert mit den Regeln aus Bonn.
+Stufe B für Wuppertal (CLAUDE.md 5.2) besteht aus den Regeln in `pipeline/ortsnamen.py` (liest keine Dateien von selbst, ruft nichts ab; Tests mit erfundenen Daten in `tests/test_ortsnamen.py`) und `pipeline/ortsverzeichnis.py`, das sie mit Straßenverzeichnis, Adressen, Quartieren und Ortsliste verbindet; `pipeline/build.py` nutzt sie für Titel und Volltext. Umfang und Präzision: `inventur/BERICHT_phase3_verortung.md`.
 
-Was steht:
+Regeln:
 
 - Ortsnamen: eine Normalisierung für Text und Verzeichnis (Groß- und Kleinschreibung, „ß“/„ss“, Bindestrich, Schrägstrich und Leerzeichen gleich, „…str.“ = „…straße“), Fundstelle in Originalschreibweise; längster Treffer zuerst mit Wortgrenzen („Oberbarmen“ vor „Barmen“, „Elberfeld-West“ vor „Elberfeld“); Doppelnamen auch in Teilen (Konfidenz niedrig); mehrdeutige Namen als Stadtbezirk oder mit Kennzeichnung „mehrdeutig“; Genitiv auf „s“, aber keine abgeleiteten Adjektive.
-- Ausschlüsse: dieselben Regeln wie `explore/ortsnamen_ausschluss.tsv` (BV, Bezirksvertretung, Rathaus, „Barmer“); ein Test hält beide gleich. Abgeglichen wird wie bei den Namen ohne Unterschied der Groß- und Kleinschreibung und mit beliebigem Trenner („BV-Barmen“, Zeilenumbruch). Mehrzahl und Aufzählungen („Bezirksvertretungen Barmen und Oberbarmen“) erfasst die Liste noch nicht.
+- Ausschlüsse: dieselben Regeln wie `explore/ortsnamen_ausschluss.tsv` (BV, Bezirksvertretung, Rathaus, „Barmer“); ein Test hält beide gleich. Abgeglichen wird wie bei den Namen ohne Unterschied der Groß- und Kleinschreibung und mit beliebigem Trenner („BV-Barmen“, Zeilenumbruch). Mehrzahl und Aufzählungen („Bezirksvertretungen Barmen und Oberbarmen“) erfasst die Liste nicht.
 - Straßen: Straßenschlüssel der Stadt statt Abstandsregel; gleichnamige Straßen werden über genannte Quartiere, Stadtbezirke oder die befasste Bezirksvertretung eingegrenzt, sonst als mehrdeutig ausgewiesen.
 - Hausnummern: Hauskoordinate (Konfidenz hoch) nur, wenn die aufrufende Stelle sie erlaubt; sonst nur das Quartier der Adresse. Eine Zahl gilt nur als Hausnummer, wenn danach Satzende, ein Satzzeichen, ein Strich oder ein Bindewort folgt („Probestraße 3 und 5“, nicht „Probestraße 3 Bäume“). Die Nummer steht nie in Name oder Fundstelle; das prüft bisher nur `tests/test_ortsnamen.py`, `pipeline/check.py` prüft nur Ortsangaben der Stufe A.
 - Straße-zu-Quartier-Tabelle aus Adresspunkten nach denselben Regeln wie `explore/geodaten.py` (Straßenschlüssel ohne führende Nullen, ungültige Flächen nur im Speicher repariert); Anzeigepunkt nie ein einzelnes Haus: höchstens so nah wie ein Mindestabstand (vorläufig 25 m) an einem Hauspunkt, sonst ein Punkt in der Fläche des Quartiers.
 - Feldnamen der Geodaten an einer Stelle: `GEO_FELDER` in `pipeline/config.py`; offene Felder brechen ab, statt geraten zu werden.
 
-Offen bis zu den Messstufen: Feldnamen, Schreibweise und Koordinatensystem der Geodaten, Eindeutigkeit der Straßenschlüssel, Schema der B-Plan-Nummern (`BPLAN_NUMMER`) und Quartiersnamen, die mit Teilnamen kollidieren (Stufe G); Gremiennamen der Bezirksvertretungen und weitere Ausschlüsse (Stufe 3); Ämter und Vorlagenarten, von denen abhängt, wann eine Hauskoordinate erlaubt ist, nie bei Eingaben nach § 24 GO NRW (Stufen 4 und 5); Ausschlüsse, Gattungs- und historische Namen an echten Titeln. Offen bis Phase 3: Mindestabstand des Anzeigepunkts und `min_anteil`; Mehrzahl und Aufzählungen von Gremiennamen in den Ausschlüssen (mit Stufe 3). In Phase 3 folgen die Einbindung, die kuratierte Ortsliste (Schwebebahn, Nordbahntrasse …), `audit_geokodierung.tsv`, die Prüfung der Stufe B in `pipeline/check.py` (keine Ziffern in Fundstellen, Zeilen der Ebene „adresse“, keine Hauskoordinate bei Eingaben nach § 24 GO NRW), ein eigener Ortsschlüssel für Zeilen der Ebene „adresse“ in `build._add_location` (bisher fielen dort alle Adressen einer Straße unter `adresse:<Name>` zusammen, mit falscher Quelle) und die Beschriftung der neuen Methoden auf der Karte.
+Offen: Stufe C (Sprachmodell) nach gesonderter Entscheidung; erneute Messung der Präzision nach den Korrekturen vom 19.11.2026.
 
 ## Seite
 
@@ -85,12 +85,12 @@ Karte: Standard ist die graue Karte aus eigenen Kacheln vom Server dieser Seite 
 | Workflow | Auslöser | Aufgabe |
 |---|---|---|
 | `.github/workflows/tests.yml` | Pull Requests, Push auf `main` | Python-Tests, Syntax der Skripte der Seite, Browser-Prüfung (Chromium; Tastatur und WCAG der Karte zusätzlich in Firefox) |
-| `.github/workflows/pages.yml` | Push auf `main`, auf Knopfdruck | Seite bauen ohne Abruf; Branch `deploy` ohne Historie für Plesk (Hauptadresse https://wuppertal.ratsatlas.de/); GitHub Pages als Ausweichadresse (https://daimpad.github.io/ratsatlas-wuppertal/, Canonical auf die Hauptadresse) |
+| `.github/workflows/pages.yml` | nächtlich (23:05 Uhr, im Sommer 0:05 Uhr), Push auf `main`, auf Knopfdruck | nachts und auf Knopfdruck mit „abruf“ Ratsdaten abrufen, sonst letzter Stand aus dem Zwischenspeicher; Nachtrag einspielen, aufbereiten, Seite und Datenpaket bauen; Branch `deploy` ohne Historie für Plesk (Hauptadresse https://wuppertal.ratsatlas.de/); GitHub Pages als Ausweichadresse (https://daimpad.github.io/ratsatlas-wuppertal/, Canonical auf die Hauptadresse) |
 | `.github/workflows/live.yml` | nach `pages.yml`, täglich, auf Knopfdruck | Live-Prüfung beider Adressen mit `tools/live_pruefen.py`: Status, Titel, Canonical, `noindex`, Sicherheitskopfzeilen, Umleitung auf HTTPS, gesperrte Pfade, Zertifikat, ausgelieferter Stand gleich Branch `deploy` |
 | `.github/workflows/kacheln.yml` | vierteljährlich, auf Knopfdruck, Pull Requests auf `pipeline/kacheln/` (ohne Ablage) | graue Kartenkacheln aus Protomaps (keine Server der Stadt, keine Kacheln von tile.openstreetmap.org) in den Branch `kacheln` (ein Commit), danach `pages.yml` |
 | `.github/workflows/links.yml` | monatlich, auf Knopfdruck | Linkprüfung der gebauten Seite mit `tools/links_pruefen.py`, mit dem letzten Abrufstand aus dem Zwischenspeicher von `pages.yml` (nur lesen); Server der Stadt und die Kachelserver werden nicht angefragt, ihre Links als „nicht geprüft“ ausgewiesen |
 
-Keiner dieser Workflows fragt Server der Stadt an; ein täglicher Lauf mit Abruf ist noch nicht eingerichtet. Repository-Variable: `SITE_URL` (Vorgabe https://wuppertal.ratsatlas.de/). Keine Zugangsdaten im Repository; Plesk holt den Branch `deploy` per Webhook (`docs/PLESK.md`).
+Nur `pages.yml` fragt Server der Stadt an (OParl-API, Abrufpolitik aus CLAUDE.md 5.1), und nur mit der Repository-Variable `RATSATLAS_STADT_INFORMIERT` = `ja`. Weitere Variablen: `SITE_URL` (Vorgabe https://wuppertal.ratsatlas.de/), `RATSATLAS_KONTAKT` und `RATSATLAS_VOLLABRUF` (nur für eine Nacht). Keine Zugangsdaten im Repository; Plesk holt den Branch `deploy` per Webhook (`docs/PLESK.md`).
 
 Die Actions sind in den Workflows fest auf Commits gesetzt. `.github/dependabot.yml` schlägt monatlich gebündelte Aktualisierungen in einem Pull Request vor (neue Versionen frühestens nach 14 Tagen); `.github/workflows-inaktiv/` und die npm-Pakete der Tests erfasst Dependabot nicht. Pull Requests von Dependabot werden wie alle anderen zusammengeführt, sobald sie grün sind.
 
@@ -110,7 +110,7 @@ Playwright und axe-core sind in `tests/browser/package-lock.json` fest gesetzt.
 
 ## Offen
 
-- Messstufen 2 bis 6 und G (`explore/STUFEN.md`); Stufe 1 ist ausgeführt. Danach Anfrage an die Stadt und erst dann der erste Abruf.
-- Phase 2: Zeitfilter ab 01.01.2020, `modified_since`, Zerlegung von `paperType`, täglicher Lauf mit Abruf und Datenpaket; dabei Vorstand und `audit_aenderungen.tsv` im Zwischenspeicher sichern und vor dem Veröffentlichen prüfen, dass Daten vorliegen (Änderungsprotokoll und Anzeige des Datenstands sind umgesetzt, nur gegen den lokalen Testserver geprüft).
-- Phase 3: Geokodierung nach CLAUDE.md 5.2 mit den Wuppertaler Geodaten (noch nicht im Repository): `pipeline/ortsnamen.py` einbinden (Abschnitt Geokodierung); `pipeline/geocode.py` arbeitet bis dahin mit den aus Bonn übernommenen Regeln.
-- Lizenz der Ratsdaten und PDFs (CLAUDE.md 8); bis dahin keine Volltexte, Zitate oder PDFs.
+- Zugang des automatischen Abrufs zur OParl-Schnittstelle (Ausnahme von der Browserprüfung, bei der Stadt angefragt); nach dem ersten gelungenen Abruf entfällt `data/nachtrag/oparl.json`.
+- Vorlagen außerhalb der 1.000 neuesten, die spät auf eine Tagesordnung kommen, erfasst nur ein vollständiger Abruf.
+- Abgleich der Prüfliste (20 Vorlagen) von Hand mit dem Ratsinformationssystem.
+- Lizenz der Ratsdaten, der PDFs und des Haushaltsplans (CLAUDE.md 8); bis dahin keine Volltexte, Zitate oder PDFs aus den Ratsdaten.
