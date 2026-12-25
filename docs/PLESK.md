@@ -1,13 +1,13 @@
 # Checkliste Veröffentlichung (für den Auftraggeber)
 
-Stand 10.11.2026. Zugangsdaten zu Netcup und Plesk bleiben beim Auftraggeber und gehören nicht ins Repository (CLAUDE.md 6). Plesk darf nie den Branch `main` ausliefern, sonst ist der ganze Quellcode unter der Domain abrufbar.
+Stand 25.12.2026. Zugangsdaten zu Netcup und Plesk bleiben beim Auftraggeber und gehören nicht ins Repository (CLAUDE.md 6). Plesk darf nie den Branch `main` ausliefern, sonst ist der ganze Quellcode unter der Domain abrufbar.
 
-Veröffentlicht wurde zunächst die Anwendung **ohne Daten** („Daten nicht verfügbar“, `noindex`); seit 17.11.2026 zeigt sie die Gebietskarte ohne Ratsdaten („Ratsdaten folgen“) und wird indexiert. `.github/workflows/pages.yml` ruft nichts ab und läuft bei jedem Push auf `main` und auf Knopfdruck, und zwar nur für `main` (auf anderen Branches gestartet, bleibt jeder Job aus).
+Veröffentlicht wurde zunächst die Anwendung ohne Daten (10.11.2026), dann die Gebietskarte (17.11.2026); seit 19.11.2026 zeigt die Seite die Ratsdaten, seit 05.12.2026 ist sie indexiert. `.github/workflows/pages.yml` läuft nachts mit Abruf der Ratsdaten sowie bei jedem Push auf `main` und auf Knopfdruck ohne Abruf, und zwar nur für `main` (auf anderen Branches gestartet, bleibt jeder Job aus).
 
 ## A. GitHub (einmalig)
 
 1. **GitHub Pages** – Repository → Settings → Pages → Source: „GitHub Actions“.
-2. **Variable** (optional, ist Vorgabe) – Settings → Secrets and variables → Actions → Variables: `SITE_URL` = `https://wuppertal.ratsatlas.de/`. Abrufvariablen sind nicht nötig.
+2. **Variable** (optional, ist Vorgabe) – Settings → Secrets and variables → Actions → Variables: `SITE_URL` = `https://wuppertal.ratsatlas.de/`. Für den nächtlichen Abruf zusätzlich `RATSATLAS_STADT_INFORMIERT` = `ja` und bei Bedarf `RATSATLAS_KONTAKT`; `RATSATLAS_VOLLABRUF` = `ja` nur für eine Nacht setzen und danach löschen.
 3. **Benachrichtigung** – Profil → Settings → Notifications → Actions: „Notify on failed workflows“.
 4. **Erster Lauf** – Actions → „Seite veröffentlichen“ → „Run workflow“. Danach gibt es den Branch `deploy` (nur die fertige Seite mit `.htaccess`). Ist Pages noch nicht eingerichtet, scheitert nur der Job `pages`; der Branch `deploy` entsteht trotzdem.
 
@@ -25,7 +25,7 @@ Veröffentlicht wurde zunächst die Anwendung **ohne Daten** („Daten nicht ver
 
 ## C. Nach der ersten Veröffentlichung
 
-1. Die Startseite zeigt „Daten nicht verfügbar“.
+1. Die Startseite zeigt die Ratsdaten (ohne Daten: „Daten nicht verfügbar“).
 2. Der Quelltext enthält `<link rel="canonical" href="https://wuppertal.ratsatlas.de/">`; `<meta name="robots" content="noindex">` nur ohne Daten und ohne Gebietskarte (seit 17.11.2026 nicht mehr).
 3. `curl -sI https://wuppertal.ratsatlas.de/` zeigt `X-Content-Type-Options: nosniff`, `Strict-Transport-Security` und `Permissions-Policy` (Kamera, Mikrofon, Standort, Zahlung, USB und Topics-API abgeschaltet; Begründung in `deploy/htaccess`).
 4. `/CLAUDE.md`, `/pipeline/` und `/.git/` liefern 404.
@@ -35,10 +35,10 @@ Veröffentlicht wurde zunächst die Anwendung **ohne Daten** („Daten nicht ver
 8. **Live-Prüfung läuft automatisch** (`.github/workflows/live.yml`, Logik in `tools/live_pruefen.py`): nach jeder erfolgreichen Veröffentlichung auf `main` (nach 3 Minuten Wartezeit für Plesk; stimmt der Stand dann noch nicht, bis zu viermal im Abstand von 60 s erneut), täglich um 9:47 UTC und auf Knopfdruck (Actions → „Live-Prüfung“ → „Run workflow“). Geprüft werden an der Hauptadresse Status und Titel, `noindex` in HTML und `X-Robots-Tag`, solange weder Daten noch Gebietskarte vorliegen (mit Gebietskarte: kein `noindex`), Canonical, die Sicherheitskopfzeilen auf `/` und `app.js` (`Content-Security-Policy`, `X-Content-Type-Options`, `Referrer-Policy`, `Strict-Transport-Security`, `Permissions-Policy`), die Umleitung von http auf https, die eigene 404-Seite, 404 für `/CLAUDE.md`, `/site/app.js`, `/explore/STUFEN.md`, `/pipeline/` und `/.git/HEAD`, das Zertifikat (mindestens 14 Tage gültig) und der Stand (`version.txt` = Kopf des Branches `deploy`, Soll über die GitHub-API mit dem Token des Laufs, nur Leserecht); an der Ausweichadresse Status, Titel und Canonical. Ein Fehler lässt den Lauf scheitern; GitHub benachrichtigt dann wie unter A.3. Vorübergehende Antworten 429 und 5xx werden wiederholt. Lokal: `python3 tools/live_pruefen.py` (hinter einem Proxy ist das Zertifikat nicht prüfbar und wird nur als Hinweis gemeldet; im Workflow ist ein gesetzter Proxy ein Fehler).
 9. **Linkprüfung** (`.github/workflows/links.yml`, Logik in `tools/links_pruefen.py`): monatlich am 3. um 8:23 UTC und auf Knopfdruck (Actions → „Linkprüfung“). Baut die Seite und prüft jeden Verweis (Dateien und Anker; Ziele, die erst mit Daten entstehen, als „erst mit Daten“) sowie die externen Links (HEAD, je Host höchstens eine Anfrage alle 2 s). Links auf Server der Stadt werden nie angefragt, sondern als „nicht geprüft“ ausgewiesen. Ergebnis als `links.tsv` im Artefakt „links“ (14 Tage); ein kaputter Verweis lässt den Lauf scheitern, „unklar“ (z. B. 403 für automatische Abrufe) nicht. Lokal: `python3 tools/seite_bauen.py _site && python3 tools/links_pruefen.py _site --extern`.
 
-## D. Vor der ersten Veröffentlichung von Daten
+## D. Bedingungen für die Veröffentlichung der Ratsdaten
 
-Bedingungen im Code, die Claude vor dem ersten Datenstand erfüllt (Prüfung der Datenschutzerklärung und der Quellenhinweise vom 11.11.2026); bis dahin gilt die Datenschutzerklärung für die Ratsdaten als noch nicht umgesetzt.
+Aus der Prüfung der Datenschutzerklärung und der Quellenhinweise vom 11.11.2026.
 
-1. **§ 24 GO NRW:** Die Wuppertaler Vorlagenarten aus der Einwohnerschaft (Messstufe 5) stehen in `pipeline/maske.py` (`EINWOHNER`) und `pipeline/actors.py` (`EINWOHNER_TYPES`), die Wuppertaler Ämter für Bauordnung und Untere Naturschutzbehörde (Messstufe 4) in `AMT_PRIVAT`; bis dahin stehen dort die Bonner Namen und Amtsnummern. Ein Test prüft, dass solche Vorlagen und die mit ihnen verbundenen keinen Adresspunkt (Ebene „adresse“) und keine Vorgangsseite erhalten und Hausnummern im Titel ausgeblendet sind. Erst dann gilt der Abschnitt „Personenbezogene Angaben in den Ratsdaten“ in `site/datenschutz.html` als erfüllt.
+1. **§ 24 GO NRW:** Erfüllt. Wuppertal hat dafür keine eigene Vorlagenart; maßgeblich ist der Titel (`EINWOHNER_TITEL` in `pipeline/maske.py`, CLAUDE.md 9, 15.11.2026), dazu die Ressorts 103, 105 und 106 (`AMT_PRIVAT`). Geprüft am 25.12.2026 am veröffentlichten Datenpaket: 417 Vorlagen mit Hinweis im Titel, keine mit Adresspunkt oder Vorgangsseite, keine Hausnummer im Titel gefunden (Suche nach Straßennamen mit Nummer). Die mit ihnen verbundenen Vorlagen waren nicht Teil dieser Prüfung, nur der Tests.
 2. **Datenpaket:** Erledigt (23.11.2026): `pipeline/paket.py` (Schritt `package` in `pages.yml`) legt `ratsatlas-wuppertal-export.zip` nach `data/export/`; es kommt mit der Seite in den Branch `deploy` und auf GitHub Pages und wird von der Hauptadresse geladen (`config.PAKET_URL`). Weil der Browser es vom Server dieser Seite lädt, bleibt die Datenschutzerklärung unverändert. Die Beschreibung im Paket (`LIESMICH.txt`) nennt beide Namensnennungen und die ausstehende Lizenz der Ratsdaten.
-3. **Zeitplan:** Mit dem täglichen Lauf aus Phase 5 nennen `pipeline/rssseite.py` (`LAUF`, `AKTUALISIERUNG`) und die DCAT-Beschreibung (`pipeline/publish.py`, `dct:accrualPeriodicity`, bis dahin „IRREG“) Häufigkeit und Zeitpunkt.
+3. **Zeitplan:** `pipeline/rssseite.py` nennt den nächtlichen Lauf (`LAUF`, `AKTUALISIERUNG`). Die DCAT-Beschreibung (`pipeline/publish.py`, `dct:accrualPeriodicity`) steht auf „IRREG“, solange der automatische Abruf unterbrochen ist.

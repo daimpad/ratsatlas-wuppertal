@@ -1,6 +1,6 @@
 # Mitmachen
 
-Beiträge sind willkommen. Der Ratsatlas Wuppertal ist noch in Vorbereitung (siehe [README](README.md)); Auftrag, Entscheidungen und offene Punkte stehen in [CLAUDE.md](CLAUDE.md).
+Beiträge sind willkommen. Den Stand der Arbeit beschreibt die [README](README.md); Auftrag, Entscheidungen und offene Punkte stehen in [CLAUDE.md](CLAUDE.md).
 
 ## Grundsätze
 
