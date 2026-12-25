@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-25T13:30:39+00:00",
+ "abgerufen": "2026-12-25T16:01:45+00:00",
  "quelle": "Ratsinformationssystem der Stadt Wuppertal (OParl-API), im Browser geöffnet; Felder gekürzt, Hausnummern in Titeln aus der Einwohnerschaft ausgelassen",
  "lizenz": "Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend",
  "papers": [
@@ -2990,5 +2990,5180 @@
    ]
   }
  ],
- "meetings": []
+ "meetings": [
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+   "name": "öffentliche/nicht öffentliche Sitzung des Rates der Stadt Wuppertal",
+   "start": "2026-12-21T16:00:00+01:00",
+   "end": "2026-12-21T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+   ],
+   "created": "2025-11-26T14:54:27+01:00",
+   "modified": "2026-12-14T13:16:44+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143274",
+     "number": "1",
+     "public": true,
+     "modified": "2026-12-07T07:48:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143510",
+     "number": "1.1",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143275",
+     "number": "2",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143315",
+     "number": "2.1",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143447",
+     "number": "2.1.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T08:41:38+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143342",
+     "number": "2.2",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143446",
+     "number": "2.2.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T08:41:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143432",
+     "number": "2.3",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143500",
+     "number": "2.3.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T08:41:57+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143445",
+     "number": "2.4",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143499",
+     "number": "2.4.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T08:42:05+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143276",
+     "number": "3",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143332",
+     "number": "3.1",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143277",
+     "number": "4",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143295",
+     "number": "4.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T08:52:13+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143305",
+     "number": "4.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T08:52:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143341",
+     "number": "4.3",
+     "result": "abgelehnt",
+     "public": true,
+     "modified": "2026-12-22T08:52:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143347",
+     "number": "4.4",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-22T08:53:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143392",
+     "number": "4.4.1",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-22T08:53:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143405",
+     "number": "4.5",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T08:58:17+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143278",
+     "number": "5",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143293",
+     "number": "5.1",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143279",
+     "number": "6",
+     "public": true,
+     "modified": "2026-12-21T09:48:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143294",
+     "number": "6.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143302",
+     "number": "6.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:25+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143308",
+     "number": "6.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143309",
+     "number": "6.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143311",
+     "number": "6.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143437",
+     "number": "6.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143318",
+     "number": "6.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143317",
+     "number": "6.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:04:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143496",
+     "number": "6.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:05:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143340",
+     "number": "6.9.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:05:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143349",
+     "number": "6.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:05:17+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143280",
+     "number": "7",
+     "public": true,
+     "modified": "2026-12-21T09:48:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143323",
+     "number": "7.1",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:06:18+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143419",
+     "number": "7.1.1",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:06:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143485",
+     "number": "7.1.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:06:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143281",
+     "number": "8",
+     "public": true,
+     "modified": "2026-12-21T09:48:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143297",
+     "number": "8.1",
+     "public": true,
+     "modified": "2026-12-21T09:48:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143338",
+     "number": "8.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:06:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143337",
+     "number": "8.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:07:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143301",
+     "number": "8.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:07:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143312",
+     "number": "8.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:07:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143325",
+     "number": "8.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:08:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143327",
+     "number": "8.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:08:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143333",
+     "number": "8.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:08:17+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143299",
+     "number": "8.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:08:29+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143298",
+     "number": "8.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:09:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143322",
+     "number": "8.11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:09:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143328",
+     "number": "8.12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:09:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143343",
+     "number": "8.13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:09:43+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143344",
+     "number": "8.14",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:09:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143345",
+     "number": "8.15",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:09:57+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143282",
+     "number": "9",
+     "public": true,
+     "modified": "2026-12-21T09:48:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143307",
+     "number": "9.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:10:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143283",
+     "number": "10",
+     "public": true,
+     "modified": "2026-12-21T09:48:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143292",
+     "number": "10.1",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:10:42+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143482",
+     "number": "10.1.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:10:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143300",
+     "number": "10.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:10:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143304",
+     "number": "10.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:10:57+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143284",
+     "number": "11",
+     "public": true,
+     "modified": "2026-12-21T09:48:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143353",
+     "number": "11.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:11:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143316",
+     "number": "11.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:11:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143319",
+     "number": "11.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:11:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143320",
+     "number": "11.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:11:28+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143321",
+     "number": "11.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:11:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143324",
+     "number": "11.6",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:11:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143326",
+     "number": "11.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:12:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143329",
+     "number": "11.8",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:12:08+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143330",
+     "number": "11.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:12:13+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143334",
+     "number": "11.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:12:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143335",
+     "number": "11.11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:12:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143336",
+     "number": "11.12",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:12:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143346",
+     "number": "11.13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:12:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143348",
+     "number": "11.14",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:12:59+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143351",
+     "number": "11.15",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:13:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143379",
+     "number": "11.16",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:13:13+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143383",
+     "number": "11.17",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:13:19+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143386",
+     "number": "11.18",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:13:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143387",
+     "number": "11.18.1",
+     "result": "erledigt durch Beschluss zu einem anderen TOP",
+     "public": true,
+     "modified": "2026-12-22T09:13:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143395",
+     "number": "11.18.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:13:38+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143407",
+     "number": "11.19",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-22T09:13:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143285",
+     "number": "12",
+     "public": true,
+     "modified": "2026-12-21T09:48:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143310",
+     "number": "12.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143331",
+     "number": "12.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:08+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143339",
+     "number": "12.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143352",
+     "number": "12.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:22+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143350",
+     "number": "12.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:28+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143412",
+     "number": "12.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:34+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143473",
+     "number": "12.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:42+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143498",
+     "number": "12.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143501",
+     "number": "12.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143507",
+     "number": "12.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:14:57+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143508",
+     "number": "12.11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T09:15:03+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24581",
+   "name": "öffentliche/nicht öffentliche Sitzung der Bezirksvertretung Heckinghausen",
+   "start": "2026-11-24T19:00:00+01:00",
+   "end": "2026-11-24T20:52:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/46"
+   ],
+   "created": "2025-11-27T15:20:45+01:00",
+   "modified": "2026-12-15T12:53:52+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142650",
+     "number": "1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T08:27:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142651",
+     "number": "1.1",
+     "public": true,
+     "modified": "2026-11-06T11:44:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142629",
+     "number": "1.2",
+     "public": true,
+     "modified": "2026-11-06T11:43:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142713",
+     "number": "1.3",
+     "public": true,
+     "modified": "2026-11-11T07:48:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142829",
+     "number": "1.4",
+     "public": true,
+     "modified": "2026-11-17T13:35:28+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142714",
+     "number": "2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T08:28:09+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142623",
+     "number": "3",
+     "public": true,
+     "modified": "2026-11-17T13:35:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142625",
+     "number": "4",
+     "public": true,
+     "modified": "2026-11-17T13:35:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142719",
+     "number": "5",
+     "public": true,
+     "modified": "2026-11-17T13:35:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142627",
+     "number": "6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-24T20:30:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142681",
+     "number": "7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-24T20:30:58+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142628",
+     "number": "8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-24T20:31:27+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142710",
+     "number": "9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-24T20:46:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142797",
+     "number": "10",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-11-30T11:07:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142626",
+     "number": "11",
+     "public": true,
+     "modified": "2026-11-17T13:35:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142798",
+     "number": "11.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-24T19:41:34+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142895",
+     "number": "11.2",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-11-24T20:48:04+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24593",
+   "name": "öffentliche/nicht öffentliche Sitzung der Bezirksvertretung Elberfeld",
+   "start": "2026-12-02T18:32:00+01:00",
+   "end": "2026-12-02T21:25:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/39"
+   ],
+   "created": "2025-11-28T12:06:34+01:00",
+   "modified": "2026-12-10T13:11:11+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142357",
+     "number": "1",
+     "public": true,
+     "modified": "2026-10-21T09:49:34+02:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142358",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-16T11:29:27+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142583",
+     "number": "3",
+     "public": true,
+     "modified": "2026-11-25T11:20:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142746",
+     "number": "4",
+     "public": true,
+     "modified": "2026-11-16T11:29:27+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142747",
+     "number": "4.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-02T19:31:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142902",
+     "number": "5",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-02T19:41:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142355",
+     "number": "6",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-02T19:52:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142576",
+     "number": "7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T19:54:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142416",
+     "number": "8",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-02T20:17:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142753",
+     "number": "9",
+     "public": true,
+     "modified": "2026-11-25T11:20:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143047",
+     "number": "9.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T20:15:29+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142356",
+     "number": "10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T20:13:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142981",
+     "number": "11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-07T10:36:03+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142273",
+     "number": "12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T20:15:58+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142575",
+     "number": "13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T20:14:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143011",
+     "number": "14",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T20:18:03+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142939",
+     "number": "15",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T20:18:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142982",
+     "number": "15.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-02T20:18:19+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142775",
+     "number": "16",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T20:19:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142709",
+     "number": "17",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T18:50:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143094",
+     "number": "18",
+     "public": true,
+     "modified": "2026-11-26T11:33:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142646",
+     "number": "19",
+     "public": true,
+     "modified": "2026-11-26T11:33:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142647",
+     "number": "19.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-02T21:16:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142824",
+     "number": "19.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-02T21:16:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142755",
+     "number": "20",
+     "public": true,
+     "modified": "2026-11-26T11:33:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142756",
+     "number": "20.1",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T19:53:22+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143076",
+     "number": "20.2",
+     "result": "abgelehnt",
+     "public": true,
+     "modified": "2026-12-02T18:59:43+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143054",
+     "number": "20.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T21:17:27+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143042",
+     "number": "21",
+     "public": true,
+     "modified": "2026-11-26T11:33:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143043",
+     "number": "21.1",
+     "public": true,
+     "modified": "2026-11-26T11:33:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143165",
+     "number": "21.1.1",
+     "public": true,
+     "modified": "2026-11-30T16:23:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142323",
+     "number": "22",
+     "public": true,
+     "modified": "2026-11-30T16:22:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142942",
+     "number": "22.1",
+     "public": true,
+     "modified": "2026-11-30T16:22:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142297",
+     "number": "23",
+     "public": true,
+     "modified": "2026-11-30T16:22:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142692",
+     "number": "23.1",
+     "public": true,
+     "modified": "2026-11-30T16:22:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142828",
+     "number": "23.2",
+     "public": true,
+     "modified": "2026-11-30T16:22:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142925",
+     "number": "23.3",
+     "public": true,
+     "modified": "2026-11-30T16:22:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142943",
+     "number": "23.4",
+     "public": true,
+     "modified": "2026-11-30T16:22:54+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24599",
+   "name": "öffentliche/nicht öffentliche Sitzung der Bezirksvertretung Elberfeld-West",
+   "start": "2026-11-25T18:01:00+01:00",
+   "end": "2026-11-25T20:21:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/40"
+   ],
+   "created": "2025-11-28T12:31:36+01:00",
+   "modified": "2026-12-10T12:57:29+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142367",
+     "number": "1",
+     "public": true,
+     "modified": "2026-11-13T12:31:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142368",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-17T08:04:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/141225",
+     "number": "3",
+     "public": true,
+     "modified": "2026-11-17T08:04:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142715",
+     "number": "4",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-11-26T08:24:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142991",
+     "number": "4.1",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-11-26T08:24:53+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142372",
+     "number": "5",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-11-27T10:41:08+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142310",
+     "number": "6",
+     "public": true,
+     "modified": "2026-11-24T10:17:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142370",
+     "number": "7",
+     "public": true,
+     "modified": "2026-11-24T10:17:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142730",
+     "number": "8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-26T10:48:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142745",
+     "number": "8.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-26T10:48:42+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142716",
+     "number": "9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-25T18:29:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142304",
+     "number": "10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-26T10:50:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142151",
+     "number": "11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-26T10:52:59+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142777",
+     "number": "12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-26T10:54:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142800",
+     "number": "13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-26T10:40:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142827",
+     "number": "14",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-26T08:24:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142673",
+     "number": "15",
+     "public": true,
+     "modified": "2026-11-25T07:57:06+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24626",
+   "name": "öffentliche Sitzung des Ausschusses für Schule und Bildung",
+   "start": "2026-12-09T16:00:00+01:00",
+   "end": "2026-12-09T18:48:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+   ],
+   "created": "2025-12-02T07:36:59+01:00",
+   "modified": "2026-12-16T08:52:23+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143254",
+     "number": "1",
+     "public": true,
+     "modified": "2026-12-02T12:55:50+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143018",
+     "number": "2",
+     "public": true,
+     "modified": "2026-12-10T13:00:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143103",
+     "number": "3",
+     "public": true,
+     "modified": "2026-12-02T10:15:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143415",
+     "number": "4",
+     "public": true,
+     "modified": "2026-12-09T16:19:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143085",
+     "number": "5",
+     "public": true,
+     "modified": "2026-12-09T16:19:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143012",
+     "number": "5.1",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T18:51:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143422",
+     "number": "5.1.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T10:53:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143078",
+     "number": "5.2",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-10T10:26:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143169",
+     "number": "5.2.1",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-10T10:26:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143255",
+     "number": "5.3",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-10T11:00:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143425",
+     "number": "5.3.1",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-10T11:01:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143014",
+     "number": "6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T11:05:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143015",
+     "number": "7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T11:05:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143019",
+     "number": "8",
+     "public": true,
+     "modified": "2026-12-10T10:58:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143079",
+     "number": "8.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T10:58:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143013",
+     "number": "8.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T10:58:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143105",
+     "number": "8.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T10:58:40+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24632",
+   "name": "öffentliche Sitzung des Ausschusses für Verkehr",
+   "start": "2026-12-08T16:00:00+01:00",
+   "end": "2026-12-08T16:51:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/274"
+   ],
+   "created": "2025-12-02T07:46:41+01:00",
+   "modified": "2026-12-16T08:07:47+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142812",
+     "number": "1",
+     "public": true,
+     "modified": "2026-12-14T09:35:43+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142813",
+     "number": "2",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142814",
+     "number": "3",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142808",
+     "number": "4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142803",
+     "number": "5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143363",
+     "number": "6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142801",
+     "number": "7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143370",
+     "number": "7.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143390",
+     "number": "7.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142806",
+     "number": "8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143081",
+     "number": "9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142802",
+     "number": "10",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142810",
+     "number": "11",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142811",
+     "number": "12",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143083",
+     "number": "13",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142807",
+     "number": "14",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143166",
+     "number": "15",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T08:12:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142809",
+     "number": "16",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142894",
+     "number": "17",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142805",
+     "number": "18",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143080",
+     "number": "19",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143082",
+     "number": "20",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143149",
+     "number": "21",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143421",
+     "number": "22",
+     "public": true,
+     "modified": "2026-12-14T10:27:16+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für öffentliche Ordnung, Bürgerservice und Digitalisierung & Betriebsausschuss ESW",
+   "start": "2026-12-16T16:02:00+01:00",
+   "end": "2026-12-16T17:22:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+   ],
+   "created": "2025-12-02T10:57:54+01:00",
+   "modified": "2026-12-22T10:27:35+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142762",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-16T16:26:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142718",
+     "number": "1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-17T08:18:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142717",
+     "number": "2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T16:28:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143402",
+     "number": "3",
+     "public": true,
+     "modified": "2026-12-09T10:50:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143403",
+     "number": "3.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T16:29:00+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142764",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-09T10:50:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143410",
+     "number": "4",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T16:28:38+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142771",
+     "number": "5",
+     "public": true,
+     "modified": "2026-12-09T10:50:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143107",
+     "number": "5.1",
+     "result": "abgelehnt",
+     "public": true,
+     "modified": "2026-12-16T16:31:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142765",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-09T10:50:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143062",
+     "number": "6",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T16:31:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143063",
+     "number": "7",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:03:00+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143270",
+     "number": "8",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:03:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142763",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-09T10:50:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143483",
+     "number": "9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T17:01:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142936",
+     "number": "10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T17:01:25+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142937",
+     "number": "11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T17:01:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143145",
+     "number": "12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T17:01:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142761",
+     "number": "13",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:02:29+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142766",
+     "number": "14",
+     "public": true,
+     "modified": "2026-12-16T11:01:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142768",
+     "number": "14.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:13:24+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142767",
+     "number": "14.1.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:13:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142770",
+     "number": "14.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:13:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142769",
+     "number": "14.2.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:13:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143173",
+     "number": "14.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:13:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143175",
+     "number": "14.3.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:16:59+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143381",
+     "number": "14.4",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T17:27:10+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24650",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses  für Soziales, Gleichstellung und Inklusion",
+   "start": "2026-12-01T16:01:00+01:00",
+   "end": "2026-12-01T17:19:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+   ],
+   "created": "2025-12-02T11:04:35+01:00",
+   "modified": "2026-12-09T12:16:38+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142917",
+     "number": "1",
+     "public": true,
+     "modified": "2026-11-20T11:41:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142918",
+     "number": "1.1",
+     "public": true,
+     "modified": "2026-11-23T14:09:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142858",
+     "number": "1.1.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-01T16:13:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142948",
+     "number": "1.1.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-01T16:13:57+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142949",
+     "number": "1.1.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-01T16:14:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142951",
+     "number": "1.1.4",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-01T16:14:24+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142952",
+     "number": "1.1.5",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T12:19:08+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142923",
+     "number": "1.2",
+     "public": true,
+     "modified": "2026-11-23T14:11:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/141562",
+     "number": "1.2.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T12:14:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142904",
+     "number": "1.2.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-01T17:07:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142760",
+     "number": "2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-01T17:24:46+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24655",
+   "name": "öffentliche/nicht öffentliche Sitzung des Haupt- und Personalausschusses",
+   "start": "2026-11-12T16:00:00+01:00",
+   "end": "2026-11-12T16:10:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+   ],
+   "created": "2025-12-02T11:33:14+01:00",
+   "modified": "2026-12-14T14:16:53+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142375",
+     "number": "1",
+     "public": true,
+     "modified": "2026-10-21T13:51:40+02:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142376",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142487",
+     "number": "2.1",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142653",
+     "number": "2.1.1",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142616",
+     "number": "2.2",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142620",
+     "number": "2.3",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142657",
+     "number": "2.3.1",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142644",
+     "number": "2.4",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142659",
+     "number": "2.5",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142661",
+     "number": "2.6",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142663",
+     "number": "2.7",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142377",
+     "number": "3",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142378",
+     "number": "4",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142484",
+     "number": "4.1",
+     "result": "abgelehnt",
+     "public": true,
+     "modified": "2026-11-13T09:00:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142668",
+     "number": "4.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:00:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142379",
+     "number": "5",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142387",
+     "number": "5.1",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:00:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142380",
+     "number": "6",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142381",
+     "number": "7",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142389",
+     "number": "7.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:00:48+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142408",
+     "number": "7.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-13T09:00:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142393",
+     "number": "7.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:01:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142382",
+     "number": "8",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142390",
+     "number": "8.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:01:09+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142395",
+     "number": "8.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-13T09:01:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142400",
+     "number": "8.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:01:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142410",
+     "number": "8.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:02:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142406",
+     "number": "8.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:02:18+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142407",
+     "number": "8.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:02:25+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142413",
+     "number": "8.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:02:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142412",
+     "number": "8.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:02:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142414",
+     "number": "8.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:02:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142426",
+     "number": "8.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:02:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142383",
+     "number": "9",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142394",
+     "number": "9.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:03:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142404",
+     "number": "9.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:03:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142384",
+     "number": "10",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142385",
+     "number": "11",
+     "public": true,
+     "modified": "2026-11-12T07:46:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142398",
+     "number": "11.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:03:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142402",
+     "number": "11.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-13T09:03:22+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142409",
+     "number": "11.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-13T09:03:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142443",
+     "number": "11.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:03:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142587",
+     "number": "11.5",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-13T09:03:43+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142589",
+     "number": "11.6",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-11-13T09:03:50+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142386",
+     "number": "12",
+     "public": true,
+     "modified": "2026-11-12T07:47:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142401",
+     "number": "12.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:03:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142405",
+     "number": "12.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:03+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142411",
+     "number": "12.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142456",
+     "number": "12.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:18+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142618",
+     "number": "12.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:25+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142640",
+     "number": "12.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142642",
+     "number": "12.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142648",
+     "number": "12.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:43+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142655",
+     "number": "12.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:50+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142671",
+     "number": "12.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:04:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142701",
+     "number": "12.11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:05:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142703",
+     "number": "12.12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:05:09+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142728",
+     "number": "12.13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-11-13T09:05:14+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24668",
+   "name": "öffentliche/nicht öffentliche Sitzung der Bezirksvertretung Cronenberg",
+   "start": "2026-12-02T19:00:00+01:00",
+   "end": "2026-12-02T20:46:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/43"
+   ],
+   "created": "2025-12-02T11:54:37+01:00",
+   "modified": "2026-12-16T09:14:50+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142473",
+     "number": "1",
+     "public": true,
+     "modified": "2026-10-27T06:44:43+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142474",
+     "number": "2",
+     "public": true,
+     "modified": "2026-10-27T06:45:09+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142706",
+     "number": "3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T08:54:42+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142472",
+     "number": "4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T08:56:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142780",
+     "number": "5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T08:57:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142475",
+     "number": "6",
+     "public": true,
+     "modified": "2026-11-25T10:54:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142471",
+     "number": "6.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-03T08:57:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142903",
+     "number": "6.1.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-03T08:57:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142772",
+     "number": "7",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T08:58:42+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142774",
+     "number": "8",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T08:58:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142478",
+     "number": "9",
+     "public": true,
+     "modified": "2026-11-25T13:11:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142832",
+     "number": "9.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-03T08:59:03+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24674",
+   "name": "öffentliche Sitzung des Jugendhilfeausschusses",
+   "start": "2026-12-16T16:00:00+01:00",
+   "end": "2026-12-16T17:04:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/267"
+   ],
+   "created": "2025-12-02T12:36:18+01:00",
+   "modified": "2026-12-18T13:59:26+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143150",
+     "number": "1",
+     "public": true,
+     "modified": "2026-12-07T15:56:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143151",
+     "number": "2",
+     "public": true,
+     "modified": "2026-12-07T15:56:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143269",
+     "number": "3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T18:41:29+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143388",
+     "number": "4",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T18:41:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143148",
+     "number": "5",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T18:41:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143420",
+     "number": "6",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-16T18:41:57+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143147",
+     "number": "7",
+     "result": "zurückgezogen",
+     "public": true,
+     "modified": "2026-12-17T19:05:49+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24680",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Chancengerechtigkeit und Integration",
+   "start": "2026-12-10T16:00:00+01:00",
+   "end": "2026-12-10T18:26:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/269"
+   ],
+   "created": "2025-12-02T13:00:30+01:00",
+   "modified": "2026-12-17T09:33:05+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143126",
+     "number": "1",
+     "public": true,
+     "modified": "2026-11-27T10:03:34+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142652",
+     "number": "1.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T16:08:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143127",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-27T10:19:05+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143129",
+     "number": "2.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-11T09:25:05+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142857",
+     "number": "2.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-11T10:40:57+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142630",
+     "number": "2.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T17:49:48+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142631",
+     "number": "2.4",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T17:54:09+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142632",
+     "number": "2.5",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T18:20:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142633",
+     "number": "2.6",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-17T11:58:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142514",
+     "number": "2.7",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T18:41:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143168",
+     "number": "2.7.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T18:41:54+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24686",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Umwelt, Gesundheit, Klima, Verbraucherschutz und Nachhaltigkeit",
+   "start": "2026-12-09T16:04:00+01:00",
+   "end": "2026-12-09T17:46:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/278"
+   ],
+   "created": "2025-12-02T13:04:51+01:00",
+   "modified": "2026-12-17T08:16:33+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143112",
+     "number": "1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T12:37:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143115",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-27T09:57:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143114",
+     "number": "2.1",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-11T08:50:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143140",
+     "number": "3",
+     "public": true,
+     "modified": "2026-11-27T11:50:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143111",
+     "number": "3.1",
+     "result": "abgelehnt",
+     "public": true,
+     "modified": "2026-12-11T08:58:03+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143256",
+     "number": "3.2",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-17T11:08:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143119",
+     "number": "4",
+     "public": true,
+     "modified": "2026-12-02T11:56:58+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143167",
+     "number": "4.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-11T08:58:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143109",
+     "number": "4.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-11T08:59:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143110",
+     "number": "4.3",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-11T09:00:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142712",
+     "number": "4.4",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-11T09:09:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143125",
+     "number": "5",
+     "public": true,
+     "modified": "2026-12-02T11:56:58+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143113",
+     "number": "5.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-09T18:06:54+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24692",
+   "name": "öffentliche/nicht öffentliche Sitzung des Betriebsausschusses APH und KIJU",
+   "start": "2026-12-02T16:05:00+01:00",
+   "end": "2026-12-02T16:41:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/272"
+   ],
+   "created": "2025-12-02T13:30:29+01:00",
+   "modified": "2026-12-14T08:51:05+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142914",
+     "number": "1",
+     "public": true,
+     "modified": "2026-11-20T11:29:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142905",
+     "number": "1.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T09:30:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142912",
+     "number": "1.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T09:29:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142940",
+     "number": "1.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T09:28:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142915",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-26T10:47:17+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142907",
+     "number": "2.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T09:28:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142910",
+     "number": "2.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T09:28:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142908",
+     "number": "2.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-03T09:38:08+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143093",
+     "number": "5",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-03T09:29:55+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Finanzen, Beteiligungssteuerung und Controlling & Betriebsausschuss WAW",
+   "start": "2026-12-15T16:00:00+01:00",
+   "end": "2026-12-15T16:55:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+   ],
+   "created": "2025-12-02T13:56:08+01:00",
+   "modified": "2026-12-23T11:19:32+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142060",
+     "number": "",
+     "public": true,
+     "modified": "2026-10-05T13:36:50+02:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142061",
+     "number": "1",
+     "public": true,
+     "modified": "2026-11-30T15:27:00+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142889",
+     "number": "1.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T10:58:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143435",
+     "number": "1.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T10:59:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143266",
+     "number": "1.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:00:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143060",
+     "number": "1.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:01:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142929",
+     "number": "1.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:02:10+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142930",
+     "number": "1.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:03:18+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143416",
+     "number": "1.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:08:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142062",
+     "number": "2",
+     "public": true,
+     "modified": "2026-12-11T14:26:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142863",
+     "number": "2.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:08:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142998",
+     "number": "2.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T16:31:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142862",
+     "number": "2.3",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-22T11:10:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142966",
+     "number": "2.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T16:31:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143155",
+     "number": "2.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:33:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142945",
+     "number": "2.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:34:25+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143142",
+     "number": "2.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:14:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143087",
+     "number": "2.8",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-22T11:16:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143174",
+     "number": "2.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:38:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143257",
+     "number": "2.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:17:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142063",
+     "number": "3",
+     "public": true,
+     "modified": "2026-12-11T14:26:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142931",
+     "number": "3.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T11:18:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142064",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142065",
+     "number": "4",
+     "public": true,
+     "modified": "2026-12-11T14:26:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142880",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142873",
+     "number": "4.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-15T18:39:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143158",
+     "number": "4.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-15T18:39:17+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143159",
+     "number": "4.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-15T18:39:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142867",
+     "number": "4.4",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-22T14:19:09+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142879",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142869",
+     "number": "4.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T14:21:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142868",
+     "number": "4.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:42:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142870",
+     "number": "4.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T14:22:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142877",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142888",
+     "number": "4.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T14:23:10+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142946",
+     "number": "4.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:43:25+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142866",
+     "number": "4.11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:43:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143268",
+     "number": "4.12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:43:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142878",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142871",
+     "number": "4.13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:44:10+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142996",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142997",
+     "number": "4.14",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:44:28+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143049",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143048",
+     "number": "4.15",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:44:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142994",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142995",
+     "number": "4.16",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:44:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143122",
+     "number": "4.17",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:45:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142881",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142875",
+     "number": "4.18",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:45:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142876",
+     "number": "4.19",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T18:08:27+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143130",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143131",
+     "number": "4.20",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:45:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142933",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142892",
+     "number": "4.21",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:45:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142934",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142932",
+     "number": "4.22",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:46:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142891",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142890",
+     "number": "4.23",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:46:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142965",
+     "number": "4.24",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:46:50+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143137",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143136",
+     "number": "4.25",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:47:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143058",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142950",
+     "number": "4.26",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:48:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143091",
+     "number": "4.27",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:48:19+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143057",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143157",
+     "number": "4.28",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:48:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142992",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142990",
+     "number": "4.29",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:48:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142882",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142874",
+     "number": "4.30",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-15T18:48:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142066",
+     "number": "",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142067",
+     "number": "5",
+     "public": true,
+     "modified": "2026-12-11T14:26:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142887",
+     "number": "5.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:49:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143089",
+     "number": "5.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-22T14:37:03+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142947",
+     "number": "5.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-15T18:49:59+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24709",
+   "name": "öffentliche/nicht öffentliche Sitzung des Rechnungsprüfungsausschusses",
+   "start": "2026-12-02T16:03:00+01:00",
+   "end": "2026-12-02T18:08:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/268"
+   ],
+   "created": "2025-12-03T11:19:15+01:00",
+   "modified": "2026-12-21T10:30:26+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142696",
+     "number": "1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T10:59:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142855",
+     "number": "2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T10:59:54+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24710",
+   "name": "öffentliche/nicht öffentliche Sitzung des Betriebsausschusses Gebäudemanagement",
+   "start": "2026-12-03T16:04:00+01:00",
+   "end": "2026-12-03T17:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/280"
+   ],
+   "created": "2025-12-03T11:33:26+01:00",
+   "modified": "2026-12-11T09:56:59+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142293",
+     "number": "1",
+     "public": true,
+     "modified": "2026-11-26T16:51:18+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143065",
+     "number": "1.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-04T07:57:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143067",
+     "number": "1.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-04T07:57:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143046",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-26T10:29:27+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143144",
+     "number": "3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142861",
+     "number": "4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143002",
+     "number": "5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143005",
+     "number": "5.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143009",
+     "number": "6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143066",
+     "number": "7",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142292",
+     "number": "8",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142295",
+     "number": "8.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142294",
+     "number": "8.1.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142837",
+     "number": "9",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142838",
+     "number": "9.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142859",
+     "number": "9.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142860",
+     "number": "9.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-04T11:14:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142836",
+     "number": "10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-04T11:16:45+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24716",
+   "name": "öffentliche/nicht öffentliche Sitzung",
+   "start": "2026-12-02T18:00:00+01:00",
+   "end": "2026-12-02T20:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/222"
+   ],
+   "created": "2025-12-03T13:41:13+01:00",
+   "modified": "2026-12-17T09:09:05+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24740",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Stadtentwicklung, Wirtschaft, Bauen und Standortmarketing",
+   "start": "2026-12-10T16:00:00+01:00",
+   "end": "2026-12-10T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/279"
+   ],
+   "created": "2025-12-09T13:28:02+01:00",
+   "modified": "2026-12-21T15:30:44+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143260",
+     "number": "1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T16:11:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142853",
+     "number": "2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T16:15:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142736",
+     "number": "3",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-10T16:07:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142741",
+     "number": "4",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T16:44:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142735",
+     "number": "5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T17:56:09+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142320",
+     "number": "6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T17:57:29+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142319",
+     "number": "7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-11T08:46:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142321",
+     "number": "8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T17:58:48+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142464",
+     "number": "9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T17:58:59+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142463",
+     "number": "10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T17:59:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143022",
+     "number": "11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T18:03:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142852",
+     "number": "12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-20T18:39:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143021",
+     "number": "13",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-10T16:08:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143101",
+     "number": "14",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-16T12:09:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143024",
+     "number": "15",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-10T18:17:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143262",
+     "number": "16",
+     "public": true,
+     "modified": "2026-12-03T12:37:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143264",
+     "number": "16.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T18:17:57+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143369",
+     "number": "16.1.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T18:18:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142739",
+     "number": "17",
+     "public": true,
+     "modified": "2026-12-07T10:52:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142738",
+     "number": "17.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T18:20:22+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142737",
+     "number": "17.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T18:20:27+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142851",
+     "number": "17.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-10T18:20:32+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24746",
+   "name": "öffentliche Sitzung des Sportausschusses",
+   "start": "2026-12-03T16:00:00+01:00",
+   "end": "2026-12-03T16:29:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/277"
+   ],
+   "created": "2025-12-09T13:39:33+01:00",
+   "modified": "2026-12-21T15:24:16+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142495",
+     "number": "1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T16:08:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143100",
+     "number": "2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T16:10:03+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143025",
+     "number": "3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T16:16:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143026",
+     "number": "4",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-03T16:29:17+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143077",
+     "number": "5",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-03T16:31:45+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24791",
+   "name": "öffentliche/nicht öffentliche Sitzung der Bezirksvertretung Barmen",
+   "start": "2026-12-01T18:00:00+01:00",
+   "end": "2026-12-01T19:50:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/44"
+   ],
+   "created": "2025-12-16T11:37:31+01:00",
+   "modified": "2026-12-10T12:59:07+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/140900",
+     "number": "1",
+     "public": true,
+     "modified": "2026-06-24T16:07:39+02:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/140901",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-11T16:31:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143006",
+     "number": "3",
+     "public": true,
+     "modified": "2026-11-24T10:44:19+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142727",
+     "number": "4",
+     "result": "in der Sache erledigt",
+     "public": true,
+     "modified": "2026-12-02T11:15:48+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142723",
+     "number": "5",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-07T11:16:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143141",
+     "number": "5.1",
+     "public": true,
+     "modified": "2026-12-01T14:57:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142725",
+     "number": "6",
+     "public": true,
+     "modified": "2026-11-27T12:06:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142726",
+     "number": "6.1",
+     "public": true,
+     "modified": "2026-11-27T12:06:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142898",
+     "number": "6.1.1",
+     "public": true,
+     "modified": "2026-11-27T12:06:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142926",
+     "number": "6.2",
+     "public": true,
+     "modified": "2026-11-27T12:06:52+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142968",
+     "number": "6.2.1",
+     "public": true,
+     "modified": "2026-12-01T11:29:10+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142927",
+     "number": "6.3",
+     "public": true,
+     "modified": "2026-12-01T11:29:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143059",
+     "number": "6.3.1",
+     "public": true,
+     "modified": "2026-12-01T11:29:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142928",
+     "number": "6.4",
+     "public": true,
+     "modified": "2026-12-01T11:29:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142969",
+     "number": "6.4.1",
+     "public": true,
+     "modified": "2026-12-01T11:29:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142967",
+     "number": "6.5",
+     "public": true,
+     "modified": "2026-12-01T11:29:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143170",
+     "number": "6.5.1",
+     "public": true,
+     "modified": "2026-12-01T11:29:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143001",
+     "number": "6.6",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T11:16:58+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142722",
+     "number": "7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T11:17:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142721",
+     "number": "8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T11:17:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142899",
+     "number": "9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T11:17:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142900",
+     "number": "10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T11:18:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/140904",
+     "number": "11",
+     "public": true,
+     "modified": "2026-12-01T11:29:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142970",
+     "number": "11.1",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-02T11:18:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142901",
+     "number": "12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T11:18:59+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143143",
+     "number": "13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T11:19:19+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143171",
+     "number": "14",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-02T11:19:33+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24833",
+   "name": "öffentliche Sitzung der Bezirksvertretung Ronsdorf",
+   "start": "2026-12-01T18:00:00+01:00",
+   "end": "2026-12-01T19:21:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/48"
+   ],
+   "created": "2026-01-16T07:01:23+01:00",
+   "modified": "2026-12-21T15:12:11+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142954",
+     "number": "1",
+     "public": true,
+     "modified": "2026-11-23T14:12:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142955",
+     "number": "2",
+     "public": true,
+     "modified": "2026-11-23T14:12:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142956",
+     "number": "3",
+     "public": true,
+     "modified": "2026-11-23T14:12:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142960",
+     "number": "4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:28:38+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142987",
+     "number": "5",
+     "public": true,
+     "modified": "2026-11-24T07:50:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142988",
+     "number": "5.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:29:14+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142989",
+     "number": "5.2",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:29:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142999",
+     "number": "5.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:30:00+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143000",
+     "number": "5.4",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:30:28+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142957",
+     "number": "6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:31:29+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142963",
+     "number": "7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:31:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142986",
+     "number": "8",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:32:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142984",
+     "number": "9",
+     "public": true,
+     "modified": "2026-11-24T10:28:04+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142985",
+     "number": "9.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:33:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143020",
+     "number": "9.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:33:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143261",
+     "number": "9.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:35:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143008",
+     "number": "10",
+     "public": true,
+     "modified": "2026-12-03T10:35:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143010",
+     "number": "10.1",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:35:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142983",
+     "number": "11",
+     "public": true,
+     "modified": "2026-12-03T10:35:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142964",
+     "number": "11.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-03T10:35:31+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142961",
+     "number": "11.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-03T10:35:31+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24967",
+   "name": "öffentliche/nicht öffentliche Sitzung des Planungsbeirats BUGA",
+   "start": "2026-11-25T16:00:00+01:00",
+   "end": "2026-11-25T17:17:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/289"
+   ],
+   "created": "2026-03-16T12:12:53+01:00",
+   "modified": "2026-12-14T10:36:06+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142844",
+     "number": "1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-09T14:47:27+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142782",
+     "number": "2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-09T14:47:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142781",
+     "number": "3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-09T14:47:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142833",
+     "number": "4",
+     "public": true,
+     "modified": "2026-11-18T11:22:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142834",
+     "number": "5",
+     "public": true,
+     "modified": "2026-11-18T11:13:41+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25551",
+   "name": "öffentliche/nicht öffentliche Sitzung des Sportausschusses",
+   "start": "2027-01-28T16:00:00+01:00",
+   "end": "2027-01-28T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/277"
+   ],
+   "created": "2026-06-25T09:38:26+02:00",
+   "modified": "2026-12-15T17:34:43+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25711",
+   "name": "nicht öffentliche Sitzung des Gestaltungsbeirates",
+   "start": "2027-01-14T15:00:00+01:00",
+   "end": "2027-01-14T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/58"
+   ],
+   "created": "2026-08-10T15:32:04+02:00",
+   "modified": "2026-12-22T10:57:16+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+   "name": "öffentliche/nicht öffentliche Sitzung des Haupt- und Personalausschusses",
+   "start": "2026-12-17T16:00:00+01:00",
+   "end": "2026-12-17T16:20:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+   ],
+   "created": "2026-12-01T08:24:48+01:00",
+   "modified": "2026-12-22T10:44:41+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143176",
+     "number": "1",
+     "public": true,
+     "modified": "2026-12-02T07:33:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143177",
+     "number": "2",
+     "public": true,
+     "modified": "2026-12-02T07:33:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143210",
+     "number": "2.1",
+     "public": true,
+     "modified": "2026-12-07T08:27:16+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143238",
+     "number": "2.2",
+     "public": true,
+     "modified": "2026-12-07T08:27:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143431",
+     "number": "2.3",
+     "public": true,
+     "modified": "2026-12-11T07:36:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143444",
+     "number": "2.4",
+     "public": true,
+     "modified": "2026-12-14T12:50:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143178",
+     "number": "3",
+     "public": true,
+     "modified": "2026-12-14T12:50:10+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143228",
+     "number": "3.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:25:08+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143179",
+     "number": "4",
+     "public": true,
+     "modified": "2026-12-14T12:50:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143192",
+     "number": "4.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:25:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143202",
+     "number": "4.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:25:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143237",
+     "number": "4.3",
+     "result": "abgelehnt",
+     "public": true,
+     "modified": "2026-12-18T09:25:33+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143253",
+     "number": "4.4",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-18T09:25:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143391",
+     "number": "4.4.1",
+     "result": "vertagen",
+     "public": true,
+     "modified": "2026-12-18T09:26:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143404",
+     "number": "4.5",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:28:24+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143180",
+     "number": "5",
+     "public": true,
+     "modified": "2026-12-14T12:50:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143190",
+     "number": "5.1",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:28:40+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143181",
+     "number": "6",
+     "public": true,
+     "modified": "2026-12-14T12:50:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143191",
+     "number": "6.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:28:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143199",
+     "number": "6.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:28:54+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143204",
+     "number": "6.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:29:03+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143205",
+     "number": "6.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:29:13+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143207",
+     "number": "6.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:29:28+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143436",
+     "number": "6.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:29:35+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143213",
+     "number": "6.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:29:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143212",
+     "number": "6.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:29:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143495",
+     "number": "6.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:30:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143236",
+     "number": "6.9.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:30:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143265",
+     "number": "6.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:30:13+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143182",
+     "number": "7",
+     "public": true,
+     "modified": "2026-12-16T12:07:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143218",
+     "number": "7.1",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:30:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143418",
+     "number": "7.1.1",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:30:34+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143484",
+     "number": "7.1.2",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:30:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143183",
+     "number": "8",
+     "public": true,
+     "modified": "2026-12-16T12:07:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143194",
+     "number": "8.1",
+     "public": true,
+     "modified": "2026-12-17T08:50:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143234",
+     "number": "8.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T09:30:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143233",
+     "number": "8.3",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T09:30:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143198",
+     "number": "8.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:05+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143208",
+     "number": "8.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:10+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143220",
+     "number": "8.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:18+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143222",
+     "number": "8.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143229",
+     "number": "8.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:28+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143263",
+     "number": "8.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:34+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143196",
+     "number": "8.10",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143217",
+     "number": "8.11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143223",
+     "number": "8.12",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:31:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143239",
+     "number": "8.13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:32:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143240",
+     "number": "8.14",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:32:09+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143242",
+     "number": "8.15",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:32:13+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143184",
+     "number": "9",
+     "public": true,
+     "modified": "2026-12-16T12:07:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143203",
+     "number": "9.1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:32:19+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143185",
+     "number": "10",
+     "public": true,
+     "modified": "2026-12-16T12:07:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143189",
+     "number": "10.1",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:32:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143481",
+     "number": "10.1.1",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:32:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143197",
+     "number": "10.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:32:44+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143201",
+     "number": "10.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:32:49+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143186",
+     "number": "11",
+     "public": true,
+     "modified": "2026-12-16T12:07:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143244",
+     "number": "11.1",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:32:56+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143211",
+     "number": "11.2",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T09:33:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143214",
+     "number": "11.3",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:33:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143215",
+     "number": "11.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:33:12+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143216",
+     "number": "11.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:33:22+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143219",
+     "number": "11.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:33:30+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143221",
+     "number": "11.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:33:36+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143224",
+     "number": "11.8",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T09:33:41+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143225",
+     "number": "11.9",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:33:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143230",
+     "number": "11.10",
+     "result": "zur Beratung und Entscheidung verwiesen",
+     "public": true,
+     "modified": "2026-12-18T09:33:58+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143231",
+     "number": "11.11",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T09:34:07+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143232",
+     "number": "11.12",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T09:34:17+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143243",
+     "number": "11.13",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143252",
+     "number": "11.14",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143271",
+     "number": "11.15",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T10:35:20+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143378",
+     "number": "11.16",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143382",
+     "number": "11.17",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143384",
+     "number": "11.18",
+     "result": "geändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143385",
+     "number": "11.18.1",
+     "result": "erledigt durch Beschluss zu einem anderen TOP",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143394",
+     "number": "11.18.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143406",
+     "number": "11.19",
+     "result": "Entgegennahme ohne Beschluss",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143187",
+     "number": "12",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143206",
+     "number": "12.1",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143227",
+     "number": "12.2",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143235",
+     "number": "12.3",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143272",
+     "number": "12.4",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143273",
+     "number": "12.5",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143411",
+     "number": "12.6",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143472",
+     "number": "12.7",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143497",
+     "number": "12.8",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-18T10:35:21+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25990",
+   "name": "öffentliche/nicht öffentliche Sitzung der Bezirksvertretung Elberfeld",
+   "start": "2026-12-16T18:30:00+01:00",
+   "end": "2026-12-16T19:13:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/39"
+   ],
+   "created": "2026-12-03T14:12:00+01:00",
+   "modified": "2026-12-22T10:35:57+01:00",
+   "agendaItem": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143362",
+     "number": "1",
+     "result": "ungeändert beschlossen",
+     "public": true,
+     "modified": "2026-12-16T19:13:12+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25999",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Chancengerechtigkeit und Integration",
+   "start": "2027-12-09T16:00:00+01:00",
+   "end": "2027-12-09T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/269"
+   ],
+   "created": "2026-12-09T07:26:27+01:00",
+   "modified": "2026-12-09T07:27:36+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26000",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Kultur",
+   "start": "2027-12-14T16:00:00+01:00",
+   "end": "2027-12-14T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/276"
+   ],
+   "created": "2026-12-09T07:29:55+01:00",
+   "modified": "2026-12-09T07:29:55+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26001",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses  für Soziales, Gleichstellung und Inklusion",
+   "start": "2027-11-30T16:00:00+01:00",
+   "end": "2027-11-30T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+   ],
+   "created": "2026-12-09T07:38:17+01:00",
+   "modified": "2026-12-09T07:38:17+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26002",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses  für Soziales, Gleichstellung und Inklusion",
+   "start": "2028-02-01T16:00:00+01:00",
+   "end": "2028-02-01T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+   ],
+   "created": "2026-12-09T07:50:54+01:00",
+   "modified": "2026-12-09T07:50:54+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26003",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses  für Soziales, Gleichstellung und Inklusion",
+   "start": "2028-04-25T16:00:00+02:00",
+   "end": "2028-04-25T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+   ],
+   "created": "2026-12-09T07:51:53+01:00",
+   "modified": "2026-12-09T07:51:53+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26004",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses  für Soziales, Gleichstellung und Inklusion",
+   "start": "2028-06-13T16:00:00+02:00",
+   "end": "2028-06-13T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+   ],
+   "created": "2026-12-09T07:52:30+01:00",
+   "modified": "2026-12-09T07:52:30+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26005",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses  für Soziales, Gleichstellung und Inklusion",
+   "start": "2028-09-05T16:00:00+02:00",
+   "end": "2028-09-05T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+   ],
+   "created": "2026-12-09T07:54:14+01:00",
+   "modified": "2026-12-09T07:54:14+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26006",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses  für Soziales, Gleichstellung und Inklusion",
+   "start": "2028-10-17T16:00:00+02:00",
+   "end": "2028-10-17T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+   ],
+   "created": "2026-12-09T07:54:59+01:00",
+   "modified": "2026-12-09T07:54:59+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26007",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses  für Soziales, Gleichstellung und Inklusion",
+   "start": "2028-11-28T16:00:00+01:00",
+   "end": "2028-11-28T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+   ],
+   "created": "2026-12-09T07:55:29+01:00",
+   "modified": "2026-12-09T07:55:29+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26008",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Chancengerechtigkeit und Integration",
+   "start": "2028-02-10T16:00:00+01:00",
+   "end": "2028-02-10T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/269"
+   ],
+   "created": "2026-12-09T08:00:35+01:00",
+   "modified": "2026-12-09T08:00:35+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26009",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Chancengerechtigkeit und Integration",
+   "start": "2028-05-04T16:00:00+02:00",
+   "end": "2028-05-04T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/269"
+   ],
+   "created": "2026-12-09T08:01:11+01:00",
+   "modified": "2026-12-09T08:01:11+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26010",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Chancengerechtigkeit und Integration",
+   "start": "2028-06-22T00:00:00+02:00",
+   "end": "2028-06-22T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/269"
+   ],
+   "created": "2026-12-09T08:01:43+01:00",
+   "modified": "2026-12-09T08:01:43+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26011",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Chancengerechtigkeit und Integration",
+   "start": "2028-09-14T16:00:00+02:00",
+   "end": "2028-09-14T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/269"
+   ],
+   "created": "2026-12-09T08:02:28+01:00",
+   "modified": "2026-12-09T08:02:28+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26012",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Chancengerechtigkeit und Integration",
+   "start": "2028-11-09T16:00:00+01:00",
+   "end": "2028-11-09T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/269"
+   ],
+   "created": "2026-12-09T08:03:01+01:00",
+   "modified": "2026-12-09T08:03:01+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26013",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Chancengerechtigkeit und Integration",
+   "start": "2028-12-07T16:00:00+01:00",
+   "end": "2028-12-07T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/269"
+   ],
+   "created": "2026-12-09T08:03:30+01:00",
+   "modified": "2026-12-09T08:03:30+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26014",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Kultur",
+   "start": "2028-02-15T16:00:00+01:00",
+   "end": "2028-02-15T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/276"
+   ],
+   "created": "2026-12-09T08:06:58+01:00",
+   "modified": "2026-12-09T08:06:58+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26015",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Kultur",
+   "start": "2028-05-09T16:00:00+02:00",
+   "end": "2028-05-09T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/276"
+   ],
+   "created": "2026-12-09T08:07:42+01:00",
+   "modified": "2026-12-09T08:07:42+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26016",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Kultur",
+   "start": "2028-06-27T16:00:00+02:00",
+   "end": "2028-06-27T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/276"
+   ],
+   "created": "2026-12-09T08:08:15+01:00",
+   "modified": "2026-12-09T08:08:15+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26017",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Kultur",
+   "start": "2028-09-19T16:00:00+02:00",
+   "end": "2028-09-19T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/276"
+   ],
+   "created": "2026-12-09T08:08:43+01:00",
+   "modified": "2026-12-09T08:08:43+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26018",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Kultur",
+   "start": "2028-11-14T16:00:00+01:00",
+   "end": "2028-11-14T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/276"
+   ],
+   "created": "2026-12-09T08:09:12+01:00",
+   "modified": "2026-12-09T08:09:12+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26019",
+   "name": "öffentliche/nicht öffentliche Sitzung des Ausschusses für Kultur",
+   "start": "2028-12-12T16:00:00+01:00",
+   "end": "2028-12-12T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/276"
+   ],
+   "created": "2026-12-09T08:09:39+01:00",
+   "modified": "2026-12-09T08:09:39+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26028",
+   "name": "öffentliche Sitzung des Seniorenbeirates",
+   "start": "2027-02-01T15:00:00+01:00",
+   "end": "2027-02-01T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/281"
+   ],
+   "created": "2026-12-09T15:50:20+01:00",
+   "modified": "2026-12-09T15:50:20+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26029",
+   "name": "öffentliche Sitzung des Seniorenbeirates",
+   "start": "2027-04-12T15:00:00+02:00",
+   "end": "2027-04-12T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/281"
+   ],
+   "created": "2026-12-09T15:50:56+01:00",
+   "modified": "2026-12-09T15:50:56+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26030",
+   "name": "öffentliche Sitzung des Seniorenbeirates",
+   "start": "2027-06-21T15:00:00+02:00",
+   "end": "2027-06-21T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/281"
+   ],
+   "created": "2026-12-09T15:51:19+01:00",
+   "modified": "2026-12-09T15:51:19+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26031",
+   "name": "öffentliche Sitzung des Seniorenbeirates",
+   "start": "2027-09-06T15:00:00+02:00",
+   "end": "2027-09-06T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/281"
+   ],
+   "created": "2026-12-09T15:51:46+01:00",
+   "modified": "2026-12-09T15:51:46+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26032",
+   "name": "öffentliche Sitzung des Seniorenbeirates",
+   "start": "2027-11-29T15:00:00+01:00",
+   "end": "2027-11-29T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/281"
+   ],
+   "created": "2026-12-09T15:52:18+01:00",
+   "modified": "2026-12-09T15:52:18+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26033",
+   "name": "öffentliche/nicht öffentliche Sitzung der Gesundheits-, Alters- und Pflegekonferenz",
+   "start": "2027-04-07T14:00:00+02:00",
+   "end": "2027-04-07T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/282"
+   ],
+   "created": "2026-12-09T15:52:48+01:00",
+   "modified": "2026-12-17T15:14:20+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26034",
+   "name": "öffentliche/nicht öffentliche Sitzung der Gesundheits-, Alters- und Pflegekonferenz",
+   "start": "2027-06-16T14:00:00+02:00",
+   "end": "2027-06-16T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/282"
+   ],
+   "created": "2026-12-09T15:53:25+01:00",
+   "modified": "2026-12-09T15:53:25+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26035",
+   "name": "öffentliche/nicht öffentliche Sitzung der Gesundheits-, Alters- und Pflegekonferenz",
+   "start": "2027-09-01T14:00:00+02:00",
+   "end": "2027-09-01T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/282"
+   ],
+   "created": "2026-12-09T15:54:05+01:00",
+   "modified": "2026-12-09T15:54:05+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26036",
+   "name": "öffentliche/nicht öffentliche Sitzung der Gesundheits-, Alters- und Pflegekonferenz",
+   "start": "2027-11-24T14:00:00+01:00",
+   "end": "2027-11-24T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/282"
+   ],
+   "created": "2026-12-09T15:54:42+01:00",
+   "modified": "2026-12-09T15:54:42+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26037",
+   "name": "Ausschusses für Schule und Bildung (Ergänzende Liste)",
+   "start": "2026-11-04T16:02:00+01:00",
+   "end": "2026-11-04T17:31:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+   ],
+   "created": "2026-12-10T12:54:37+01:00",
+   "modified": "2026-12-10T12:56:19+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26057",
+   "name": "öffentliche Sitzung des Planungsbeirats BUGA",
+   "start": "2027-01-26T16:00:00+01:00",
+   "end": "2027-01-26T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/289"
+   ],
+   "created": "2026-12-14T10:21:21+01:00",
+   "modified": "2026-12-14T10:21:21+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26061",
+   "name": "öffentliche Sitzung des Planungsbeirats BUGA",
+   "start": "2027-03-03T16:00:00+01:00",
+   "end": "2027-03-03T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/289"
+   ],
+   "created": "2026-12-14T11:46:12+01:00",
+   "modified": "2026-12-14T11:46:12+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26062",
+   "name": "öffentliche Sitzung des Planungsbeirats BUGA",
+   "start": "2027-06-23T16:00:00+02:00",
+   "end": "2027-06-23T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/289"
+   ],
+   "created": "2026-12-14T11:53:08+01:00",
+   "modified": "2026-12-14T11:53:08+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26063",
+   "name": "öffentliche Sitzung des Planungsbeirats BUGA",
+   "start": "2027-09-22T16:00:00+02:00",
+   "end": "2027-09-22T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/289"
+   ],
+   "created": "2026-12-14T11:53:30+01:00",
+   "modified": "2026-12-14T11:53:30+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26064",
+   "name": "",
+   "start": "",
+   "end": "",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/0"
+   ],
+   "created": "2026-12-14T13:40:25+01:00",
+   "modified": "2026-12-14T13:40:25+01:00",
+   "deleted": true,
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26065",
+   "name": "öffentliche Sitzung des Planungsbeirats BUGA",
+   "start": "2027-12-08T16:00:00+01:00",
+   "end": "2027-12-08T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/289"
+   ],
+   "created": "2026-12-14T11:55:49+01:00",
+   "modified": "2026-12-14T11:55:49+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26066",
+   "name": "öffentliche/nicht öffentliche Sitzung des Beirats bei der Unteren Naturschutzbehörde",
+   "start": "2027-01-28T15:00:00+01:00",
+   "end": "2027-01-28T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/285"
+   ],
+   "created": "2026-12-15T11:13:51+01:00",
+   "modified": "2026-12-15T11:27:30+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26067",
+   "name": "öffentliche/nicht öffentliche Sitzung des Beirats bei der Unteren Naturschutzbehörde",
+   "start": "2027-04-08T15:00:00+02:00",
+   "end": "2027-04-08T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/285"
+   ],
+   "created": "2026-12-15T11:21:53+01:00",
+   "modified": "2026-12-15T11:21:53+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26068",
+   "name": "öffentliche/nicht öffentliche Sitzung des Beirats bei der Unteren Naturschutzbehörde",
+   "start": "2027-06-17T15:00:00+02:00",
+   "end": "2027-06-17T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/285"
+   ],
+   "created": "2026-12-15T11:28:11+01:00",
+   "modified": "2026-12-15T11:28:11+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26069",
+   "name": "öffentliche/nicht öffentliche Sitzung des Beirats bei der Unteren Naturschutzbehörde",
+   "start": "2027-09-02T15:00:00+02:00",
+   "end": "2027-09-02T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/285"
+   ],
+   "created": "2026-12-15T11:28:52+01:00",
+   "modified": "2026-12-15T11:28:52+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26070",
+   "name": "öffentliche/nicht öffentliche Sitzung des Beirats bei der Unteren Naturschutzbehörde",
+   "start": "2027-10-28T15:00:00+02:00",
+   "end": "2027-10-28T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/285"
+   ],
+   "created": "2026-12-15T11:29:38+01:00",
+   "modified": "2026-12-15T11:29:38+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26071",
+   "name": "öffentliche/nicht öffentliche Sitzung des Beirats bei der Unteren Naturschutzbehörde",
+   "start": "2027-11-25T15:00:00+01:00",
+   "end": "2027-11-25T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/285"
+   ],
+   "created": "2026-12-15T11:34:47+01:00",
+   "modified": "2026-12-15T11:34:47+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26098",
+   "name": "öffentliche/nicht öffentliche Sitzung des Betriebsausschusses Gebäudemanagement",
+   "start": "2028-02-03T16:00:00+01:00",
+   "end": "2028-02-03T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/280"
+   ],
+   "created": "2026-12-21T07:35:31+01:00",
+   "modified": "2026-12-21T07:35:48+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26099",
+   "name": "öffentliche/nicht öffentliche Sitzung des Betriebsausschusses Gebäudemanagement",
+   "start": "2028-04-27T16:00:00+02:00",
+   "end": "2028-04-27T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/280"
+   ],
+   "created": "2026-12-21T07:36:32+01:00",
+   "modified": "2026-12-21T07:36:32+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26100",
+   "name": "öffentliche/nicht öffentliche Sitzung des Betriebsausschusses Gebäudemanagement",
+   "start": "2028-06-15T16:00:00+02:00",
+   "end": "2028-06-15T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/280"
+   ],
+   "created": "2026-12-21T07:38:02+01:00",
+   "modified": "2026-12-21T07:38:02+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26101",
+   "name": "öffentliche/nicht öffentliche Sitzung des Betriebsausschusses Gebäudemanagement",
+   "start": "2028-09-07T16:00:00+02:00",
+   "end": "2028-09-07T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/280"
+   ],
+   "created": "2026-12-21T07:39:44+01:00",
+   "modified": "2026-12-21T07:39:44+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26102",
+   "name": "öffentliche/nicht öffentliche Sitzung des Betriebsausschusses Gebäudemanagement",
+   "start": "2028-10-19T16:00:00+02:00",
+   "end": "2028-10-19T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/280"
+   ],
+   "created": "2026-12-21T07:40:10+01:00",
+   "modified": "2026-12-21T07:40:10+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26103",
+   "name": "öffentliche/nicht öffentliche Sitzung des Betriebsausschusses Gebäudemanagement",
+   "start": "2028-11-30T16:00:00+01:00",
+   "end": "2028-11-30T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/280"
+   ],
+   "created": "2026-12-21T07:40:35+01:00",
+   "modified": "2026-12-21T07:40:35+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26104",
+   "name": "öffentliche Sitzung des Ausschusses für Schule und Bildung",
+   "start": "2028-02-09T16:00:00+01:00",
+   "end": "2028-02-09T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+   ],
+   "created": "2026-12-21T07:43:26+01:00",
+   "modified": "2026-12-21T07:50:36+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26105",
+   "name": "öffentliche Sitzung des Ausschusses für Schule und Bildung",
+   "start": "2028-05-03T16:00:00+02:00",
+   "end": "2028-05-03T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+   ],
+   "created": "2026-12-21T07:44:54+01:00",
+   "modified": "2026-12-21T07:44:54+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26106",
+   "name": "öffentliche Sitzung des Ausschusses für Schule und Bildung",
+   "start": "2028-06-21T16:00:00+02:00",
+   "end": "2028-06-21T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+   ],
+   "created": "2026-12-21T07:46:09+01:00",
+   "modified": "2026-12-21T07:46:09+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26107",
+   "name": "öffentliche Sitzung des Ausschusses für Schule und Bildung",
+   "start": "2028-09-13T16:00:00+02:00",
+   "end": "2028-09-13T00:00:00+02:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+   ],
+   "created": "2026-12-21T07:46:45+01:00",
+   "modified": "2026-12-21T07:46:45+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26108",
+   "name": "öffentliche Sitzung des Ausschusses für Schule und Bildung",
+   "start": "2028-11-08T16:00:00+01:00",
+   "end": "2028-11-08T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+   ],
+   "created": "2026-12-21T07:47:09+01:00",
+   "modified": "2026-12-21T07:47:09+01:00",
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26109",
+   "name": "",
+   "start": "",
+   "end": "",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/0"
+   ],
+   "created": "2026-12-21T07:54:52+01:00",
+   "modified": "2026-12-21T07:54:52+01:00",
+   "deleted": true,
+   "agendaItem": []
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/26110",
+   "name": "öffentliche Sitzung des Ausschusses für Schule und Bildung",
+   "start": "2028-12-06T16:00:00+01:00",
+   "end": "2028-12-06T00:00:00+01:00",
+   "organization": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+   ],
+   "created": "2026-12-21T07:51:29+01:00",
+   "modified": "2026-12-21T07:51:29+01:00",
+   "agendaItem": []
+  }
+ ]
 }
