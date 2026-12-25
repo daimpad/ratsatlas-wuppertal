@@ -11,9 +11,11 @@ Anfrage oder umgeht die Prüfung.
    Einwohnerschaft, der Bauaufsicht und dem Umweltschutz (wie maske.py). Eine gespeicherte Prüfseite („Just a
    moment…“), anderes HTML, unlesbares JSON oder Objekte einer anderen Quelle brechen ab, bevor etwas geschrieben wird.
    Ein weiterer Durchgang ergänzt die Datei; in den Rohordner gehören nur die Dateien eines Durchgangs, sonst täuscht
-   eine alte Seite 2 über eine fehlende hinweg.
+   eine alte Seite 2 über eine fehlende hinweg. Fehlende Beratungen unveränderter Vorlagen stehen nur in der Liste ohne
+   `modified_since`; mit RATSATLAS_NACHTRAG_SEIT bleiben davon nur Vorlagen mit einer Beratung in einer Sitzung des
+   Nachtrags.
 3. `python3 -m pipeline nachtrag` (GitHub Actions, nach dem Sichern des Abrufstands) führt config.NACHTRAG mit dem
-   Bestand zusammen. Vorhandenes wird nur durch eine neuere Fassung ersetzt (`modified`), der Schritt ist daher beliebig
+   Bestand zusammen. Vorhandenes wird nur durch eine neuere Fassung ersetzt (`modified`, bei Gleichstand neue Beratungen), der Schritt ist daher beliebig
    wiederholbar, und ein später gelungener Abruf wird nicht überschrieben. Zeitraum und Beratungen wie beim Abruf
    (sessionnet). Der Abrufzustand bleibt unverändert: Der nächste gelungene Abruf holt alles seit dem letzten eigenen
    Abruf erneut. In STAND.json zählt `abruf_ok` weiter als letzter vollständiger Abruf; `papers` trägt den Zeitpunkt, zu
@@ -95,12 +97,21 @@ def _geaendert(objekt):
     return max([eigen, *(t for t in tops if t)]) if eigen else None
 
 
+def _termine(objekt):
+    return {(c.get("id"), c.get("meeting"), c.get("agendaItem")) for c in objekt.get("consultation") or []
+            if isinstance(c, dict)}
+
+
 def _neuer(neu, alt):
-    """Ersetzt `neu` die vorhandene Fassung? Bei unlesbarem Zeitpunkt nur, wenn es noch keine Fassung gibt."""
+    """Ersetzt `neu` die vorhandene Fassung? Bei unlesbarem Zeitpunkt nur, wenn es noch keine Fassung gibt. Bei gleichem
+    Zeitpunkt entscheidet die Beratungsfolge: Die Quelle ergänzt Beratungen, ohne `modified` der Vorlage zu ändern
+    (gemessen 25.12.2026)."""
     if alt is None:
         return True
     a, n = _geaendert(alt), _geaendert(neu)
-    return a is not None and n is not None and n > a
+    if a is None or n is None:
+        return False
+    return n > a or (n == a and bool(_termine(neu) - _termine(alt)))
 
 
 def _auswahl(objekte, bestand):
@@ -134,6 +145,24 @@ def startadresse(seit=None):
 def adressen():
     a = startadresse()
     print("Im Browser öffnen, „Kopieren“ und als Datei speichern:\n  " + a + "\n  " + a.replace("/papers?", "/meetings?"))
+
+
+def _seit():
+    return sessionnet._zeit(config.NACHTRAG_SEIT) if config.NACHTRAG_SEIT else None
+
+
+def _aelter(objekt, seit):
+    """Zuletzt vor `seit` geändert? Nur eine Listenseite ohne `modified_since` enthält solche Objekte."""
+    t = _geaendert(objekt)
+    return bool(seit and t and t < seit)
+
+
+def _gebraucht(papers, vorhanden, meetings):
+    """Vorlagen für den Nachtrag. Aus einer Liste ohne `modified_since` (fehlende Beratungen, _neuer) nur die mit einer
+    Beratung in einer Sitzung des Nachtrags: so wenig Ratsdaten im Repository wie nötig."""
+    seit, sitzungen = _seit(), {m["id"] for m in meetings}
+    return [p for p in papers if not _aelter(p, seit) or p["id"] in vorhanden
+            or any(c.get("meeting") in sitzungen for c in p["consultation"])]
 
 
 def _fehlende_seiten(seiten):
@@ -192,6 +221,8 @@ def _roh_lesen():
         if name:
             gelesen[name] += objekte
         if name and seite:   # Listenseite, kein einzelnes Objekt
+            if any(_aelter(o, _seit()) for o in objekte):   # Liste ohne Filter: nur die gewünschten Seiten, kein Ende
+                folge = None
             seiten.append((name, seite, folge))
     zeit = datetime.fromtimestamp(min(p.stat().st_mtime for p in dateien), timezone.utc)
     return gelesen, seiten, zeit.isoformat(timespec="seconds")
@@ -212,9 +243,12 @@ def kuerzen():
     ergebnis = {"abgerufen": max(zeit, alt.get("abgerufen") or ""),
                 "quelle": f"Ratsinformationssystem der Stadt {config.STADT_NAME} (OParl-API), im Browser geöffnet; Felder "
                           "gekürzt, Hausnummern in Titeln aus der Einwohnerschaft ausgelassen",
-                "lizenz": "Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend"}
-    for name in LISTEN:
+                "lizenz": "Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend",
+                "papers": [], "meetings": []}
+    for name in ("meetings", "papers"):   # Sitzungen zuerst: Sie bestimmen die gebrauchten Vorlagen
         stand = {o["id"]: o for o in alt.get(name) or []}
+        if name == "papers":
+            neu[name] = _gebraucht(neu[name], stand, ergebnis["meetings"])
         stand.update({o["id"]: o for o in _auswahl(neu[name], stand)})
         ergebnis[name] = [stand[k] for k in sorted(stand)]
     config.NACHTRAG.parent.mkdir(parents=True, exist_ok=True)

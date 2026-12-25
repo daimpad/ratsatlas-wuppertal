@@ -247,3 +247,28 @@ def test_termin_aus_der_tagesordnung(lage):
         assert (zeilen[0]["agendaItem"]["result"], zeilen[2]["agendaItem"]["result"]) == ("Ergebnis 70", "Ergebnis 71")
     from pipeline import aenderungen
     assert aenderungen._beratungen(jsonl(config.PAPERS)[f"{B}/papers/vo/1"]) == aenderungen._beratungen(v)
+
+
+def test_liste_ohne_filter_bringt_fehlende_beratungen(lage, monkeypatch):
+    """`modified` unverändert, aber neue Beratung: aus der Liste ohne `modified_since`, nur gebrauchte Vorlagen."""
+    monkeypatch.setattr(config, "NACHTRAG_SEIT", "2026-12-08T22:00:00+00:00")
+    datei("m.json", {**seite([sitzung(9, "2026-12-14T10:00:00+01:00", "ungeändert beschlossen")]),
+                     "links": {"self": f"{B}/meetings?page=1"}})
+    neu = vorlage(1)
+    neu["consultation"].append({"id": f"{B}/consultations/99", "meeting": f"{B}/meetings/9", "role": "Entscheidung",
+                                "agendaItem": f"{B}/agendaitems/9"})
+    datei("p1.json", seite([vorlage(5, "2026-12-20T10:00:00+01:00"), neu], 1, 2))
+    datei("p2.json", seite([vorlage(2), vorlage(3)], 2, 3))   # keine Beratung in einer Sitzung des Nachtrags
+    for _ in range(2):   # wiederholbar; die Folgeseite 3 fehlt nicht, die Liste reicht bis 2003
+        assert nachtrag.kuerzen() == []
+        abgelegt = json.loads(config.NACHTRAG.read_text(encoding="utf-8"))["papers"]
+        assert [p["id"].rpartition("/")[2] for p in abgelegt] == ["1", "5"]
+        nachtrag.einspielen()
+        folge = jsonl(config.PAPERS)[f"{B}/papers/vo/1"]["consultation"]
+        assert [c["id"].rpartition("/")[2] for c in folge] == ["1", "99"]
+    ergebnisse = [json.loads(z).get("agendaItem") or {} for z in config.BERATUNGEN.read_text(encoding="utf-8").splitlines()]
+    assert "ungeändert beschlossen" in [e.get("result") for e in ergebnisse]
+
+
+def test_gleicher_zeitpunkt_ohne_neue_beratung_bleibt():
+    assert not nachtrag._neuer(vorlage(1, name="anders"), vorlage(1))
