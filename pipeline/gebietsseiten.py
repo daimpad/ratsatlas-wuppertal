@@ -86,7 +86,8 @@ def _area_body(kind_label, name, bezirk, key, papers, root):
     rows = "\n".join(
         f'      <tr><td>{_date(p.get("date"))}</td><td><a href="{map_url}#{quote(p["reference"])}">{escape(p["reference"])}</a></td>'
         f'<td>{escape(p["name"])}<br><small>{escape(p["paper_type"])}'
-        + (f' · <a href="{escape(p["web"])}">Original</a>' if p.get("web") else "")
+        + (f' · <a href="{escape(p["web"])}">Original<span class="visually-hidden"> zu {escape(p["reference"])}</span></a>'
+           if p.get("web") else "")
         + f'</small></td><td>{escape(p["stand"])}</td></tr>'
         for p in latest)
     theme_list = ", ".join(f"{escape(dict(topics.THEMES).get(k, k))} ({n})" for k, n in themes.most_common(5))

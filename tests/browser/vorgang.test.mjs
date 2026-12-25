@@ -23,8 +23,14 @@ test("Vorgang auf der Karte → eigene Seite → zurück zur Karte", async () =>
   assert.equal(await link.count(), 1, "Link auf die Seite zu dieser Vorlage");
   assert.equal(await link.getAttribute("href"), "vorgang/1001-2026/");
   assert.equal(await link.textContent(), "Seite zu dieser Vorlage");
+  // Original im Ratsinformationssystem: Adresse aus der Kennung abgeleitet und so gekennzeichnet (pipeline/ris.py)
+  const original = page.locator("#detail .links a", { hasText: "Original im Ratsinformationssystem" });
+  assert.equal(await original.getAttribute("href"), "https://example.org/original?nr=1");
+  assert.match(await page.locator("#detail").textContent(), /Original: Ratsinformationssystem Adresse aus der Kennung der Schnittstelle abgeleitet/);
   await link.click();
   await page.waitForURL((u) => u.pathname.endsWith("/vorgang/1001-2026/"));
+  assert.equal(await page.locator(".pb-aktionen a", { hasText: "Original im Ratsinformationssystem" }).getAttribute("href"), "https://example.org/original?nr=1");
+  assert.match(await page.locator("main, body").first().textContent(), /Adresse ist aus der Kennung der Schnittstelle abgeleitet/);
   assert.equal(await page.locator("h2", { hasText: "Beratungsfolge" }).count(), 1);
   assert.equal(await page.locator("script").count(), 0);
   assert.match(await page.locator("h1").textContent(), /Umgestaltung der Teststraße/);

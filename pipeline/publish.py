@@ -229,7 +229,8 @@ def write_geojson(path, cache, sources):
         "type": "FeatureCollection",
         "meta": {"sources": sources, "note": "Ein Punkt je Vorlage und Ort: Straßenabschnitt, Quartier oder Stadtbezirk "
                  "(keine Hausnummern). In Titeln von Vorlagen aus der Einwohnerschaft und ihren Folgevorlagen ist die "
-                 "Hausnummer ausgeblendet, das Original verlinkt `web`. Ortsbezüge mit location_source 'osm' sind aus "
+                 "Hausnummer ausgeblendet, das Original verlinkt `web` (Adresse aus der "
+                 "Kennung der Schnittstelle abgeleitet, pipeline/ris.py). Ortsbezüge mit location_source 'osm' sind aus "
                  "OpenStreetMap abgeleitet (ODbL 1.0). Felder aus der OParl-API: Nutzung mündlich zugesagt, "
                  "schriftliche Bestätigung und Lizenz ausstehend; Geodaten: " + config.NAMENSNENNUNG + "; Bebauungspläne: "
                  + config.NAMENSNENNUNG_BPLAN + "."},

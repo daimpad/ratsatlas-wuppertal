@@ -2531,7 +2531,7 @@
       ${p.superordinated.length ? `<details class="acc"><summary>Bezieht sich auf (${p.superordinated.length})</summary><ul class="related">${rel(p.superordinated)}</ul></details>` : ""}
       <details class="acc"><summary>Quellen dieser Vorlage</summary><ul>
         <li>Quellobjekt: ${link(p.source_object, esc(p.source_object)) || esc(p.source_object)}</li>
-        <li>Original: ${link(p.web, "Ratsinformationssystem") || "–"}</li>
+        <li>Original: ${link(p.web, "Ratsinformationssystem") || "–"}${p.web && p.web_abgeleitet ? ' <span class="derived">Adresse aus der Kennung der Schnittstelle abgeleitet</span>' : ""}</li>
         ${sources}</ul></details>
       ${LIMITS}
       <p class="back-home"><button type="button" class="link-btn" data-home="aktuell">← Zurück zu „Los geht's“ und „Aktuell in Wuppertal“</button></p>`;
