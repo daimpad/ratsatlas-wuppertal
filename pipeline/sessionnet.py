@@ -1227,9 +1227,53 @@ def beratung_schluessel(consultations):
     return out
 
 
+def _aus_sitzungen_ergaenzen(papers, meetings):
+    """Fehlende Termine aus den Tagesordnungen nachtragen; liefert (Termine, zusätzliche Beratungen). Wuppertal ändert
+    `modified` einer Vorlage nicht, wenn sie nachträglich auf eine Tagesordnung kommt: Der inkrementelle Abruf behält
+    dann die alte Beratungsfolge, während der TOP über `consultation` schon auf die Beratung verweist (gemessen
+    25.12.2026: Rat vom 21.12., 33 von 82 Beratungen auf der Seite). Eine Beratung ohne Sitzung und TOP erhält beide
+    vom TOP (`_aus_sitzung` „termin“). Verweist ein weiterer TOP auf dieselbe Kennung (erneute Beratung,
+    beratung_schluessel), kommt ein Eintrag hinzu („neu“), aber nur, wenn der TOP jünger ist als die Vorlage: Sonst
+    hätte die Quelle die Beratung selbst nennen müssen. Ergänzungen früherer Läufe werden zuerst zurückgenommen."""
+    verweise = {}
+    for m in sorted(meetings, key=lambda m: m.get("start") or ""):
+        for t in m.get("agendaItem") or []:
+            if isinstance(t, dict) and _kennung(t.get("id")) and _kennung(t.get("consultation")):
+                verweise.setdefault(t["consultation"], []).append((t, m["id"]))
+    termine = zusaetzlich = 0
+    for p in papers:
+        folge = [c for c in p.get("consultation") or [] if not (isinstance(c, dict) and c.get("_aus_sitzung") == "neu")]
+        for c in folge:
+            if isinstance(c, dict) and c.pop("_aus_sitzung", None):
+                c.pop("meeting", None)
+                c.pop("agendaItem", None)
+        eintraege = [c for c in folge if isinstance(c, dict)]
+        stand = _zeit(p.get("modified"))
+        for cid in dict.fromkeys(_kennung(c.get("id")) for c in eintraege):
+            gleiche = [c for c in eintraege if c.get("id") == cid]
+            bekannt = {_kennung(c.get(k)) for c in gleiche for k in ("meeting", "agendaItem")}
+            for t, sitzung in verweise.get(cid, []):
+                if sitzung in bekannt or t["id"] in bekannt:
+                    continue
+                offen = next((c for c in gleiche if not c.get("meeting") and not c.get("agendaItem")), None)
+                if offen is not None:
+                    offen.update(meeting=sitzung, agendaItem=t["id"], _aus_sitzung="termin")
+                    termine += 1
+                    continue
+                angelegt = _zeit(t.get("created"))
+                if stand and angelegt and angelegt > stand:
+                    folge.append({**gleiche[0], "meeting": sitzung, "agendaItem": t["id"], "_aus_sitzung": "neu"})
+                    zusaetzlich += 1
+        if p.get("consultation"):
+            p["consultation"] = folge
+    return termine, zusaetzlich
+
+
 def beratungen(papers, meetings):
     """Beratung → Sitzung und TOP im Format, das build.py aus OParl-Lite kennt. Fehlt in der Beratung die
-    Organisation, wird sie aus der Sitzung übernommen und als abgeleitet markiert (`_organization_quelle`)."""
+    Organisation, wird sie aus der Sitzung übernommen und als abgeleitet markiert (`_organization_quelle`). Fehlende
+    Termine: _aus_sitzungen_ergaenzen."""
+    termine, zusaetzlich = _aus_sitzungen_ergaenzen(papers, meetings)
     sitzung = {m["id"]: m for m in meetings}
     top = {}
     for m in meetings:
@@ -1263,7 +1307,8 @@ def beratungen(papers, meetings):
     # Ergänzte Organisationen in papers.jsonl übernehmen, damit build.py sie liest
     _write(config.PAPERS, "".join(json.dumps(p, ensure_ascii=False) + "\n" for p in papers))
     _stamp("consultations_lite")
-    print(f"{len(zeilen)} Beratungen mit Sitzung oder TOP, {ohne_sitzung} ohne, {ergaenzt} Gremien aus der Sitzung")
+    print(f"{len(zeilen)} Beratungen mit Sitzung oder TOP, {ohne_sitzung} ohne, {ergaenzt} Gremien aus der Sitzung; aus "
+          f"Tagesordnungen ergänzt: {termine} Termine, {zusaetzlich} erneute Beratungen")
 
 
 def _einstellungen_pruefen():

@@ -35,7 +35,7 @@ FELDER = {"papers": ("id", "reference", "name", "paperType", "date", "created", 
                        "modified", "deleted")}
 BERATUNG = ("id", "meeting", "agendaItem", "organization", "role", "authoritative")
 DATEI = ("id", "accessUrl", "downloadUrl", "mimeType", "date", "modified", "deleted")
-TOP = ("id", "number", "result", "public", "modified")
+TOP = ("id", "number", "result", "public", "consultation", "created", "modified")
 AEMTER = config.ROOT / "explore" / "ergebnisse" / "aemter.tsv"
 PRUEFSEITE = ("just a moment", "challenges.cloudflare.com", "cf-chl")
 

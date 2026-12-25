@@ -133,6 +133,9 @@ def verifizieren(n=STICHPROBE, seed=None):
         pruef = [(eigen, p[eigen], src.get(fremd)) for eigen, fremd in FELDER]
         pruef.append(("under_direction_of", p["under_direction_of"], (src.get("underDirectionOf") or [None])[0]))
         n_ber = db.execute("SELECT COUNT(*) FROM consultation WHERE paper_id = ?", (pid,)).fetchone()[0]
+        # ohne die aus Tagesordnungen ergänzten: Sie fehlen in der Vorlage (sessionnet._aus_sitzungen_ergaenzen)
+        n_ber -= sum(1 for c in (roh.get(pid) or {}).get("consultation") or []
+                     if isinstance(c, dict) and c.get("_aus_sitzung") == "neu")
         pruef.append(("beratungen", n_ber, len(src.get("consultation") or [])))
         pruef.append(("anlagen", _anlagen(roh.get(pid)), _anlagen(src)))
         alle = True

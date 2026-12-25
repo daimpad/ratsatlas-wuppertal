@@ -113,9 +113,11 @@ def _dateien(p, feld):
 def _beratungen(p):
     out = []
     for c in p.get("consultation") or []:
-        if not isinstance(c, dict):
+        if not isinstance(c, dict) or c.get("_aus_sitzung") == "neu":
             continue
         e = {k: c.get(k) for k in BERATUNG}
+        if c.get("_aus_sitzung"):   # Termin aus der Tagesordnung, nicht aus der Vorlage (sessionnet)
+            e["meeting"] = e["agendaItem"] = None
         # Schlüssel immer gesetzt: ergänzt (aus der Sitzung) und fehlend sind gleich
         e["organization"] = None if c.get("_organization_quelle") == "sitzung" else c.get("organization")
         out.append(e)
