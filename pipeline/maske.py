@@ -25,7 +25,12 @@ Wuppertal (Phase 3 vorab, Freigabe 16.11.2026, CLAUDE.md 9): AMT_PRIVAT nennt di
 und Forsten; Entscheidung des Auftraggebers 16.11.2026, z. B. Baumfällungen auf Privatgrundstücken), 105 (Baurecht bzw.
 Bauen und Wohnen, mit der Bauaufsicht) und 106 (Umweltschutz) aus der Ämterliste (explore/ergebnisse/aemter.tsv, Stufe 4).
 **Annahme:** Dass Bauanträge und Fällgenehmigungen dort federführend liegen, ist aus den Namen geschlossen, nicht belegt. Die Regel ist bewusst eher zu weit: Bei
-diesen Vorlagen wird nur die Hausnummer im Titel ausgeblendet, Straße und Quartier bleiben."""
+diesen Vorlagen wird nur die Hausnummer im Titel ausgeblendet, Straße und Quartier bleiben.
+
+Namen von Privatpersonen (Entscheidung des Auftraggebers 25.12.2026, CLAUDE.md 9): In den Titeln der Vorlagen aus
+OHNE_NAME wird „Herrn …“ bzw. „Frau …“ durch NAME_AUS ersetzt (ohne_name). Bewusst eine Liste einzelner Vorlagen, keine
+allgemeine Regel: Sonst nennen Titel fast nur Personen in Amt oder Mandat. Die Datenbank erhält den Titel schon ohne
+Namen (build), deshalb gilt die Regel auch für Stichproben und Protokolle; der Name steht nicht im Code."""
 import json
 import re
 from collections import defaultdict
@@ -38,6 +43,10 @@ EINWOHNER = {"Bürgerantrag § 24 GO - Öffentlich", "Anregungen und Beschwerden
 EINWOHNER_TITEL = re.compile(r"bürgerantrag|einwohner|anregung|beschwerde", re.I)
 
 OHNE_NR = "[Hausnummer ausgelassen]"
+NAME_AUS = "[Name ausgelassen]"
+# Vorlagen, deren Titel eine Privatperson nennt; gilt auch für Zusätze derselben Nummer („…/1-Neuf.“)
+OHNE_NAME = frozenset({"VO/1456/26"})
+PERSON = re.compile(r"\b(?:Herrn?|Frau)(?:(?:\s+(?:von|van|vom|de|der|den))*\s+[A-ZÄÖÜ][\w.’'-]*)+")
 # Bauaufsicht, Umwelt und Grünflächen sowie Umweltschutz (Wuppertal, Ressorts 103, 105 und 106; siehe oben): Titel nennen oft private
 # Baugrundstücke mit Hausnummer. Namen laut Quelle z. B. „Ressort 105 - Baurecht, Grundstücke und Wohnen“.
 AMT_PRIVAT = re.compile(r"^(?:Ressort\s+)?10[356](?!\d)")
@@ -56,6 +65,15 @@ WORT = re.compile(rf"\b(?:hausnummern?|hausnr\.?|haus-nr\.?|haus\s+nr\.?)\s*(\))
 def _muster(strassen):
     names = sorted({s for s in strassen if s}, key=len, reverse=True)
     return re.compile(rf"((?:{'|'.join([*map(re.escape, names), SUFFIX])})\s+)(?:nr\.?\s*)?{NR}", re.I)
+
+
+def _ohne_name(ref):
+    return "/".join((ref or "").split("/")[:3]) in OHNE_NAME
+
+
+def ohne_name(titel, ref):
+    """Titel ohne den Namen einer Privatperson, wenn die Vorlage in OHNE_NAME steht."""
+    return PERSON.sub(NAME_AUS, titel) if titel and _ohne_name(ref) else titel
 
 
 def einwohner(papers, auch=None):
@@ -88,7 +106,8 @@ def privat(p):
 
 
 class Maske:
-    """maske(titel, drucksache) → Titel ohne Hausnummer, wenn die Drucksache zur Einwohnerschaft gehört."""
+    """maske(titel, drucksache) → Titel ohne Hausnummer, wenn die Drucksache zur Einwohnerschaft gehört, und ohne den
+    Namen nach OHNE_NAME."""
 
     def __init__(self, refs, strassen=None):
         self.refs = set(refs)
@@ -101,12 +120,15 @@ class Maske:
         return bool(titel) and ref in self.refs and any(c.isdigit() for c in titel)
 
     def __call__(self, titel, ref):
+        titel = ohne_name(titel, ref)
         if not self._betroffen(titel, ref):
             return titel
         return WORT.sub(lambda m: OHNE_NR + (m.group(1) or ""), self.rx.sub(lambda m: m.group(1) + OHNE_NR, titel))
 
     def offen(self, titel, ref):
-        """Bleibt nach dem Ausblenden eine Hausnummer stehen? (Prüfung in check.py)"""
+        """Bleibt nach dem Ausblenden eine Hausnummer oder ein Name stehen? (Prüfung in check.py)"""
+        if ohne_name(titel, ref) != titel:
+            return True
         return self._betroffen(titel, ref) and bool(self.rx.search(titel) or WORT.search(titel))
 
 

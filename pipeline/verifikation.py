@@ -131,6 +131,8 @@ def verifizieren(n=STICHPROBE, seed=None):
         alt, neu = _zeit((roh.get(pid) or {}).get("modified")), _zeit(src.get("modified"))
         geaendert = bool(alt and neu and neu > alt)
         pruef = [(eigen, p[eigen], src.get(fremd)) for eigen, fremd in FELDER]
+        # die Datenbank enthält den Titel ohne den Namen einer Privatperson (maske.OHNE_NAME)
+        pruef = [(f, a, maske.ohne_name(b, ref) if f == "name" else b) for f, a, b in pruef]
         pruef.append(("under_direction_of", p["under_direction_of"], (src.get("underDirectionOf") or [None])[0]))
         n_ber = db.execute("SELECT COUNT(*) FROM consultation WHERE paper_id = ?", (pid,)).fetchone()[0]
         # ohne die aus Tagesordnungen ergänzten: Sie fehlen in der Vorlage (sessionnet._aus_sitzungen_ergaenzen)
