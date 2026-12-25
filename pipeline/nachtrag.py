@@ -35,7 +35,7 @@ FELDER = {"papers": ("id", "reference", "name", "paperType", "date", "created", 
                        "modified", "deleted")}
 BERATUNG = ("id", "meeting", "agendaItem", "organization", "role", "authoritative")
 DATEI = ("id", "accessUrl", "downloadUrl", "mimeType", "date", "modified", "deleted")
-TOP = ("id", "number", "result", "public")
+TOP = ("id", "number", "result", "public", "modified")
 AEMTER = config.ROOT / "explore" / "ergebnisse" / "aemter.tsv"
 PRUEFSEITE = ("just a moment", "challenges.cloudflare.com", "cf-chl")
 
@@ -87,11 +87,19 @@ def _lesen(pfad):
     return (namen.pop() if namen else None), objekte, seite, folge
 
 
+def _geaendert(objekt):
+    """Jüngste Änderung eines Objekts, bei Sitzungen samt Tagesordnungspunkten: Die Quelle trägt Ergebnisse nach, ohne
+    `modified` der Sitzung zu ändern (Rat vom 21.12.2026: Sitzung 14.12., Ergebnisse 22.12.). None, wenn unlesbar."""
+    eigen = sessionnet._zeit(objekt.get("modified"))
+    tops = [sessionnet._zeit(t.get("modified")) for t in objekt.get("agendaItem") or [] if isinstance(t, dict)]
+    return max([eigen, *(t for t in tops if t)]) if eigen else None
+
+
 def _neuer(neu, alt):
     """Ersetzt `neu` die vorhandene Fassung? Bei unlesbarem Zeitpunkt nur, wenn es noch keine Fassung gibt."""
     if alt is None:
         return True
-    a, n = sessionnet._zeit(alt.get("modified")), sessionnet._zeit(neu.get("modified"))
+    a, n = _geaendert(alt), _geaendert(neu)
     return a is not None and n is not None and n > a
 
 
@@ -129,16 +137,17 @@ def adressen():
 
 
 def _fehlende_seiten(seiten):
-    """Folgeseiten der Vorlagenliste, die nicht unter den Dateien sind; `seiten`: (Seitenzahl, Folgeadresse). Den
+    """Folgeseiten der Listen, die nicht unter den Dateien sind; `seiten`: (Liste, Seitenzahl, Folgeadresse). Den
     Filter `modified_since` gibt die Quelle in Folgeadressen womöglich nicht oder unkodiert weiter (sessionnet.
     _filter_in_folgeadresse), er wird deshalb aus der Startadresse ergänzt."""
-    da = {n for n, _ in seiten}
-    fehlt = sorted((f for _, f in seiten if f and _seite(f) not in da), key=_seite)
+    da = {(name, n) for name, n, _ in seiten}
+    fehlt = sorted(((name, _seite(f), f) for name, _, f in seiten if f and (name, _seite(f)) not in da),
+                   key=lambda x: (x[0] != "papers", x[1]))
     try:
         gesetzt = startadresse().partition("?")[2]
     except SystemExit:
-        return [_https(f) for f in fehlt]
-    return [f"{config.OPARL_BODY}/papers?{gesetzt}&page={_seite(f)}" for f in fehlt]
+        return [_https(f) for _, _, f in fehlt]
+    return [f"{config.OPARL_BODY}/{name}?{gesetzt}&page={n}" for name, n, _ in fehlt]
 
 
 def _verweis(wert):
@@ -173,7 +182,7 @@ def _maskiert(papers):
 
 
 def _roh_lesen():
-    """Alle Rohdateien geprüft: ({Liste: Objekte}, Seiten der Vorlagenliste, Zeitpunkt der ältesten Datei)."""
+    """Alle Rohdateien geprüft: ({Liste: Objekte}, Listenseiten, Zeitpunkt der ältesten Datei)."""
     dateien = sorted(config.NACHTRAG_ROH.glob("*.json")) if config.NACHTRAG_ROH.is_dir() else []
     if not dateien:
         raise SystemExit(f"Keine Dateien in {config.NACHTRAG_ROH}")
@@ -182,8 +191,8 @@ def _roh_lesen():
         name, objekte, seite, folge = _lesen(pfad)
         if name:
             gelesen[name] += objekte
-        if name == "papers" and seite:   # Listenseite, keine einzelne Vorlage
-            seiten.append((seite, folge))
+        if name and seite:   # Listenseite, kein einzelnes Objekt
+            seiten.append((name, seite, folge))
     zeit = datetime.fromtimestamp(min(p.stat().st_mtime for p in dateien), timezone.utc)
     return gelesen, seiten, zeit.isoformat(timespec="seconds")
 

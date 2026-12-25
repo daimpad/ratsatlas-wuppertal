@@ -200,3 +200,22 @@ def test_stellt_keine_anfrage(lage, monkeypatch):
     monkeypatch.setattr("urllib.request.urlopen", verboten)
     datei("a.json", seite([vorlage(3, sitzung=7)], folge=2))
     lauf()
+
+
+def test_ergebnis_ohne_neues_modified_der_sitzung(lage):
+    """Die Quelle trägt Ergebnisse nach, ohne `modified` der Sitzung zu ändern."""
+    m = sitzung(1, ergebnis="ungeändert beschlossen")
+    m["agendaItem"][0]["modified"] = "2026-12-22T09:00:00+01:00"
+    datei("m.json", seite([m]))
+    assert lauf()["sitzungen"] == 1
+    assert nachtrag.einspielen()["sitzungen"] == 0
+    assert "ungeändert beschlossen" in config.BERATUNGEN.read_text(encoding="utf-8")
+
+
+def test_fehlende_folgeseite_der_sitzungen(lage):
+    s = seite([sitzung(1)], folge=2)
+    s["links"] = {k: v.replace("/papers", "/meetings") for k, v in s["links"].items()}
+    datei("m.json", s)
+    datei("p.json", seite([vorlage(1)], nummer=2))   # Seite 2 der anderen Liste zählt nicht
+    adresse, = nachtrag.kuerzen()
+    assert adresse.startswith(f"{BODY}/meetings?") and adresse.endswith("&page=2")
