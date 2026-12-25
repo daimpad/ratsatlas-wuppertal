@@ -11,7 +11,7 @@ from .geo import Ortsteile
 from .ortsnamen import plan_nummern
 from .ortsverzeichnis import Wuppertal
 from .plans import Plans, plan_locations
-from . import volltext
+from . import maske, volltext
 from .objekte import Objekte
 from . import referenz
 from .sessionnet import beratung_schluessel
@@ -97,6 +97,8 @@ def build():
     # dieselbe Vorlage kann beim seitenweisen Abruf zweimal vorkommen (neue Vorlagen verschieben die Seiten);
     # doppelt eingetragene Einreichende und Zuständigkeiten vermeiden (Code-Prüfung 23.10.2026)
     papers = list({p["id"]: p for p in _read_jsonl(config.PAPERS) if not p.get("deleted")}.values())
+    # Namen von Privatpersonen kommen gar nicht erst in die Datenbank (maske.OHNE_NAME)
+    papers = [{**p, "name": maske.ohne_name(p.get("name"), p.get("reference"))} for p in papers]
     orgs = json.loads(config.ORGANIZATIONS.read_text())
     lite = ({c["uri"]: c for c in _read_jsonl(config.CONSULTATIONS_LITE)}
             if config.CONSULTATIONS_LITE.exists() else {})
@@ -389,7 +391,6 @@ def _punkt_erlaubt(papers, orgs_by_id):
     """Vorlagen-ID → darf eine Hausnummer im Titel auf die Hauskoordinate führen (maske.hausnummer_punkt_erlaubt:
     nicht bei Eingaben aus der Einwohnerschaft und verbundenen Vorlagen, Bauaufsicht und Umweltschutz, Beratung in
     Gremien für Anregungen und Beschwerden bzw. Bürgerbeteiligung)."""
-    from . import maske
     kette = volltext.einwohner_kette(papers)
     name = lambda oid: (orgs_by_id.get(oid) or {}).get("name")
     out = {}

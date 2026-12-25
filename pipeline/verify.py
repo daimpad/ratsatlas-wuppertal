@@ -34,6 +34,7 @@ def verify(n=50, seed=2026):
         except Exception as exc:
             rows.append([p["reference"], "abruf", "", str(exc), "fehler"])
             continue
+        src["name"] = maske.ohne_name(src.get("name"), p["reference"])   # wie in der Datenbank (maske.OHNE_NAME)
         checks = [(f, p[f], src.get(o)) for f, o in FIELDS.items()]
         checks.append(("under_direction_of", p["under_direction_of"], (src.get("underDirectionOf") or [None])[0]))
         n_cons = db.execute("SELECT COUNT(*) FROM consultation WHERE paper_id = ?", (pid,)).fetchone()[0]
