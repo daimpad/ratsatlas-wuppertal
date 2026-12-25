@@ -26,7 +26,7 @@ def test_zeile_kopf_titel_links_mehr():
     assert ">Karte</a>" not in z
     assert '<span class="vl-stand st-ber">in Beratung</span>' in z
     assert '<p class="vl-titel">Testtitel &lt;Radweg&gt;</p>' in z
-    assert '<a href="https://example.org/vo">Original</a><details class="vl-mehr"><summary>Mehr</summary>' in z
+    assert '<a href="https://example.org/vo">Original<span class="visually-hidden"> zu VO/0123/26</span></a><details class="vl-mehr"><summary>Mehr</summary>' in z
     assert "<p>Rat 25.11.2026: vertagt</p>" in z and "<p>Grund: Wort im Titel „Radweg“</p>" in z
 
 

@@ -292,6 +292,9 @@ def erzeugen(ziel, adresse=ADRESSE, haushalt=False, themen=False):
             if themen:
                 setze(config, "ZUSATZTHEMEN", {**config.ZUSATZTHEMEN, "themenseiten": True})
                 setze(topics, "WUPPERTAL", True)
+            # Kennungen des Testservers („…/papers/1“) statt der Wuppertaler; die Links werden nie geöffnet (pipeline/ris.py)
+            setze(config, "RIS_KENNUNG", r".*/papers/(\d+)")
+            setze(config, "RIS_VORLAGE", "https://example.org/original?nr={}")
             sessionnet.fetch_all()
             aenderungen.protokollieren()
             daten.nachreichen()

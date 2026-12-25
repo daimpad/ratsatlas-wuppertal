@@ -13,7 +13,7 @@ from .ortsverzeichnis import Wuppertal
 from .plans import Plans, plan_locations
 from . import maske, volltext
 from .objekte import Objekte
-from . import referenz
+from . import referenz, ris
 from .sessionnet import beratung_schluessel
 
 SCHEMA = """
@@ -150,7 +150,7 @@ def build():
         mf = p.get("mainFile") or {}
         rows["paper"].append((p["id"], p.get("reference"), p.get("name"), p.get("paperType"),
                               p.get("date"), (p.get("underDirectionOf") or [None])[0],
-                              p.get("web"), mf.get("accessUrl"), mf.get("fileName")))
+                              p.get("web") or ris.vorlage(p["id"]), mf.get("accessUrl"), mf.get("fileName")))
         for child in p.get("subordinatedPaper") or []:
             rows["rel"].append((p["id"], child))
         for parent in p.get("superordinatedPaper") or []:

@@ -460,7 +460,8 @@ def _row(root, r):
         verlauf.append(f'{escape(lb["gremium"] or "")} {_date(lb["date"])}: {escape(lb["result"])}')
     if nb:
         verlauf.append(f'als Nächstes: {escape(nb["gremium"] or "")} am {_date(nb["date"])}')
-    links = f'<a href="{escape(r["web"])}">Original</a>' if r.get("web") else ""
+    links = (f'<a href="{escape(r["web"])}">Original<span class="visually-hidden"> zu {escape(r["reference"])}</span></a>'
+             if r.get("web") else "")
     mehr = "".join(f"<p>{v}</p>" for v in verlauf) + f'<p>Grund: {escape(r["grund"])}</p>'
     stand = escape(r["stand"] or "")
     return (f'      <li class="vl"><p class="vl-kopf"><span>{_date(r["date"])}</span>'

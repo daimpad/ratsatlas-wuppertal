@@ -30,6 +30,7 @@ def test_alles_gleich_eine_anfrage_je_vorlage(oparl):
     assert json.loads((config.EXPORT / verifikation.JSON).read_text())["seed"] == 1
     pruef = _tsv(verifikation.PRUEF_TSV)
     assert len(pruef) == 5 and pruef[0]["nr"] == "1" and all(z["beratungsfolge"] for z in pruef)
+    assert "original" in pruef[0]   # Adresse im Ratsinformationssystem (pipeline/ris.py)
 
 
 def test_abweichung_und_aenderung_seit_dem_abruf(oparl):

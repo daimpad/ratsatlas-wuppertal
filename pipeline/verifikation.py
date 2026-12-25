@@ -24,8 +24,8 @@ Ergebnisse in config.EXPORT (kommen ins Datenpaket):
   ausgeblendeter Hausnummer wie in allen Exporten (maske).
 - verifikation_oparl.json: Zeitpunkt, Startwert, Zahl der Vorlagen, übereinstimmend, abweichend, geändert, Fehler, Ende.
 - verifikation_pruefliste.tsv: die ersten PRUEFLISTE Vorlagen der Stichprobe mit Nummer, Titel, Datum, Beratungsfolge
-  (Gremium, Sitzungstag) und Link zur ersten Anlage, zum Abgleich von Hand mit https://ris.wuppertal.de/ (Suche nach
-  der Drucksachennummer; die Vorlagen der Schnittstelle tragen keinen Link `web`). Kein Abruf von ris.wuppertal.de.
+  (Gremium, Sitzungstag) und Link zur ersten Anlage, zum Abgleich von Hand mit dem Ratsinformationssystem
+  (Spalte `original`, Adresse aus der Kennung abgeleitet, pipeline/ris.py; die Schnittstelle liefert kein `web`). Kein Abruf von ris.wuppertal.de.
 
 Abweichung für den gemeinsamen Kern: Köln hat keine Stichprobe gegen die Quelle; Bonn (pipeline/verify.py) prüft mit
 Pilot-Ortsteil und Ortsangaben der Stufe A, die es in Wuppertal nicht gibt."""
@@ -34,7 +34,7 @@ import random
 import sqlite3
 from datetime import datetime
 
-from . import abruf, config, maske, sessionnet
+from . import abruf, config, maske, ris, sessionnet
 from .export import _write_tsv
 
 STICHPROBE = 50
@@ -176,6 +176,6 @@ def _pruefliste(db, ids, roh, m):
         anlagen = [a for a in (roh.get(pid) or {}).get("auxiliaryFile") or [] if isinstance(a, dict)]
         link = (anlagen[0].get("accessUrl") or anlagen[0].get("downloadUrl") or "") if anlagen else ""
         zeilen.append([nr, p["reference"], m(p["name"], p["reference"]), p["date"] or "", folge,
-                       _https(link), "", ""])
-    _write_tsv(config.EXPORT / PRUEF_TSV, ["nr", "drucksache", "titel", "datum", "beratungsfolge", "erste_anlage",
+                       _https(link), ris.vorlage(pid) or "", "", ""])
+    _write_tsv(config.EXPORT / PRUEF_TSV, ["nr", "drucksache", "titel", "datum", "beratungsfolge", "erste_anlage", "original",
                                            "urteil (richtig/falsch/unklar)", "anmerkung"], zeilen)

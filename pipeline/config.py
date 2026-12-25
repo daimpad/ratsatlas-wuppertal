@@ -66,6 +66,9 @@ BPLAN_NUMMER = r"\d{2,4}(?-i:\s?[A-Z]\d?)?(?:/\d{1,2}(?-i:\s?[A-Z])?)?(?-i:\s(?:
 # OParl-API der Stadt Wuppertal (Somacos SessionNet, CLAUDE.md 3.1); Abruf nur nach Information der Stadt (5.1, 9)
 OPARL_SYSTEM = os.environ.get("RATSATLAS_OPARL_SYSTEM", "https://oparl.wuppertal.de/oparl/system")
 OPARL_BODY = os.environ.get("RATSATLAS_OPARL_BODY", "https://oparl.wuppertal.de/oparl/bodies/0001")
+# Adresse einer Vorlage im Ratsinformationssystem, abgeleitet aus der Kennung (pipeline/ris.py; Entscheidung 25.12.2026)
+RIS_KENNUNG = r"https?://oparl\.wuppertal\.de/oparl/bodies/0001/papers/vo/(\d+)"
+RIS_VORLAGE = "https://ris.wuppertal.de/vo0050.asp?__kvonr={}"
 # Zustand des inkrementellen Abrufs (letzte Änderungszeitpunkte je Liste) und Abrufstatistik je Lauf
 ZUSTAND = RAW / "zustand_abruf.json"
 ABRUFSTATISTIK = EXPORT / "abrufstatistik.tsv"

@@ -15,7 +15,7 @@ import shutil
 import sqlite3
 from datetime import date, datetime, timezone
 
-from . import aenderungen, chat, config, dossier, flaechen, geo, prozessbild, gebietszahlen, glossar, maske, plans, process as proc, prozessarten, publish, referenz, soll, topics
+from . import aenderungen, chat, config, dossier, flaechen, geo, prozessbild, gebietszahlen, glossar, maske, plans, process as proc, prozessarten, publish, referenz, ris, soll, topics
 from .themenseiten import ALLE as THEMENSEITEN
 
 DERIVED_NOTE = (
@@ -99,6 +99,7 @@ def _paper_detail(db, pid):
         "date": p["date"],
         "amt": p["amt"],
         "web": p["web"],
+        "web_abgeleitet": ris.abgeleitet(p["id"], p["web"]),   # Adresse aus der Kennung (pipeline/ris.py)
         "main_file": p["main_file_url"],
         "responsibility": [dict(r) for r in resp],
         "originators": [dict(r) for r in orig],
