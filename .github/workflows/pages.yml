@@ -8,7 +8,8 @@
 # Knopfdruck mit „abruf“, und nur mit der Repository-Variable RATSATLAS_STADT_INFORMIERT = „ja“ (Einstellungen → Secrets
 # and variables → Actions → Variables). Die Stadt hat dem Abruf aus GitHub Actions und der vorzeitigen Veröffentlichung
 # am 17.11.2026 mündlich zugestimmt (schriftlich ausstehend). Abrufpolitik wie im Code (pipeline/abruf.py,
-# pipeline/sessionnet.py): eine Verbindung, Abstand, Zeitfenster, Pausen, inkrementell über modified_since.
+# pipeline/sessionnet.py): eine Verbindung, Abstand, Zeitfenster, Pausen, inkrementell über modified_since
+# (einmal je Woche dazu die ersten zehn Seiten der Vorlagenliste vollständig).
 # Erster Lauf: Der Zwischenspeicher ist leer; ein Wächter hält den Abruf ohne Abrufzustand an, außer mit der Variable
 # RATSATLAS_VOLLABRUF = „ja“ (Vollabruf ab Seite 1, rund 1.300 Anfragen, etwa eine Stunde). Nach der ersten Nacht die
 # Variable löschen, sonst jede Nacht ein Vollabruf.

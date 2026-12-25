@@ -460,6 +460,119 @@ def test_sitzungsliste_nachholen_abgeschaltet(oparl, monkeypatch):
     assert _seiten(oparl, "/meetings") == [None, "2"] and "sitzungsliste_nachgeholt" not in _zustand()
 
 
+# --- Wöchentliches Nachlesen der Vorlagenliste (Freigabe 25.12.2026) ------------------------------------------------
+
+def _papers_abfragen(oparl):
+    """Seiten der Vorlagenliste: (page, mit modified_since)."""
+    return [(q.get("page"), "modified_since" in q) for p, q, _ in oparl.anfragen if p == "/papers"]
+
+
+def _nachlesen_einrichten(oparl, monkeypatch, seiten=2):
+    """Sieben Vorlagen, neueste zuerst (7, 6 | 5, 4 | 3, 2 | 1); nach dem Vollabruf bekommen Vorlage 5 und 1 eine
+    weitere Beratung, ohne dass sich `modified` ändert."""
+    monkeypatch.setattr(config, "VORLAGEN_NACHLESEN_SEITEN", seiten)
+    oparl.form = "koeln"
+    oparl.papers = [oparl.paper(i) for i in range(1, 8)]
+    sessionnet.fetch_all()
+    assert _zustand()["vorlagen_nachgelesen"]["vollabruf"] is True   # der Vollabruf hat alles gelesen
+    for p in oparl.papers:
+        if p["id"].endswith(("/papers/5", "/papers/1")):
+            p["consultation"].append({**p["consultation"][0], "id": p["consultation"][0]["id"] + "0"})
+    oparl.anfragen.clear()
+
+
+def _spaeter(monkeypatch, **dauer):
+    zeit = datetime.now(timezone.utc) + timedelta(**dauer)
+    monkeypatch.setattr(abruf, "uhr", lambda: zeit)
+
+
+def _beratungen_je_vorlage():
+    return {p["id"].rsplit("/", 1)[1]: len(p["consultation"]) for p in _jsonl(config.PAPERS)}
+
+
+def test_vorlagen_woechentlich_nachlesen(oparl, monkeypatch):
+    """Vor Ablauf der Woche nur inkrementell (die Beratung fehlt); danach zusätzlich die ersten Seiten ohne Filter, und
+    die Beratung kommt an. Vorlagen auf späteren Seiten bleiben unverändert im Stand."""
+    _nachlesen_einrichten(oparl, monkeypatch)
+    _spaeter(monkeypatch, days=6)
+    sessionnet.fetch_all()
+    assert _papers_abfragen(oparl) == [(None, True)] and _beratungen_je_vorlage()["5"] == 1
+    # wenige Minuten früher als in der Vorwoche: trotzdem fällig
+    _spaeter(monkeypatch, days=6, hours=23, minutes=50)
+    oparl.anfragen.clear()
+    sessionnet.fetch_all()
+    assert _papers_abfragen(oparl) == [(None, True), (None, False), ("2", False)]
+    n = _beratungen_je_vorlage()
+    assert len(n) == 7 and n["5"] == 2 and n["1"] == 1
+    z = _statistik("papers_nachlesen")[-1]
+    assert (z["seiten"], z["objekte"], z["neu"], z["geaendert"], z["ergebnis"]) == ("2", "4", "0", "1", "ok")
+    assert _zustand()["vorlagen_nachgelesen"]["geaendert"] == 1   # Ergänzungen des Adapters zählen nicht
+    oparl.anfragen.clear()
+    sessionnet.fetch_all()   # in derselben Woche nicht noch einmal
+    assert _papers_abfragen(oparl) == [(None, True)]
+
+
+def test_quellform_ohne_ergaenzungen_des_adapters():
+    quelle = {"id": "p", "consultation": [{"id": "c", "role": "Entscheidung", "organization": None}]}
+    stand = {"id": "p", "consultation": [
+        {"id": "c", "role": "Entscheidung", "meeting": "m", "agendaItem": "t", "_aus_sitzung": "termin",
+         "organization": ["o"], "_organization_quelle": "sitzung"},
+        {"id": "c", "role": "Entscheidung", "meeting": "m2", "agendaItem": "t2", "_aus_sitzung": "neu"}]}
+    assert sessionnet._quellform(quelle) == sessionnet._quellform(stand)
+    quelle["consultation"][0].update(meeting="m", agendaItem="t")   # die Quelle nennt den Termin jetzt selbst
+    assert sessionnet._quellform(quelle) != sessionnet._quellform(stand)
+    assert sessionnet._quellform({"id": "p"}) == {"id": "p"}
+
+
+@pytest.mark.parametrize("wert", [None, "kaputt", {"zeitpunkt": "kaputt"}, {"zeitpunkt": "2099-01-01T00:00:00+00:00"}])
+def test_vorlagen_nachlesen_ohne_lesbaren_zeitpunkt(oparl, monkeypatch, wert):
+    """Zustand aus der Zeit vor dem Nachlesen (ohne Schlüssel), unlesbar oder in der Zukunft: Nachlesen fällig."""
+    _nachlesen_einrichten(oparl, monkeypatch)
+    sessionnet._zustand_setzen("vorlagen_nachgelesen", wert)
+    sessionnet.fetch_all()
+    assert _papers_abfragen(oparl) == [(None, True), (None, False), ("2", False)]
+
+
+def test_vorlagen_nachlesen_verwirft_vorlagen_vor_2020(oparl, monkeypatch):
+    _nachlesen_einrichten(oparl, monkeypatch, seiten=9)
+    oparl.papers.insert(0, _vorlage(oparl, 99, "2019-01-01T10:00:00+01:00", "2019-01-02"))
+    _spaeter(monkeypatch, days=8)
+    sessionnet.fetch_all()
+    n = _beratungen_je_vorlage()
+    assert "99" not in n and n["5"] == n["1"] == 2   # über das Listenende hinaus wird nichts angefragt
+    assert _statistik("papers_nachlesen")[-1]["ende"] == "Listenende"
+
+
+def test_vorlagen_nachlesen_nach_abbruch_wiederholt(oparl, monkeypatch):
+    """Bricht das Nachlesen auf Seite 3 ab, bleiben Seite 1 und 2 im Stand, der Lauf gilt als abgebrochen (keine weitere
+    Anfrage), und die nächste Nacht liest erneut nach."""
+    _nachlesen_einrichten(oparl, monkeypatch, seiten=4)
+    _spaeter(monkeypatch, days=8)
+    monkeypatch.setattr(oparl, "stoerung", lambda pfad, q: 403 if pfad == "/papers" and q.get("page") == "3" else False)
+    sessionnet.fetch_all()
+    assert oparl.anfragen[-1][0] == "/papers" and "abruf_fehler" in _stand()
+    z = _zustand()
+    assert z["sperre_verdacht"]["naechte"] == 1 and "papers_fortsetzung" not in z
+    assert z["vorlagen_nachgelesen"].get("vollabruf") is True
+    n = _beratungen_je_vorlage()
+    assert len(n) == 7 and n["5"] == 2 and n["1"] == 1
+    # unveränderte Vorlagen behalten das Gremium aus der Sitzung, obwohl der Lauf vor den Sitzungen endete
+    p6 = next(p for p in _jsonl(config.PAPERS) if p["id"].endswith("/papers/6"))
+    assert p6["consultation"][0]["_organization_quelle"] == "sitzung" and p6["consultation"][0]["organization"]
+    assert _statistik("papers_nachlesen")[-1]["ergebnis"].startswith("abbruch")
+    monkeypatch.setattr(oparl, "stoerung", lambda pfad, q: False)
+    _spaeter(monkeypatch, days=9)
+    sessionnet.fetch_all()
+    assert _beratungen_je_vorlage()["1"] == 2 and "abruf_fehler" not in _stand()
+
+
+def test_vorlagen_nachlesen_abgeschaltet(oparl, monkeypatch):
+    _nachlesen_einrichten(oparl, monkeypatch, seiten=0)
+    _spaeter(monkeypatch, days=30)
+    sessionnet.fetch_all()
+    assert _papers_abfragen(oparl) == [(None, True)]
+
+
 def test_zeitfilter_vorlagen_ohne_datum_setzen_die_zaehlung_nicht_zurueck():
     """Vorlagen ohne lesbares date und created werden behalten, verlängern den Sicherheitsabstand aber nicht."""
     from datetime import date

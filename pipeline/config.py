@@ -121,6 +121,13 @@ ABRUF_SITZUNGSSEITEN = int(os.environ.get("RATSATLAS_SITZUNGSSEITEN", "2"))
 # `sitzungsliste_nachgeholt` das Nachholen (Schlüssel löschen, um es zu wiederholen). 0 = kein Nachholen
 SITZUNG_NACHHOLEN_SEITEN = int(os.environ.get("RATSATLAS_SITZUNG_NACHHOLEN_SEITEN", "12"))
 SITZUNG_NACHHOLEN_LEER = 2
+# Wöchentliches Nachlesen der Vorlagenliste (Freigabe 25.12.2026): Wuppertal ändert `modified` einer Vorlage nicht, wenn
+# sie nachträglich auf eine Tagesordnung kommt; der inkrementelle Abruf übersieht solche Beratungen. Ist das letzte
+# Nachlesen VORLAGEN_NACHLESEN_TAGE her, liest ein inkrementeller Lauf danach die ersten VORLAGEN_NACHLESEN_SEITEN Seiten
+# der Liste ohne modified_since (neueste nach `created` zuerst, zehn Seiten = 1.000 Vorlagen); Zustand
+# `vorlagen_nachgelesen`. Ältere Vorlagen erfasst erst ein Vollabruf. 0 = kein Nachlesen
+VORLAGEN_NACHLESEN_SEITEN = int(os.environ.get("RATSATLAS_VORLAGEN_NACHLESEN_SEITEN", "10"))
+VORLAGEN_NACHLESEN_TAGE = 7
 # Schon geholte Sitzungen werden erneut einzeln abgerufen, solange ihr `start` in der Zukunft oder höchstens so viele Tage
 # zurück liegt (Ergebnisse der TOPs werden nach der Sitzung eingetragen). Annahme, nicht gemessen
 SITZUNG_NACHLAUF_TAGE = int(os.environ.get("RATSATLAS_SITZUNG_NACHLAUF", "60"))

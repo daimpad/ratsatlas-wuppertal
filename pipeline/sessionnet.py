@@ -15,6 +15,9 @@ Für Wuppertal gelten die Kölner Befunde, auf denen der Adapter beruht, nur als
   Seite 250) bricht mit Art `http` ab, zählt als Nacht mit möglicher Sperre und hinterlässt eine Fortsetzung. Als
   Treffer, der die Zählung des Sicherheitsabstands zurücksetzt, gilt nur eine Vorlage mit lesbarem `date` (sonst
   `created`) ab config.DATEN_AB; Vorlagen ohne beides werden behalten (`im_zeitraum`), verlängern den Abruf aber nicht.
+- Einmal je Woche liest ein inkrementeller Lauf zusätzlich die ersten config.VORLAGEN_NACHLESEN_SEITEN Seiten der
+  Vorlagenliste ohne `modified_since` (`_vorlagen_nachlesen`, Freigabe 25.12.2026): Wuppertal ändert `modified` einer
+  Vorlage nicht, wenn sie nachträglich auf eine Tagesordnung kommt.
 - Organisationen immer vollständig (Stufe 4: 240 auf 3 Seiten; `modified_since` ist für diese Liste nicht gemessen).
 - Sitzungen nicht als ganze Liste (`fetch_meetings`): die ersten config.ABRUF_SITZUNGSSEITEN Seiten der Liste für
   künftige Termine und die von Beratungen der Vorlagen im Zeitraum verwiesenen Sitzungen einzeln über ihre Kennung
@@ -1184,9 +1187,93 @@ def fetch_meetings(body, papers):
         _statistik_sicher(zeile)
 
 
+def _nachlesen_faellig(jetzt):
+    """Ist das wöchentliche Nachlesen der Vorlagenliste fällig? Ohne, mit unlesbarem oder künftigem Zeitpunkt ja. Ein
+    halber Tag Toleranz, damit ein Lauf wenige Minuten früher als in der Vorwoche nicht auf den Folgetag rutscht."""
+    if config.VORLAGEN_NACHLESEN_SEITEN <= 0:
+        return False
+    v = _zustand().get("vorlagen_nachgelesen")
+    letztes = _zeit(v.get("zeitpunkt")) if isinstance(v, dict) else None
+    return (letztes is None or letztes > jetzt
+            or jetzt - letztes >= timedelta(days=config.VORLAGEN_NACHLESEN_TAGE) - timedelta(hours=12))
+
+
+def _quellform(p):
+    """Vorlage ohne die Ergänzungen des Adapters in den Beratungen (Gremium und Termine aus der Sitzung, beratungen und
+    _aus_sitzungen_ergaenzen), zum Vergleich des Stands mit einer neu gelesenen Fassung."""
+    if not isinstance(p.get("consultation"), list):
+        return p
+    folge = []
+    for c in p["consultation"]:
+        if not isinstance(c, dict):
+            folge.append(c)
+            continue
+        if c.get("_aus_sitzung") == "neu":
+            continue
+        weg = {"_aus_sitzung", "_organization_quelle"}
+        if c.get("_aus_sitzung"):
+            weg |= {"meeting", "agendaItem"}
+        if c.get("_organization_quelle"):
+            weg.add("organization")
+        folge.append({k: v for k, v in c.items()
+                      if k not in weg and not (k in ("meeting", "agendaItem", "organization") and _leer(v))})
+    return {**p, "consultation": folge}
+
+
+def _vorlagen_nachlesen(url, papers):
+    """Liest die ersten config.VORLAGEN_NACHLESEN_SEITEN Seiten der Vorlagenliste ohne modified_since und führt sie mit
+    dem Stand zusammen (keine Vorlage entfällt, weil sie auf diesen Seiten fehlt). Übernommen werden nur neue Vorlagen und
+    solche, die sich ohne die Ergänzungen des Adapters (`_quellform`) vom Stand unterscheiden; die übrigen behalten diese
+    Ergänzungen, auch wenn der Lauf vor den Sitzungen abbricht. Eigene Zeile `papers_nachlesen` in der Abrufstatistik:
+    `objekte` zählt die gelesenen, `geaendert` die Vorlagen, die der inkrementelle Abruf übersehen hatte. Nach einem Abbruch bleiben
+    die gelesenen Seiten im Stand, das Nachlesen bleibt fällig, und der Lauf endet nach den üblichen Regeln."""
+    vorher, jetzt = abruf.statistik(), abruf.uhr()
+    zeile = {"datum": _now(), "liste": "papers_nachlesen",
+             "modus": f"erste {config.VORLAGEN_NACHLESEN_SEITEN} Seiten ohne modified_since"}
+    protokoll, info = [], {}
+    stand = {p["id"]: p for p in papers}
+
+    def uebernehmen(objekte):
+        anders = [o for o in objekte if o["id"] not in stand or _quellform(o) != _quellform(stand[o["id"]])]
+        alle, neu, geaendert, geloescht, draussen = _zusammenfuehren(config.PAPERS, anders, voll=False, zeitraum=True)
+        _write(config.PAPERS, "".join(json.dumps(o, ensure_ascii=False) + "\n" for o in alle))
+        zeile.update(objekte=len(objekte), neu=neu, geaendert=geaendert, geloescht=geloescht,
+                     ausserhalb_zeitraum=draussen)
+        return alle
+
+    try:
+        objekte, seiten = liste(url, hoechstens=config.VORLAGEN_NACHLESEN_SEITEN, protokoll=protokoll, ergebnis=info)
+        papers = uebernehmen(objekte)
+        _zustand_setzen("vorlagen_nachgelesen", {"zeitpunkt": jetzt.isoformat(timespec="seconds"), "seiten": seiten,
+                                                 "geaendert": zeile["geaendert"]})
+        zeile.update(seiten=seiten, ende=info.get("ende", ""), ergebnis="ok")
+        print(f"Vorlagenliste nachgelesen: {seiten} Seiten, {zeile['geaendert']} Vorlagen geändert")
+        return papers
+    except abruf.Abbruch as e:   # auch Teilabbruch
+        if isinstance(e, Teilabbruch) and e.objekte:
+            uebernehmen(e.objekte)
+        zeile.update(seiten=getattr(e, "seiten", ""), ergebnis=f"abbruch: {e}"[:300])
+        raise
+    except Exception as e:
+        zeile["ergebnis"] = f"programmfehler: {type(e).__name__}: {e}"[:300]
+        raise
+    finally:
+        _differenz(zeile, vorher)
+        _statistik_sicher(zeile)
+        _seitenprotokoll(protokoll, {"datum": zeile["datum"], "liste": zeile["liste"], "modus": zeile["modus"]})
+
+
 def fetch_papers(body):
-    """Vorlagen ab config.DATEN_AB: Vollabruf mit Zeitfilter, danach inkrementell mit kodiertem modified_since."""
+    """Vorlagen ab config.DATEN_AB: Vollabruf mit Zeitfilter, danach inkrementell mit kodiertem modified_since; einmal je
+    Woche zusätzlich die ersten Seiten der Liste ohne modified_since (`_vorlagen_nachlesen`). Ein Vollabruf liest diese
+    Seiten selbst und zählt deshalb als Nachlesen."""
+    voll = bool(_zustand().get("papers_fortsetzung")) or _seit("papers") is None
     papers = _abruf_liste("papers", body["paper"], config.PAPERS, "papers", zeitraum=True)
+    jetzt = abruf.uhr()
+    if voll:
+        _zustand_setzen("vorlagen_nachgelesen", {"zeitpunkt": jetzt.isoformat(timespec="seconds"), "vollabruf": True})
+    elif _nachlesen_faellig(jetzt):
+        papers = _vorlagen_nachlesen(body["paper"], papers)
     _stamp("papers")
     print(f"{len(papers)} Vorlagen → {config.PAPERS}")
     return papers
