@@ -75,8 +75,10 @@ ABRUFSTATISTIK_SEITEN = EXPORT / "abrufstatistik_seiten.tsv"
 # Änderungsprotokoll der Vorlagen (CLAUDE.md 5.1, pipeline/aenderungen.py): Vorstand des vorigen Laufs (nur
 # Vergleichswerte, nicht veröffentlicht) und Protokoll, fortlaufend angehängt wie die Abrufstatistik
 VORSTAND = RAW / "vorstand_aenderungen.json"
-# Im Browser gespeicherte Antworten der OParl-Schnittstelle (nachtrag.py, 24.12.2026): nur lokal, nie versioniert
-NACHTRAG_ORDNER = Path(os.environ.get("RATSATLAS_NACHTRAG") or ROOT / "data" / "nachtrag")
+# Im Browser geöffnete Antworten der OParl-Schnittstelle (nachtrag.py, 24./25.12.2026): Rohdateien nur lokal, die
+# gekürzte Datei als Ausnahme versioniert, bis der Abruf wieder läuft
+NACHTRAG_ROH = Path(os.environ.get("RATSATLAS_NACHTRAG_ROH") or ROOT / "data" / "nachtrag_roh")
+NACHTRAG = ROOT / "data" / "nachtrag" / "oparl.json"
 NACHTRAG_SEIT = os.environ.get("RATSATLAS_NACHTRAG_SEIT", "").strip()
 AENDERUNGEN = EXPORT / "audit_aenderungen.tsv"
 # Abrufpolitik (CLAUDE.md 5.1): eine Verbindung, Abstand in Sekunden, nächtliches Zeitfenster (Ortszeit Europe/Berlin),

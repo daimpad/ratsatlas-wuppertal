@@ -1,4 +1,4 @@
-"""Nachtrag aus dem Browser (pipeline/nachtrag.py, 24.12.2026): ohne Netz, erfundene Daten."""
+"""Nachtrag aus dem Browser (pipeline/nachtrag.py, 24./25.12.2026): ohne Netz, erfundene Daten."""
 import json
 
 import pytest
@@ -34,9 +34,10 @@ def lage(tmp_path, monkeypatch):
                         "BERATUNGEN": "beratungen.jsonl", "ZUSTAND": "zustand_abruf.json"}.items():
         monkeypatch.setattr(config, name, raw / datei if datei else raw)
     monkeypatch.setattr(config, "OPARL_BODY", BODY)
-    monkeypatch.setattr(config, "NACHTRAG_ORDNER", tmp_path / "nachtrag")
+    monkeypatch.setattr(config, "NACHTRAG_ROH", tmp_path / "roh")
+    monkeypatch.setattr(config, "NACHTRAG", tmp_path / "nachtrag" / "oparl.json")
     monkeypatch.setattr(config, "NACHTRAG_SEIT", "")
-    config.NACHTRAG_ORDNER.mkdir()
+    config.NACHTRAG_ROH.mkdir()
     config.PAPERS.write_text("".join(json.dumps(p) + "\n" for p in (vorlage(1), vorlage(2))), encoding="utf-8")
     (raw / "meetings_roh.jsonl").write_text(json.dumps(sitzung(1)) + "\n", encoding="utf-8")
     config.STAND.write_text('{"abruf_ok": "2026-12-09T22:15:00+00:00"}', encoding="utf-8")
@@ -45,7 +46,7 @@ def lage(tmp_path, monkeypatch):
 
 
 def datei(name, inhalt):
-    (config.NACHTRAG_ORDNER / name).write_text(inhalt if isinstance(inhalt, str) else json.dumps(inhalt),
+    (config.NACHTRAG_ROH / name).write_text(inhalt if isinstance(inhalt, str) else json.dumps(inhalt),
                                               encoding="utf-8")
 
 
@@ -56,10 +57,17 @@ def seite(objekte, nummer=1, folge=None):
     return {"data": objekte, "pagination": {"currentPage": nummer}, "links": links}
 
 
+def lauf():
+    """Beide Schritte: kürzen (Arbeitsumgebung) und einspielen (GitHub Actions)."""
+    seiten = nachtrag.kuerzen()
+    r = nachtrag.einspielen()
+    return {**r, "fehlt": seiten + r["fehlt"]}
+
+
 def test_neuer_ersetzt_aelteres_nicht_umgekehrt(lage):
     datei("a.json", seite([vorlage(1, "2026-12-20T10:00:00+01:00", name="geändert"),
                            vorlage(2, "2026-11-01T10:00:00+01:00", name="veraltet"), vorlage(3)]))
-    r = nachtrag.einspielen()
+    r = lauf()
     stand = jsonl(config.PAPERS)
     assert (r["neu"], r["geaendert"], r["fehlt"]) == (1, 1, [])
     assert stand[f"{B}/papers/vo/1"]["name"] == "geändert"
@@ -70,19 +78,22 @@ def test_neuer_ersetzt_aelteres_nicht_umgekehrt(lage):
 def test_wiederholbar_und_abrufzustand_unveraendert(lage):
     vorher = config.ZUSTAND.read_text()
     datei("a.json", seite([vorlage(3)]))
-    nachtrag.einspielen()
-    inhalt = config.PAPERS.read_text()
+    lauf()
+    inhalt, stand = config.PAPERS.read_text(), config.STAND.read_text()
     r = nachtrag.einspielen()
     assert (r["neu"], r["geaendert"]) == (0, 0)
     assert config.PAPERS.read_text() == inhalt
+    assert config.STAND.read_text() == stand
     assert config.ZUSTAND.read_text() == vorher   # der nächste Abruf holt den Zeitraum selbst noch einmal
     s = json.loads(config.STAND.read_text())
     assert s["abruf_ok"] == "2026-12-09T22:15:00+00:00" and s["nachtrag"]["vorlagen"] == 1
+    # Zeitpunkt der Antworten, nicht des Laufs: Der Seitenbau wiederholt den Schritt jede Nacht
+    assert s["papers"] == json.loads(config.NACHTRAG.read_text())["abgerufen"]
 
 
 def test_sitzung_bringt_ergebnis_in_die_beratung(lage):
     datei("s.json", sitzung(1, "2026-12-16T10:00:00+01:00", ergebnis="einstimmig beschlossen"))
-    assert nachtrag.einspielen()["sitzungen"] == 1
+    assert lauf()["sitzungen"] == 1
     zeilen = [json.loads(z) for z in config.BERATUNGEN.read_text(encoding="utf-8").splitlines()]
     assert next(z for z in zeilen if z["uri"].endswith("/1"))["agendaItem"]["result"] == "einstimmig beschlossen"
     assert json.loads(config.MEETINGS.read_text())[0]["name"] == "Sitzung 1"
@@ -92,16 +103,16 @@ def test_fehlende_adressen(lage, capsys):
     """Folgeseite mit dem kodierten Filter (die Quelle lässt ihn hier weg) und unbekannte Sitzung, beide mit https."""
     datei("1.json", seite([vorlage(3, sitzung=7)], folge=2))
     filter_ = "modified_since=2026-12-08T22%3A15%3A00%2B00%3A00"
-    assert nachtrag.einspielen()["fehlt"] == [f"{BODY}/papers?{filter_}&page=2", f"{BODY}/meetings/7"]
+    assert lauf()["fehlt"] == [f"{BODY}/papers?{filter_}&page=2", f"{BODY}/meetings/7"]
     assert f"{BODY}/meetings/7" in capsys.readouterr().out
     datei("2.json", seite([vorlage(4)], nummer=2))
     datei("7.json", sitzung(7))
-    assert nachtrag.einspielen()["fehlt"] == []
+    assert lauf()["fehlt"] == []
 
 
 def test_ausserhalb_des_zeitraums(lage):
     datei("a.json", seite([vorlage(9, date="2015-03-01")]))
-    assert nachtrag.einspielen()["neu"] == 0
+    assert lauf()["neu"] == 0
     assert len(jsonl(config.PAPERS)) == 2
 
 
@@ -117,21 +128,60 @@ def test_unbrauchbare_datei_schreibt_nichts(lage, inhalt, meldung):
     datei("a_gut.json", seite([vorlage(3)]))
     datei("b_schlecht.json", inhalt)
     with pytest.raises(nachtrag.NachtragUngueltig, match=meldung):
-        nachtrag.einspielen()
+        nachtrag.kuerzen()
+    assert not config.NACHTRAG.exists()
     assert {p.name: p.read_bytes() for p in config.RAW.iterdir()} == vorher
 
 
 def test_ohne_dateien_oder_bestand(lage):
+    with pytest.raises(SystemExit, match="Keine Dateien"):
+        nachtrag.kuerzen()
     assert nachtrag.einspielen() is None
     datei("a.json", seite([vorlage(3)]))
+    nachtrag.kuerzen()
     config.PAPERS.unlink()
     with pytest.raises(SystemExit, match="vorhandenen Bestand"):
         nachtrag.einspielen()
 
 
+def test_gekuerzt_ohne_namen_und_hausnummern(lage):
+    """Versionierte Datei: keine Namen von Dateien und TOPs, keine Hausnummer bei Eingaben samt ihrer Antwort und bei
+    Bauaufsicht; ein städtisches Vorhaben behält sie für die Verortung."""
+    bau = "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/7"
+    datei("a.json", seite([
+        vorlage(3, name="Bürgerantrag gem. § 24 GO NRW - Musterstraße 12", keyword=["x"], auxiliaryFile=[
+            {"id": f"{B}/files/1", "name": "Brief von Erika Mustermann", "fileName": "1.pdf", "accessUrl": "http://a/1"}]),
+        vorlage(4, reference="VO/0003/26/1-A", name="Stellungnahme zur Musterstraße 12"),
+        vorlage(5, name="Bauantrag Musterstraße 12", underDirectionOf=[bau]),
+        vorlage(6, name="Neubau der Schule Musterstraße 12", superordinatedPaper=[{"id": f"{B}/papers/vo/1",
+                                                                                 "name": "Musterweg 3"}])]))
+    m = sitzung(1, "2026-12-20T10:00:00+01:00", ergebnis="vertagt")
+    m["agendaItem"][0]["name"] = "Beschwerde von Erika Mustermann"
+    m["participant"] = [f"{B}/people/1"]
+    datei("s.json", m)
+    nachtrag.kuerzen()
+    text = config.NACHTRAG.read_text(encoding="utf-8")
+    d = json.loads(text)
+    titel = {p["reference"]: p["name"] for p in d["papers"]}
+    assert all("12" not in titel[r] for r in ("VO/0003/26", "VO/0003/26/1-A", "VO/0005/26"))
+    assert titel["VO/0006/26"].endswith("Musterstraße 12")
+    assert not any(w in text for w in ("Mustermann", "keyword", "1.pdf", "people", "Musterweg"))
+    assert "http://a/1" in text and "vertagt" in text and "mündlich zugesagt" in d["lizenz"]
+
+
+def test_zweiter_durchgang_ergaenzt(lage):
+    datei("a.json", seite([vorlage(3), vorlage(4)]))
+    nachtrag.kuerzen()
+    (config.NACHTRAG_ROH / "a.json").unlink()
+    datei("b.json", seite([vorlage(4, "2026-12-30T10:00:00+01:00", name="neuer"), vorlage(5)]))
+    nachtrag.kuerzen()
+    d = json.loads(config.NACHTRAG.read_text(encoding="utf-8"))
+    assert [p["name"] for p in d["papers"]] == ["Erfundene Vorlage 3", "neuer", "Erfundene Vorlage 5"]
+
+
 def test_leere_seite(lage):
     datei("a.json", seite([]))
-    assert nachtrag.einspielen()["neu"] == 0
+    assert lauf()["neu"] == 0
 
 
 def test_startadresse(lage, monkeypatch):
@@ -149,4 +199,4 @@ def test_stellt_keine_anfrage(lage, monkeypatch):
     monkeypatch.setattr(sessionnet.abruf, "get_json", verboten)
     monkeypatch.setattr("urllib.request.urlopen", verboten)
     datei("a.json", seite([vorlage(3, sitzung=7)], folge=2))
-    nachtrag.einspielen()
+    lauf()

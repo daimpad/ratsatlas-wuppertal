@@ -1,0 +1,2994 @@
+{
+ "abgerufen": "2026-12-25T13:30:39+00:00",
+ "quelle": "Ratsinformationssystem der Stadt Wuppertal (OParl-API), im Browser geöffnet; Felder gekürzt, Hausnummern in Titeln aus der Einwohnerschaft ausgelassen",
+ "lizenz": "Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend",
+ "papers": [
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35633",
+   "reference": "VO/0484/26",
+   "name": "Projekt Radring - Planung und weitere Umsetzungsschritte des Radrings vor dem Hintergrund der Bundesgartenschau 2031",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-16",
+   "created": "2026-04-16T10:57:55+02:00",
+   "modified": "2026-12-22T08:39:28+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/6"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67529",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24593",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142775",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/39"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67536",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24587",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142776",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/42"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67530",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24599",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142777",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/40"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67532",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24572",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142778",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/47"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67535",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24662",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142779",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/41"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67528",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24668",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142780",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/43"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67526",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24967",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142781",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/289"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67531",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24581",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142797",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/46"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67533",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24785",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142799",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/45"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67525",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24632",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142801",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/274"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69008",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142862",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67534",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24833",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142957",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/48"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67527",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24791",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143171",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/44"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67508",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143384",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/67509",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143386",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373205",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373205.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373205.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-20",
+     "modified": "2026-12-16T10:25:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373225",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373225.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373225.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-16",
+     "modified": "2026-12-16T10:25:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373227",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373227.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373227.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-16",
+     "modified": "2026-12-16T10:25:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373228",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373228.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373228.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-16",
+     "modified": "2026-12-16T10:25:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373229",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373229.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373229.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-16",
+     "modified": "2026-12-16T10:25:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373230",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373230.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373230.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-16",
+     "modified": "2026-12-16T10:25:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373798",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373798.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373798.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-04",
+     "modified": "2026-12-16T10:25:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374711",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374711.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374711.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-08",
+     "modified": "2026-12-16T10:25:51+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375112",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375112.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375112.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-16",
+     "modified": "2026-12-16T10:25:51+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35996",
+   "reference": "VO/0814/26",
+   "name": "Gesundheitsbericht 2026: NICHTÜBERTRAGBARE ERKRANKUNGEN",
+   "paperType": "Bericht",
+   "date": "2026-06-18",
+   "created": "2026-06-18T12:58:06+02:00",
+   "modified": "2026-12-17T11:54:15+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/11"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68183",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24683",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/140720",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/278"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68187",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24649",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/141103",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68186",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24744",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/141244",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/277"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68184",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24613",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/141325",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/282"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68185",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24609",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/141355",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/281"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/365836",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00365836.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00365836.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-06-18",
+     "modified": "2026-12-17T11:54:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/365837",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00365837.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00365837.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-18",
+     "modified": "2026-12-17T11:54:15+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375075",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375075.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375075.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-14",
+     "modified": "2026-12-17T11:54:15+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36154",
+   "reference": "VO/0959/26",
+   "name": "Fünfte Satzung zur Änderung der Hundesteuersatzung der Stadt Wuppertal vom 16.12.2008",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-25",
+   "created": "2026-08-14T11:26:03+02:00",
+   "modified": "2026-12-10T13:12:29+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/65"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68478",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143060",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68479",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143191",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68480",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143294",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371736",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371736.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371736.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-01",
+     "modified": "2026-12-10T13:12:29+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371740",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371740.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371740.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-19",
+     "modified": "2026-12-10T13:12:29+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36157",
+   "reference": "VO/0962/26",
+   "name": "Fußballtore, Ballspielfläche Unterkirchen, Spielplatz Unterkirchen - Antrag der AfD-Fraktion",
+   "paperType": "Antrag AfD",
+   "date": "2026-08-17",
+   "created": "2026-08-17T09:20:31+02:00",
+   "modified": "2026-12-14T14:51:23+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/2"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68482",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24666",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/141273",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/43"
+     ],
+     "role": "Entscheidung",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/368557",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00368557.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00368557.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-08-17",
+     "modified": "2026-08-28T06:13:29+02:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36162",
+   "reference": "VO/0966/26",
+   "name": "Sitzungen des Rechnungsprüfungsausschusses",
+   "paperType": "Antrag CDU",
+   "date": "2026-11-18",
+   "created": "2026-08-17T12:00:38+02:00",
+   "modified": "2026-12-15T07:12:22+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68487",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24709",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142855",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/268"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68488",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143192",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68489",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143295",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/372616",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00372616.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00372616.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-05",
+     "modified": "2026-11-24T08:48:19+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36194",
+   "reference": "VO/0994/26",
+   "name": "Radabstellanlage Kölner Straße",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-10-21",
+   "created": "2026-08-21T10:06:10+02:00",
+   "modified": "2026-12-14T09:30:45+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/6"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69145",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24593",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142356",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/39"
+     ],
+     "role": "Entscheidung",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/368812",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00368812.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00368812.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-21",
+     "modified": "2026-11-06T08:52:39+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371844",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371844.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371844.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-21",
+     "modified": "2026-11-06T08:52:39+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36296",
+   "reference": "VO/1091/26",
+   "name": "Bürgerantrag gemäß §24 GO NRW - Verkehrsführung am Nordbahntrassen-Zugang \"Am Kalkofen\"",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-10-20",
+   "created": "2026-09-03T16:59:36+02:00",
+   "modified": "2026-12-18T12:22:45+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/6"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69092",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24599",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142372",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/40"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69074",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24632",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142805",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/274"
+     ],
+     "role": "Entscheidung",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/370755",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00370755.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00370755.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-09-28",
+     "modified": "2026-11-06T08:27:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371066",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371066.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371066.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-21",
+     "modified": "2026-11-06T08:27:01+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374714",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374714.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374714.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-18",
+     "modified": "2026-12-18T12:22:10+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36389",
+   "reference": "VO/1179/26",
+   "name": "Wirtschaftsplan der Alten- und Altenpflegeheime der Stadt Wuppertal (APH) für das Jahr 2027 - stationärer Bereich und Fachbereich Senioren und Freizeit -",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-03",
+   "created": "2026-09-29T15:18:39+02:00",
+   "modified": "2026-12-10T07:20:37+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/49"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68914",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143263",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68913",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143268",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/68915",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143299",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/370916",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00370916.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00370916.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-08",
+     "modified": "2026-12-09T18:45:13+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374750",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374750.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374750.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-08",
+     "modified": "2026-12-09T18:45:12+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36516",
+   "reference": "VO/1301/26",
+   "name": "Sicherer Radverkehr am Döppersberg - Erweiterung der Radverkehrsanlage zwischen Hofaue und Bundesallee",
+   "paperType": "Bericht",
+   "date": "2026-11-06",
+   "created": "2026-10-21T10:15:48+02:00",
+   "modified": "2026-12-14T09:07:28+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/6"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69148",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24593",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142647",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/39"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69147",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24632",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142807",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/274"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371846",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371846.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371846.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-21",
+     "modified": "2026-11-09T15:51:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371847",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371847.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371847.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-21",
+     "modified": "2026-11-09T15:51:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371855",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371855.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371855.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-30",
+     "modified": "2026-11-09T15:51:11+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36519",
+   "reference": "VO/1304/26",
+   "name": "Bürgerantrag gemäß § 24 GO NRW - Einbahnstraßenfreigabe der unechten Einbahnstraße Lederstraße für den Radverkehr",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-02",
+   "created": "2026-10-21T14:23:35+02:00",
+   "modified": "2026-12-14T09:13:43+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/6"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69152",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24593",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142576",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/39"
+     ],
+     "role": "Entscheidung",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371866",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371866.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371866.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-21",
+     "modified": "2026-11-17T09:34:48+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371867",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371867.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371867.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-10-21",
+     "modified": "2026-11-17T09:34:48+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/371868",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00371868.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00371868.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-09",
+     "modified": "2026-11-17T09:34:48+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36548",
+   "reference": "VO/1333/26",
+   "name": "Neubenennung der Vertretung der Stadt Wuppertal in der Mitgliederversammlung des Vereins Metropolregion Rheinland e.V.",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-10-29",
+   "created": "2026-10-29T14:26:54+01:00",
+   "modified": "2026-12-21T09:43:59+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/2"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69206",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143206",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69207",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143310",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/372487",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00372487.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00372487.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-04",
+     "modified": "2026-12-21T09:43:59+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36568",
+   "reference": "VO/1350/26",
+   "name": "Hilfen zur Erziehung in Wuppertal weiterentwickeln – passgenaue Hilfen, spezialisierte Angebote und wirksame Steuerung stärken",
+   "paperType": "Gemeinsamer Antrag Rat",
+   "date": "2026-11-03",
+   "created": "2026-11-03T10:59:22+01:00",
+   "modified": "2026-12-09T16:31:12+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69230",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24673",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142594",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/267"
+     ],
+     "role": "Entscheidung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69230",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24674",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143147",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/267"
+     ],
+     "role": "Entscheidung",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/372391",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00372391.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00372391.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-03",
+     "modified": "2026-12-09T16:31:13+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36596",
+   "reference": "VO/1372/26",
+   "name": "Gebührensatzung zur Abfallwirtschaftssatzung für das Jahr 2027 - Neufassung",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-06",
+   "created": "2026-11-05T14:18:45+01:00",
+   "modified": "2026-12-10T11:32:06+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/29"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69273",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142870",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69274",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143207",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69286",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143311",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373275",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373275.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373275.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-17",
+     "modified": "2026-12-10T11:32:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374000",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374000.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374000.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-26",
+     "modified": "2026-12-10T11:32:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374001",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374001.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374001.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-26",
+     "modified": "2026-12-10T11:32:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374003",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374003.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374003.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-26",
+     "modified": "2026-12-10T11:32:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374204",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374204.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374204.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-01",
+     "modified": "2026-12-10T11:32:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374205",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374205.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374205.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-01",
+     "modified": "2026-12-10T11:32:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374946",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374946.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374946.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-10",
+     "modified": "2026-12-10T11:32:06+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36597",
+   "reference": "VO/1373/26",
+   "name": "Wirtschaftsplan 2027 KIJU",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-06",
+   "created": "2026-11-05T14:39:40+01:00",
+   "modified": "2026-12-09T15:16:10+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/52"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69276",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142871",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69275",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24692",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142910",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/272"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69277",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143208",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69278",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143312",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373234",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373234.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373234.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-16",
+     "modified": "2026-12-09T15:16:10+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373235",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373235.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373235.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-16",
+     "modified": "2026-12-09T15:16:10+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36651",
+   "reference": "VO/1419/26",
+   "name": "Entgeltordnung für freiwillige Hilfeleistungen und Leistungen des vorbeugenden Brandschutzes der Feuerwehr der Stadt Wuppertal vom 21.12.2026",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-20",
+   "created": "2026-11-13T10:50:18+01:00",
+   "modified": "2026-12-09T07:41:08+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/23"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69372",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142929",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69373",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142937",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69374",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143212",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69375",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143317",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373284",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373284.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373284.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-27",
+     "modified": "2026-12-08T13:48:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374285",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374285.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374285.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-02",
+     "modified": "2026-12-08T13:48:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374286",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374286.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374286.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-02",
+     "modified": "2026-12-08T13:48:46+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36652",
+   "reference": "VO/1420/26",
+   "name": "Satzung über die Erhebung von Kostenersatz und Gebühren bei Einsätzen der Feuerwehr (Feuerwehrsatzung) vom 21.12.2026",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-20",
+   "created": "2026-11-13T10:55:00+01:00",
+   "modified": "2026-12-09T07:40:54+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/23"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69376",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142930",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69377",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142936",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69378",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143213",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69379",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143318",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373283",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373283.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373283.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-01",
+     "modified": "2026-12-08T13:46:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374278",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374278.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374278.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-02",
+     "modified": "2026-12-08T13:46:47+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374281",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374281.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374281.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-02",
+     "modified": "2026-12-09T10:00:45+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374282",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374282.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374282.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-02",
+     "modified": "2026-12-09T10:00:21+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374470",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374470.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374470.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-08T13:46:47+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36687",
+   "reference": "VO/1451/26",
+   "name": "Erarbeitung eines neuen integrierten städtebaulichen Entwicklungskonzepts (ISEK) für die Elberfelder Innenstadt",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-24",
+   "created": "2026-11-19T11:31:46+01:00",
+   "modified": "2026-12-23T07:59:27+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/106"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69468",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24593",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142981",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/39"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69470",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142998",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69469",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24740",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143024",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/279"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69560",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24632",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143081",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/274"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69471",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143221",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69472",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143326",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373703",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373703.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373703.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-24",
+     "modified": "2026-11-30T08:12:25+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373723",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373723.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373723.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-24",
+     "modified": "2026-11-30T08:12:25+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36688",
+   "reference": "VO/1452/26",
+   "name": "Wirtschaftsplan der Jobcenter Wuppertal AöR für das Geschäftsjahr 2027",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-19",
+   "created": "2026-11-19T13:54:39+01:00",
+   "modified": "2026-12-10T08:46:06+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/103"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69473",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142892",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69474",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143222",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69475",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143327",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373968",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373968.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373968.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-07",
+     "modified": "2026-12-10T08:46:06+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374361",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374361.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374361.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-10T08:46:06+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36690",
+   "reference": "VO/1454/26",
+   "name": "Prüfauftrag: Pilotprojekt Urbane Algen-Photobioreaktoren (Liquid Trees) zur lokalen CO2-Bindung und Luftreinhaltung an hochbelasteten und versiegelten Knotenpunkten in Wuppertal",
+   "paperType": "Antrag AfD",
+   "date": "2026-11-20",
+   "created": "2026-11-19T14:44:03+01:00",
+   "modified": "2026-12-09T15:49:54+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69479",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24686",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143111",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/278"
+     ],
+     "role": "Entscheidung",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373510",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373510.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373510.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-19",
+     "modified": "2026-12-10T14:44:25+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36696",
+   "reference": "VO/1460/26",
+   "name": "Gremienbesetzung Kommission für eine Kultur des Erinnerns",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-30",
+   "created": "2026-11-20T11:43:17+01:00",
+   "modified": "2026-12-10T07:23:36+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/111"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69492",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143227",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69493",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143331",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374025",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374025.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374025.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-27",
+     "modified": "2026-12-10T07:23:36+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36708",
+   "reference": "VO/1471/26",
+   "name": "Wirtschaftsplan 2027 der Wirtschaftsförderung Wuppertal AöR",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-24",
+   "created": "2026-11-23T07:34:35+01:00",
+   "modified": "2026-12-10T09:39:10+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/103"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69505",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/142997",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69506",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143229",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69507",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143333",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373782",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373782.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373782.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-25",
+     "modified": "2026-12-10T08:46:32+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373783",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373783.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373783.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-09",
+     "modified": "2026-12-10T08:46:32+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36730",
+   "reference": "VO/1492/26",
+   "name": "Wirtschaftsplan der Bundesgartenschau Wuppertal 2031 gGmbH für das Geschäftsjahr 2027",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-25",
+   "created": "2026-11-25T07:29:07+01:00",
+   "modified": "2026-12-09T16:15:56+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/103"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69579",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143048",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Entscheidung",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374149",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374149.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374149.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-08",
+     "modified": "2026-12-08T13:39:37+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374700",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374700.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374700.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-07",
+     "modified": "2026-12-08T13:39:37+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36731",
+   "reference": "VO/1493/26",
+   "name": "Besetzung der Verbandsversammlung des Zweckverbandes Bergisches Studieninstitut für kommunale Verwaltung (BSI)",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-02",
+   "created": "2026-11-25T07:35:03+01:00",
+   "modified": "2026-12-21T15:52:26+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/103"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69581",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143235",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69582",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143339",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374179",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374179.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374179.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-21T15:52:26+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375077",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375077.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375077.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-14",
+     "modified": "2026-12-21T15:52:46+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36740",
+   "reference": "VO/1501/26",
+   "name": "Bericht zur Bürgeranregung / Beschwerde gem. § 24 GO NRW: geförderter Glasfaserausbau durch Greenfiber in Herbringhausen",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-25",
+   "created": "2026-11-25T11:42:57+01:00",
+   "modified": "2026-12-09T09:05:23+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/28"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69591",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143062",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374579",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374579.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374579.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-04",
+     "modified": "2026-12-09T08:50:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374580",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374580.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374580.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-04",
+     "modified": "2026-12-09T08:50:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374765",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374765.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374765.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-09",
+     "modified": "2026-12-09T08:50:55+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36743",
+   "reference": "VO/1504/26",
+   "name": "Partielle Finanzierung von Fehlfahrten und Fehleinsätzen im Rettungsdienst durch die Kostenträger im Jahr 2026",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-27",
+   "created": "2026-11-25T15:09:13+01:00",
+   "modified": "2026-12-09T14:11:25+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/34"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69597",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143142",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69598",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143145",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69642",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143236",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69599",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143340",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/373858",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00373858.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00373858.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-01",
+     "modified": "2026-12-09T10:54:29+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36761",
+   "reference": "VO/1522/26",
+   "name": "Rekommunalisierung der von der Stadtsparkasse Wuppertal gehaltenen Anteile an der Gemeinnützige Wohnungsbaugesellschaft mbH Wuppertal (gwg)",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-11-27",
+   "created": "2026-11-26T23:49:35+01:00",
+   "modified": "2026-12-11T09:50:00+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/103"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69628",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143131",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69629",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143240",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69630",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143344",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374588",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374588.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374588.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-10",
+     "modified": "2026-12-11T09:50:01+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36777",
+   "reference": "VO/1495/26/1-A",
+   "name": "Antwort auf die Große Anfrage vom 25.11.26",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-01",
+   "created": "2026-12-01T09:08:00+01:00",
+   "modified": "2026-12-09T12:41:28+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/13"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69665",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24626",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143169",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/273"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374210",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374210.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374210.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-09",
+     "modified": "2026-12-09T12:41:29+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36780",
+   "reference": "VO/1378/26-A",
+   "name": "Bekämpfung der Asiatischen Hornisse (Vespa velutina nigrithorax) mittels einer Expertengruppe und eines koordinierten Handlungskonzepts",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-14",
+   "created": "2026-12-01T14:08:05+01:00",
+   "modified": "2026-12-14T11:57:01+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/73"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69670",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24544",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143443",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374207",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374207.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374207.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-02",
+     "modified": "2026-12-14T11:57:01+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36781",
+   "reference": "VO/1537/26/1-A",
+   "name": "Sachstand Bedarfspläne Katastrophen-, Brandschutz- und Rettungsdienstbedarfsplan Große Anfrage",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-02",
+   "created": "2026-12-01T14:15:03+01:00",
+   "modified": "2026-12-09T09:33:53+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/34"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69669",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143175",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374208",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374208.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374208.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-01",
+     "modified": "2026-12-08T12:02:11+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374450",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374450.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374450.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-08T11:58:52+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36793",
+   "reference": "VO/1550/26",
+   "name": "Neufassung der Gebührensatzung für den Friedhof der Stadt Wuppertal",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-03",
+   "created": "2026-12-03T10:21:06+01:00",
+   "modified": "2026-12-14T14:15:46+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/74"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69696",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143265",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69695",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143266",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69697",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143349",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374422",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374422.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374422.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-14T14:15:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374423",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374423.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374423.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-14T14:15:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374424",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374424.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374424.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-14T14:15:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374426",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374426.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374426.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-14T14:15:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374427",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374427.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374427.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-14T14:15:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374451",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374451.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374451.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-03",
+     "modified": "2026-12-14T14:15:46+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374774",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374774.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374774.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-09",
+     "modified": "2026-12-14T14:15:46+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36797",
+   "reference": "VO/1553/26",
+   "name": "Online Wahl des Wuppertaler Jugendrats im November 2027",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-07",
+   "created": "2026-12-04T10:26:49+01:00",
+   "modified": "2026-12-09T16:30:32+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/12"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69701",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24674",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143269",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/267"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374530",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374530.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374530.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-04",
+     "modified": "2026-12-09T16:30:33+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36798",
+   "reference": "VO/1554/26",
+   "name": "Umbesetzung Beirat Bürgerbeteiligung",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-07",
+   "created": "2026-12-04T10:51:15+01:00",
+   "modified": "2026-12-10T09:19:27+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/2"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69702",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143273",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69703",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143350",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374818",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374818.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374818.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-09",
+     "modified": "2026-12-10T09:19:27+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36802",
+   "reference": "VO/1551/26/1-A",
+   "name": "Bericht zur Förderung des Wohnungsbaus in Wuppertal",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-07",
+   "created": "2026-12-07T09:06:38+01:00",
+   "modified": "2026-12-09T11:33:17+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/82"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69710",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24740",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143369",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/279"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374729",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374729.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374729.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-08",
+     "modified": "2026-12-09T11:33:18+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36808",
+   "reference": "VO/1563/26",
+   "name": "Sachstand der Aufgaben-, Produkt- und Prozesskritik",
+   "paperType": "Bericht",
+   "date": "2026-12-08",
+   "created": "2026-12-07T16:45:38+01:00",
+   "modified": "2026-12-09T08:06:18+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/30"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69735",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143382",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Entgegennahme o. B."
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69736",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143383",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374703",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374703.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374703.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-07",
+     "modified": "2026-12-09T08:06:18+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36810",
+   "reference": "VO/1565/26",
+   "name": "Ergebnis der Prüfung des gemeinsamen Antrags der Fraktionen die Linke und Bündnis90/Die Grünen vom 04.11.2026",
+   "paperType": "Bericht",
+   "date": "2026-12-08",
+   "created": "2026-12-08T09:27:19+01:00",
+   "modified": "2026-12-09T16:30:47+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/12"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69738",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24674",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143388",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/267"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374717",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374717.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374717.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-08",
+     "modified": "2026-12-09T16:30:47+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36816",
+   "reference": "VO/1571/26",
+   "name": "Stadtsauberkeit aus einer Hand; Gemeinsamer Prüfauftrag der Fraktionen von SPD, CDU und FDP/WFW",
+   "paperType": "Gemeinsamer Antrag Rat",
+   "date": "2026-12-09",
+   "created": "2026-12-08T15:49:45+01:00",
+   "modified": "2026-12-09T07:58:19+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69749",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143403",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69750",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143404",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69751",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143405",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374756",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374756.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374756.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-08",
+     "modified": "2026-12-09T07:47:19+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36817",
+   "reference": "VO/1572/26",
+   "name": "Stellenplan - zentrales Stellenwertkontingent",
+   "paperType": "Bericht",
+   "date": "2026-12-09",
+   "created": "2026-12-08T16:16:31+01:00",
+   "modified": "2026-12-09T15:03:24+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/30"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69752",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143406",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Entgegennahme o. B."
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69753",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143407",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374761",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374761.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374761.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-08",
+     "modified": "2026-12-09T15:03:24+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36818",
+   "reference": "VO/1573/26",
+   "name": "Wahl der Sachkundigen Einwohnerinnen und Einwohner für die Kommunalwahlperiode 2025-2030",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-09",
+   "created": "2026-12-09T09:53:20+01:00",
+   "modified": "2026-12-09T15:04:02+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/2"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69754",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143411",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69755",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143412",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374771",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374771.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374771.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-09",
+     "modified": "2026-12-09T15:04:02+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36820",
+   "reference": "VO/1575/26",
+   "name": "Sachstandsbericht zur Situation im Einwohnermeldeamt und im Straßenverkehrsamt",
+   "paperType": "Bericht",
+   "date": "2026-12-09",
+   "created": "2026-12-09T10:39:39+01:00",
+   "modified": "2026-12-10T07:34:43+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/67"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69757",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143410",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374800",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374800.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374800.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-09",
+     "modified": "2026-12-10T07:34:43+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36825",
+   "reference": "VO/1579/26",
+   "name": "Digitalisierung und Einsatz von Künstlicher Intelligenz Änderungsantrag der FDP / WFW -Fraktion zur Maßnahme 8 (HSK)",
+   "paperType": "Antrag FDP / WfW Rat AU",
+   "date": "2026-12-10",
+   "created": "2026-12-10T08:44:19+01:00",
+   "modified": "2026-12-10T10:49:21+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69768",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143418",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Entgegennahme o. B."
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69769",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143419",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374828",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374828.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374828.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-10",
+     "modified": "2026-12-10T10:49:21+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36826",
+   "reference": "VO/1580/26",
+   "name": "Sozialdatenatlas 2026",
+   "paperType": "Bericht",
+   "date": "2026-12-10",
+   "created": "2026-12-10T09:29:24+01:00",
+   "modified": "2026-12-14T10:12:52+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/12"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69771",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24674",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143420",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/267"
+     ],
+     "role": "Entgegennahme o. B.",
+     "authoritative": true
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374876",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374876.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374876.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-10",
+     "modified": "2026-12-14T10:12:53+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375053",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375053.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375053.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-11",
+     "modified": "2026-12-14T10:12:53+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36833",
+   "reference": "VO/1587/26",
+   "name": "Gewerbeflächenbedarf, Interessentenlage und Aktivierung vorhandener Flächenpotenziale im Zusammenhang mit der 28. Änderung des Regionalplans Düsseldorf",
+   "paperType": "Große Anfrage AfD",
+   "date": "2026-12-11",
+   "created": "2026-12-10T14:56:39+01:00",
+   "modified": "2026-12-11T07:42:39+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69775",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143431",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Entgegennahme o. B."
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69776",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143432",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/374979",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00374979.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00374979.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-10",
+     "modified": "2026-12-11T07:42:15+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36835",
+   "reference": "VO/1404/26/1-Neuf.",
+   "name": "Neufassung der Verwaltungsgebührensatzung",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-11",
+   "created": "2026-12-11T13:16:03+01:00",
+   "modified": "2026-12-14T08:44:32+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/29"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69778",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24700",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143435",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/270"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69779",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143436",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69780",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143437",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375044",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375044.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375044.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-11-30",
+     "modified": "2026-12-11T14:23:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375045",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375045.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375045.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-01",
+     "modified": "2026-12-11T14:23:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375046",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375046.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375046.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-11",
+     "modified": "2026-12-11T14:23:55+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375049",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375049.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375049.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-11",
+     "modified": "2026-12-11T14:23:55+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36836",
+   "reference": "VO/1589/26",
+   "name": "Umsetzung der Aufgaben-, Produkt- und Prozesskritik – Einhaltung der Ratsbeschlüsse, Neuordnung des Straßenverkehrsamts und des Servicecenters, Beschäftigungssicherung und Ressourcen Große Anfrage Fraktion Die Linke",
+   "paperType": "Große Anfrage die Linke",
+   "date": "2026-12-14",
+   "created": "2026-12-14T10:56:04+01:00",
+   "modified": "2026-12-14T12:49:49+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69782",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143444",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Entgegennahme o. B."
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69781",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143445",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375063",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375063.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375063.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-14",
+     "modified": "2026-12-14T12:49:36+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36837",
+   "reference": "VO/1405/26/1-A",
+   "name": "Große Anfrage der AFD-Fraktion zu Rückführungen ausreisepflichtiger Personen und Umsetzung der angekündigten Personalverstärkung in der Ausländerbehörde",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-14",
+   "created": "2026-12-14T10:58:05+01:00",
+   "modified": "2026-12-14T13:28:50+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/33"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69783",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143447",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375069",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375069.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375069.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-14",
+     "modified": "2026-12-14T13:28:50+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36838",
+   "reference": "VO/1514/26/1-A",
+   "name": "Antwort auf die Große Anfrage der AFD v. 30.11.2026 \"Nicht erfolgte Rückführungen ausreisepflichtiger Tatverdächtiger bzw. Straftäter aus den Westbalkan-Staaten in Wuppertal („Coesfelder Liste“)\"",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-14",
+   "created": "2026-12-14T11:17:52+01:00",
+   "modified": "2026-12-14T13:27:28+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/33"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69784",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143446",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375070",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375070.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375070.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-14",
+     "modified": "2026-12-14T13:27:28+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36839",
+   "reference": "VO/1590/26",
+   "name": "Wahl der sachkundigen Einwohnerinnen und Einwohner",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-15",
+   "created": "2026-12-14T12:50:00+01:00",
+   "modified": "2026-12-15T11:28:33+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/2"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69787",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143472",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69785",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143473",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375072",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375072.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375072.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-14",
+     "modified": "2026-12-15T11:28:33+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36841",
+   "reference": "VO/1587/26/1-A",
+   "name": "Gewerbeflächenbedarf, Interessenslage und Aktivierung vorhandener Flächenpotenziale im Zusammenhang mit",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-17",
+   "created": "2026-12-15T11:07:43+01:00",
+   "modified": "2026-12-21T11:19:23+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/106"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69801",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143500",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375180",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375180.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375180.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-17",
+     "modified": "2026-12-21T11:19:23+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375183",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375183.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375183.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-16",
+     "modified": "2026-12-21T11:19:23+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36844",
+   "reference": "VO/1593/26",
+   "name": "Ergänzungsantrag zu TOP 10.1 \"Beschluss zur Finanzierung von Bau und Betrieb des Pina Bausch Zentrums\" - VO/0838/26",
+   "paperType": "Gemeinsamer Antrag Rat",
+   "date": "2026-12-16",
+   "created": "2026-12-16T09:13:54+01:00",
+   "modified": "2026-12-17T09:55:32+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69791",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143481",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69790",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143482",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375106",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375106.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375106.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-16",
+     "modified": "2026-12-17T09:55:32+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36845",
+   "reference": "VO/1523/26/Neuf.",
+   "name": "Änderung der Gebührensatzung für den Rettungsdienst der Stadt Wuppertal",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-16",
+   "created": "2026-12-16T10:07:24+01:00",
+   "modified": "2026-12-17T07:19:53+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/34"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69792",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24644",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143483",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/275"
+     ],
+     "role": "Empfehlung/Anhörung",
+     "authoritative": true
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69793",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143495",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69794",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143496",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375117",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375117.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375117.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-16",
+     "modified": "2026-12-16T15:47:02+01:00"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375118",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375118.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375118.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-16",
+     "modified": "2026-12-16T15:47:02+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36846",
+   "reference": "VO/1594/26",
+   "name": "Ergänzungsantrag zu TOP 7.1, Fortschreibung 2027 Haushaltssicherungskonzept 2026-2036",
+   "paperType": "Antrag B90/Gr Rat",
+   "date": "2026-12-16",
+   "created": "2026-12-16T10:18:56+01:00",
+   "modified": "2026-12-16T11:43:05+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69795",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143484",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Empfehlung/Anhörung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69796",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143485",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375111",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375111.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375111.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-16",
+     "modified": "2026-12-16T11:43:05+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36847",
+   "reference": "VO/1595/26",
+   "name": "Gremienumbesetzung - Antrag Fraktion Die Linke",
+   "paperType": "Antrag die Linke",
+   "date": "2026-12-16",
+   "created": "2026-12-16T11:43:36+01:00",
+   "modified": "2026-12-16T12:45:15+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69797",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/25977",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143497",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/264"
+     ],
+     "role": "Entscheidung"
+    },
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69798",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143498",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375125",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375125.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375125.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-16",
+     "modified": "2026-12-16T12:45:15+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36848",
+   "reference": "VO/1589/26/1-A",
+   "name": "Antwort auf große Anfrage der Fraktion Die Linke zur Umsetzung der Aufgaben-, Produkt- und Prozesskritik - Einhaltung der Ratsbeschlüsse, Neuordnung des Straßenverkehrsamts und des Servicecenters, Beschäftigungssicherung und Ressourcen",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-16",
+   "created": "2026-12-16T14:12:30+01:00",
+   "modified": "2026-12-18T08:31:47+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/30"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69800",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143499",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375137",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375137.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375137.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-16",
+     "modified": "2026-12-18T08:31:47+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36849",
+   "reference": "VO/1596/26",
+   "name": "Umbesetzung Jugendhilfeausschuss",
+   "paperType": "Beschlussvorlage",
+   "date": "2026-12-17",
+   "created": "2026-12-17T11:20:11+01:00",
+   "modified": "2026-12-18T08:40:36+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/12"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69803",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143501",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375348",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375348.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375348.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-17",
+     "modified": "2026-12-18T08:40:36+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36851",
+   "reference": "VO/1598/26",
+   "name": "Gremienumbesetzung; Antrag der SPD-Fraktion",
+   "paperType": "Antrag SPD",
+   "date": "2026-12-18",
+   "created": "2026-12-17T13:32:13+01:00",
+   "modified": "2026-12-18T08:41:26+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69805",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143507",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375351",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375351.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375351.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-17",
+     "modified": "2026-12-18T08:41:26+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36853",
+   "reference": "VO/1600/26",
+   "name": "Personelle Veränderungen in den Ausschüssen",
+   "paperType": "Antrag AfD",
+   "date": "2026-12-18",
+   "created": "2026-12-17T14:59:20+01:00",
+   "modified": "2026-12-18T08:43:21+01:00",
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69807",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24545",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143508",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/1"
+     ],
+     "role": "Entscheidung"
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375362",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375362.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375362.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-17",
+     "modified": "2026-12-18T08:43:26+01:00"
+    }
+   ]
+  },
+  {
+   "id": "http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36854",
+   "reference": "VO/1196/26/1-A",
+   "name": "Beratung und Begleitung von Menschen mit Autismus - aktuelle Situation und Entwicklungspotenziale - Antwort auf Große Anfrage",
+   "paperType": "Antwort auf Anfragen",
+   "date": "2026-12-21",
+   "created": "2026-12-18T08:23:07+01:00",
+   "modified": "2026-12-21T07:47:23+01:00",
+   "underDirectionOf": [
+    "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/at/8"
+   ],
+   "consultation": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/consultations/69810",
+     "meeting": "http://oparl.wuppertal.de/oparl/bodies/0001/meetings/24649",
+     "agendaItem": "http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/143509",
+     "organization": [
+      "http://oparl.wuppertal.de/oparl/bodies/0001/organizations/gr/271"
+     ],
+     "role": "Entgegennahme o. B."
+    }
+   ],
+   "auxiliaryFile": [
+    {
+     "id": "http://oparl.wuppertal.de/oparl/bodies/0001/files/375374",
+     "accessUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/a/00375374.pdf",
+     "downloadUrl": "http://oparl.wuppertal.de/oparl/bodies/0001/downloadfiles/00375374.pdf",
+     "mimeType": "application/pdf",
+     "date": "2026-12-18",
+     "modified": "2026-12-21T07:47:23+01:00"
+    }
+   ]
+  }
+ ],
+ "meetings": []
+}
