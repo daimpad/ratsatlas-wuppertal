@@ -12,6 +12,9 @@ Stunde und IP). Weicht der Stand ab, werden Soll und Ist sofort einmal neu abger
 gegen Zwischenspeicher (nginx); mit --warten (nach einer Veröffentlichung, Plesk holt den Branch deploy verzögert) danach
 bis zu viermal im Abstand von 60 s.
 HTTP 429 und 5xx (z. B. 502/503 vom Webhosting während Plesk neu ausliefert) werden wie Netzfehler wiederholt.
+Abrufe ohne Antwort (Abbruch, Zeitüberschreitung) werden gezählt und am Ende als Hinweis gemeldet, auch wenn die
+Wiederholung gelang (Befund 26.12.2026: etwa jeder zweite Verbindungsaufbau scheiterte). Nach ZEITBUDGET Sekunden folgen
+keine Abrufe mehr; die restlichen Prüfungen enden mit einer Meldung statt mit dem Abbruch des Workflows ohne Protokoll.
 
 Nach dem Kölner Vorbild (ratsatlas-koeln, .github/workflows/live.yml) und scripts/live_pruefen.sh (ratsatlas.de):
 Kopfzeilen mit GET wie ein Browser, nicht mit HEAD (Befund Bonn: netcup/nginx beantwortet HEAD auf anderem Weg).
@@ -59,6 +62,7 @@ MIN_TAGE = 14
 QUELLE_INHALT = "https://api.github.com/repos/{repo}/contents/version.txt?ref=deploy"
 QUELLE_API = "https://api.github.com/repos/{repo}/commits/deploy"
 STAND_VERSUCHE_WARTEN, STAND_ABSTAND = 5, 60.0   # --warten: Stand bis zu 5-mal im Abstand von 60 s
+ZEITBUDGET = 600.0                               # Sekunden; mit 180 s Wartezeit unter timeout-minutes in live.yml
 WIEDERHOLEN = {429, 500, 502, 503, 504}          # Status, die wie Netzfehler wiederholt werden
 USER_AGENT = "ratsatlas-wuppertal-live-pruefung (+https://github.com/daimpad/ratsatlas-wuppertal)"
 MAX_BYTES = 2_000_000
@@ -131,7 +135,8 @@ def zertifikat_tage(host, port=443, kontext=None, timeout=20, jetzt=None):
 class Pruefung:
     def __init__(self, haupt=HAUPT, spiegel=SPIEGEL, repo=REPO, http_url=None, quelle_inhalt=QUELLE_INHALT,
                  quelle_api=QUELLE_API, zertifikat=zertifikat_tage, versuche=3, pause_fehler=10.0, pause=0.5,
-                 timeout=20, ausgabe=print, token=None, stand_versuche=1, stand_abstand=STAND_ABSTAND):
+                 timeout=20, ausgabe=print, token=None, stand_versuche=1, stand_abstand=STAND_ABSTAND,
+                 zeitbudget=ZEITBUDGET):
         self.haupt, self.spiegel = mit_schraegstrich(haupt), mit_schraegstrich(spiegel)
         teile = urllib.parse.urlsplit(self.haupt)
         self.host, self.port = teile.hostname, teile.port or 443
@@ -145,6 +150,8 @@ class Pruefung:
         self.ausgabe = ausgabe
         self.ergebnisse = []          # (zustand, text) mit zustand ok / FEHLER / Hinweis
         self.anfragen = 0
+        self.ohne_antwort = []        # Gründe der Abrufe ohne Antwort (Netzfehler, Zeitüberschreitung)
+        self.ende = time.monotonic() + zeitbudget
         self._zwischen = {}
 
     # --- Hilfen -----------------------------------------------------------------------------------------------------
@@ -156,6 +163,9 @@ class Pruefung:
         if zustand == "FEHLER" and os.environ.get("GITHUB_ACTIONS") == "true":
             self.ausgabe(f"::error::{text}")
 
+    def zeit_um(self):
+        return time.monotonic() >= self.ende
+
     def abrufen(self, url, merken=True, kopf=None):
         """GET ohne Weiterleitung; HTTP-Fehlerstatus sind Antworten. Netzfehler, 429 und 5xx (WIEDERHOLEN) werden bis
         zu `versuche`-mal wiederholt; danach gilt die letzte Antwort."""
@@ -163,6 +173,8 @@ class Pruefung:
             return self._zwischen[url]
         antwort = None
         for i in range(self.versuche):
+            if self.zeit_um():
+                return antwort or Antwort(fehler="nicht abgerufen, Zeitbudget der Prüfung verbraucht")
             if self.anfragen and self.pause:
                 time.sleep(self.pause)
             self.anfragen += 1
@@ -178,6 +190,7 @@ class Pruefung:
                     break
             except (urllib.error.URLError, OSError) as e:
                 antwort = Antwort(fehler=getattr(e, "reason", e))
+                self.ohne_antwort.append(str(antwort.fehler))
             if i + 1 < self.versuche:
                 time.sleep(self.pause_fehler)
         if merken:
@@ -333,6 +346,8 @@ class Pruefung:
         soll = wert = ist = None
         for versuch in range(self.stand_versuche):
             if versuch:
+                if self.zeit_um():
+                    break
                 time.sleep(self.stand_abstand)
             # erster Versuch zuerst wie ein Besucher ohne Parameter, danach immer mit Parameter
             for parameter in ((False, True) if versuch == 0 else (True,)):
@@ -365,6 +380,9 @@ class Pruefung:
         self.zertifikat_pruefen()
         self.stand()
         self.startseite(self.spiegel, "Ausweichadresse")
+        if self.ohne_antwort:
+            self.melden(False, f"Verbindungen instabil: {len(self.ohne_antwort)} von {self.anfragen} Anfragen ohne "
+                               f"Antwort, zuletzt: {self.ohne_antwort[-1]}", hinweis=True)
         fehler = sum(1 for z, _ in self.ergebnisse if z == "FEHLER")
         self.ausgabe(f"{len(self.ergebnisse)} Prüfungen, {fehler} Fehler, {self.anfragen} Anfragen")
         return fehler
@@ -379,6 +397,8 @@ def main(argv=None):
                    help=f"nach einer Veröffentlichung: Stand bis zu {STAND_VERSUCHE_WARTEN}-mal im Abstand von "
                         f"{STAND_ABSTAND:.0f} s prüfen")
     args = p.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):   # jede Zeile sofort ins Protokoll, auch wenn der Workflow abgebrochen wird
+        sys.stdout.reconfigure(line_buffering=True)
     pruefung = Pruefung(args.haupt, args.spiegel, args.repo,
                         stand_versuche=STAND_VERSUCHE_WARTEN if args.warten else 1, stand_abstand=STAND_ABSTAND)
     return 1 if pruefung.alles() else 0
