@@ -455,6 +455,40 @@ def test_voruebergehender_fehlerstatus_wird_wiederholt(seite, status):
     assert len(zaehler) == 1
 
 
+def test_abgebrochene_verbindung_wird_gezaehlt(seite):
+    """Befund 26.12.2026: Verbindungen brechen ohne Antwort ab. Gelingt die Wiederholung, ist die Prüfung bestanden,
+    der Abbruch steht aber als Hinweis im Protokoll; ohne Abbruch kein Hinweis."""
+    p = seite.pruefung(versuche=2)
+    assert p.alles() == 0 and not any("instabil" in z for z in seite.zeilen)
+    seite.server.handle_error = lambda *a: None
+    start, zaehler = seite.routen["/"], []
+
+    def erst_abbruch(q):
+        zaehler.append(q)
+        if len(zaehler) == 1:
+            raise ConnectionResetError
+        return start
+
+    seite.routen["/"] = erst_abbruch
+    p = seite.pruefung(versuche=2)
+    assert p.alles() == 0, seite.fehler(p)
+    hinweise = [text for z, text in p.ergebnisse if z == "Hinweis" and "instabil" in text]
+    assert len(hinweise) == 1 and f"1 von {p.anfragen} Anfragen ohne Antwort" in hinweise[0]
+
+
+def test_zeitbudget_verbraucht(seite):
+    """Nach dem Zeitbudget keine Abrufe und kein Warten auf Plesk mehr, aber je Prüfung eine Meldung."""
+    p = seite.pruefung(versuche=3, zeitbudget=0, stand_versuche=5, stand_abstand=60)
+    assert p.alles() > 5 and p.anfragen == 0 and not seite.anfragen
+    assert any("Zeitbudget" in f for f in seite.fehler(p))
+
+
+def test_zeitbudget_unter_dem_zeitlimit_des_workflows():
+    yml = (ROOT / ".github" / "workflows" / "live.yml").read_text(encoding="utf-8")
+    limit = int(re.search(r"timeout-minutes: (\d+)", yml).group(1)) * 60
+    assert int(re.search(r"run: sleep (\d+)", yml).group(1)) + live.ZEITBUDGET + 60 <= limit
+
+
 def test_proxy_im_workflow_ist_fehler(seite, monkeypatch):
     """Hinter einem Proxy entfallen Zertifikat und (bei Netzfehler) Umleitung: lokal Hinweis, im Workflow Fehler."""
     monkeypatch.setenv("HTTPS_PROXY", "http://127.0.0.1:9")   # Port 9: keine Antwort, auch nicht auf http
