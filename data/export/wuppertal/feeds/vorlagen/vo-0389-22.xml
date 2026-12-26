@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0389-22</id>
+<title>Vorlage VO/0389/22: Wirtschaftsplan 2022 der Wendepunkt - Wuppertaler Krisendienst gGmbH</title>
+<subtitle>Verlauf der Vorlage VO/0389/22: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2022-08-16T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0389-22.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0389/22"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/27111#beratung-2022-08-16-Ausschuss%20f%C3%BCr%20Soziales%2C%20Familie%20und%20Gesundheit</id>
+<title>Ausschuss für Soziales, Familie und Gesundheit: „ungeändert beschlossen“ – VO/0389/22 Wirtschaftsplan 2022 der Wendepunkt - Wuppertaler Krisendienst gGmbH</title>
+<updated>2022-08-16T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0389/22"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=27111"/>
+<summary>Empfehlung/Anhörung am 2022-08-16; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/27111#beratung-2022-06-14-Ausschuss%20f%C3%BCr%20Finanzen%2C%20Beteiligungssteuerung%20und%20Betriebsausschuss%20WAW</id>
+<title>Ausschuss für Finanzen, Beteiligungssteuerung und Betriebsausschuss WAW: „vertagen“ – VO/0389/22 Wirtschaftsplan 2022 der Wendepunkt - Wuppertaler Krisendienst gGmbH</title>
+<updated>2022-06-14T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0389/22"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=27111"/>
+<summary>Entscheidung am 2022-06-14; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/27111#beratung-2022-05-31-Ausschuss%20f%C3%BCr%20Soziales%2C%20Familie%20und%20Gesundheit</id>
+<title>Ausschuss für Soziales, Familie und Gesundheit: „vertagen“ – VO/0389/22 Wirtschaftsplan 2022 der Wendepunkt - Wuppertaler Krisendienst gGmbH</title>
+<updated>2022-05-31T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0389/22"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=27111"/>
+<summary>Empfehlung/Anhörung am 2022-05-31; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/27111#vorlage</id>
+<title>Neue Vorlage VO/0389/22: Wirtschaftsplan 2022 der Wendepunkt - Wuppertaler Krisendienst gGmbH</title>
+<updated>2022-05-09T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2022#VO/0389/22"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=27111"/>
+<summary>Beschlussvorlage · federführend: 403.5 Beteiligungsmanagement · Stand: in Beratung</summary>
+</entry>
+</feed>

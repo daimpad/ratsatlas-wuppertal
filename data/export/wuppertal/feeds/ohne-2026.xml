@@ -1,0 +1,811 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/ohne-2026</id>
+<title>Ratsatlas Wuppertal – stadtweit / ohne Ortsbezug 2026</title>
+<subtitle>Neue Vorlagen und Beratungsergebnisse: stadtweit / ohne Ortsbezug 2026</subtitle>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/ohne-2026.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36854#vorlage</id>
+<title>Neue Vorlage VO/1196/26/1-A: Beratung und Begleitung von Menschen mit Autismus - aktuelle Situation und Entwicklungspotenziale - Antwort auf Große Anfrage</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1196/26/1-A"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36854"/>
+<summary>Antwort auf Anfragen · federführend: 201 Sozialamt · Stand: offen</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36853#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1600/26 Personelle Veränderungen in den Ausschüssen</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1600/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36853"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36851#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1598/26 Gremienumbesetzung; Antrag der SPD-Fraktion</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1598/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36851"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36849#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1596/26 Umbesetzung Jugendhilfeausschuss</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1596/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36849"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36848#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1589/26/1-A Antwort auf große Anfrage der Fraktion Die Linke zur Umsetzung der Aufgaben-, Produkt- und Prozesskritik - Einhaltung der Ratsbeschlüsse, Neuordnung des Straßenverkehrsamts und des Servicecenters, Beschäftigungssicherung und Ressourcen</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1589/26/1-A"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36848"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36847#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1595/26 Gremienumbesetzung - Antrag Fraktion Die Linke</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1595/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36847"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36846#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1594/26 Ergänzungsantrag zu TOP 7.1, Fortschreibung 2027 Haushaltssicherungskonzept 2026-2036</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1594/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36846"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36845#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1523/26/Neuf. Änderung der Gebührensatzung für den Rettungsdienst der Stadt Wuppertal</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1523/26/Neuf."/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36845"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36841#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1587/26/1-A Gewerbeflächenbedarf, Interessenslage und Aktivierung vorhandener Flächenpotenziale im Zusammenhang mit</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1587/26/1-A"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36841"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36839#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1590/26 Wahl der sachkundigen Einwohnerinnen und Einwohner</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1590/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36839"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36838#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1514/26/1-A Antwort auf die Große Anfrage der AFD v. 30.11.2026 "Nicht erfolgte Rückführungen ausreisepflichtiger Tatverdächtiger bzw. Straftäter aus den Westbalkan-Staaten in Wuppertal („Coesfelder Liste“)"</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1514/26/1-A"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36838"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36837#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1405/26/1-A Große Anfrage der AFD-Fraktion zu Rückführungen ausreisepflichtiger Personen und Umsetzung der angekündigten Personalverstärkung in der Ausländerbehörde</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1405/26/1-A"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36837"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36835#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1404/26/1-Neuf. Neufassung der Verwaltungsgebührensatzung</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1404/26/1-Neuf."/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36835"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36825#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „geändert beschlossen“ – VO/1579/26 Digitalisierung und Einsatz von Künstlicher Intelligenz Änderungsantrag der FDP / WFW -Fraktion zur Maßnahme 8 (HSK)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1579/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36825"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36818#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1573/26 Wahl der Sachkundigen Einwohnerinnen und Einwohner für die Kommunalwahlperiode 2025-2030</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1573/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36818"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36817#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1572/26 Stellenplan - zentrales Stellenwertkontingent</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1572/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36817"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36816#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „geändert beschlossen“ – VO/1571/26 Stadtsauberkeit aus einer Hand; Gemeinsamer Prüfauftrag der Fraktionen von SPD, CDU und FDP/WFW</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1571/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36816"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36813#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1568/26 Antrag zur Tagesordnung der Sitzung des Ausschusses für Verkehr am 08.12.2026, TOP 6; Ergänzungsantrag zur Vorlage „Projekt Radring – Planung und weitere Umsetzung des Radrings vor dem Hintergrund der Bundesgartenschau 2031“ (VO/0484/26)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1568/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36813"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36812#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „vertagen“ – VO/1567/26 VO/1540/26, Wirtschaftlicher Schulbau in Wuppertal – verbindliche Standards, langfristige Bedarfsplanung und Kostenkontrolle für künftige Schulbauprojekte</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1567/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36812"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36808#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1563/26 Sachstand der Aufgaben-, Produkt- und Prozesskritik</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1563/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36808"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36806#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1561/26 Beitritt in den Förderverein "Begegnungsstätte Alte Synagoge Wuppertal e. V.</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1561/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36806"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36803#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „erledigt durch Beschluss zu einem anderen TOP“ – VO/1558/26 Änderungsantrag zu TOP 6 der Tagesordnung des Ausschusses für Verkehr</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1558/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36803"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36800#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1556/26 Wahl der Sachkundigen Einwohnerinnen und Einwohner für die Kommunalwahlperiode 2025-2030</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1556/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36800"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36799#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1555/26 Digitale Abstimmprozesse in Gremiensitzungen</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1555/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36799"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36798#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1554/26 Umbesetzung Beirat Bürgerbeteiligung</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1554/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36798"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36793#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1550/26 Neufassung der Gebührensatzung für den Friedhof der Stadt Wuppertal</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1550/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36793"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36784#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1541/26 Circular Valley – Institutionelle Förderung</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1541/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36784"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36783#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „vertagen“ – VO/1540/26 Wirtschaftlicher Schulbau in Wuppertal – verbindliche Standards, langfristige Bedarfsplanung und Kostenkontrolle für künftige Schulbauprojekte</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1540/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36783"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36764#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1525/26 Gesellschafterversammlungen der Neue Effizienz gemeinnützige GmbH und Realer Wandel GmbH - Wirtschaftspläne 2027 und Abspaltung des operativen Geschäfts der Realer Wandel GmbH an die Neue Effizienz gemeinnützige GmbH</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1525/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36764"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36761#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1522/26 Rekommunalisierung der von der Stadtsparkasse Wuppertal gehaltenen Anteile an der Gemeinnützige Wohnungsbaugesellschaft mbH Wuppertal (gwg)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1522/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36761"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36759#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1520/26 Veräußerung der von der WSW Wuppertaler Stadtwerke GmbH mittelbar über die Gemeinschaftswerk Hattingen GmbH (GWH) gehaltenen Beteiligung an der Hochtemperatur-Kernkraftwerk GmbH (HKG) an die EWN Entsorgungswerk für Nuklearanlagen GmbH (EWN)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1520/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36759"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36751#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „abgelehnt“ – VO/1512/26 Nachhaltige Verbesserung der Leistungsfähigkeit der Kfz-Zulassungsstelle – Einführung eines verbindlichen Maßnahmen- und Controllingkonzepts</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1512/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36751"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36743#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1504/26 Partielle Finanzierung von Fehlfahrten und Fehleinsätzen im Rettungsdienst durch die Kostenträger im Jahr 2026</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1504/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36743"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36731#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1493/26 Besetzung der Verbandsversammlung des Zweckverbandes Bergisches Studieninstitut für kommunale Verwaltung (BSI)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1493/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36731"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36728#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1490/26 Einbringung Bau-Maßnahmen im Kontext zum HSK</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1490/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36728"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36727#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1489/26 Einbringung Wirtschaftsplan GMW 2027 im Kontext zum HSK</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1489/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36727"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36720#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/2042/26 Wuppertal-Plan</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/2042/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36720"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36711#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1474/26 Anmeldung von Förderprojekten zum Bundesprogramm „Sanierung kommunaler Sportstätten 2“ Projektaufruf 2026/2027 (SKS II)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1474/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36711"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36708#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1471/26 Wirtschaftsplan 2027 der Wirtschaftsförderung Wuppertal AöR</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1471/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36708"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36696#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1460/26 Gremienbesetzung Kommission für eine Kultur des Erinnerns</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1460/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36696"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36692#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1456/26 Schenkung einer Skulptur durch [Name ausgelassen]</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1456/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36692"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36691#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1455/26 Bericht Gastarbeiterdenkmal</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1455/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36691"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36689#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1453/26 Neubestellung des Liquidators der Delphin Vermögensverwaltung GmbH &amp; Co. KG und der Delphin Verwaltungs GmbH</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1453/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36689"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36688#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1452/26 Wirtschaftsplan der Jobcenter Wuppertal AöR für das Geschäftsjahr 2027</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1452/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36688"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36686#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1450/26 Wirtschaftsplan 2027 des Eigenbetriebes Wasser und Abwasser Wuppertal (WAW)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1450/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36686"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36682#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1446/26 Schloss Burg: Aktueller Stand zur Gründung einer gemeinnützigen Gesellschaft mit beschränkter Haftung (gGmbH)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1446/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36682"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36678#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „geändert beschlossen“ – VO/1443/26 1. Fortschreibung 2027 Haushaltssicherungskonzept 2026-2036</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1443/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36678"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36673#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1438/26 Wuppertaler Stadtbaumkonzept</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1438/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36673"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36652#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1420/26 Satzung über die Erhebung von Kostenersatz und Gebühren bei Einsätzen der Feuerwehr (Feuerwehrsatzung) vom 21.12.2026</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1420/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36652"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36651#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1419/26 Entgeltordnung für freiwillige Hilfeleistungen und Leistungen des vorbeugenden Brandschutzes der Feuerwehr der Stadt Wuppertal vom 21.12.2026</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1419/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36651"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36636#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „Entgegennahme ohne Beschluss“ – VO/1406/26 Quartalsbericht III/2026 zum Handlungsprogramm Gewerbeflächen</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1406/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36636"/>
+<summary>Entgegennahme o. B. am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36597#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1373/26 Wirtschaftsplan 2027 KIJU</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1373/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36597"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36596#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1372/26 Gebührensatzung zur Abfallwirtschaftssatzung für das Jahr 2027 - Neufassung</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1372/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36596"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36548#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1333/26 Neubenennung der Vertretung der Stadt Wuppertal in der Mitgliederversammlung des Vereins Metropolregion Rheinland e.V.</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1333/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36548"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36543#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1328/26 2. Satzung zur Änderung der Satzung über die Erhebung von Anschlussbeiträgen, Abwassergebühren und Kostenersatz für Grundstücksanschlüsse der Stadt Wuppertal</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1328/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36543"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36541#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1326/26 14. Änderung der Gebührensatzung zur Wasserversorgungssatzung der Stadt Wuppertal</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1326/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36541"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36487#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1272/26 Überprüfung der Wirtschaftlichen Jugendhilfe mit dem Fokus auf Vermögensschäden, Kostenerstattungen und Schnittstellenprozesse</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1272/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36487"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36425#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1214/26 Straßenreinigungssatzung und Beschluss über die Straßenreinigungsgebühren 2027</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1214/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36425"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36421#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1211/26 Wirtschaftsplan 2027 des Eigenbetriebes Straßenreinigung Wuppertal (ESW)</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1211/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36421"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36389#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/1179/26 Wirtschaftsplan der Alten- und Altenpflegeheime der Stadt Wuppertal (APH) für das Jahr 2027 - stationärer Bereich und Fachbereich Senioren und Freizeit -</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1179/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36389"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36162#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0966/26 Sitzungen des Rechnungsprüfungsausschusses</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0966/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36162"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36154#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „ungeändert beschlossen“ – VO/0959/26 Fünfte Satzung zur Änderung der Hundesteuersatzung der Stadt Wuppertal vom 16.12.2008</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0959/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36154"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36068#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „geändert beschlossen“ – VO/0879/26 Hitzeschutz an Kitas, Schulen sowie Alten- und Pflegeeinrichtungen konsequent ausbauen</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0879/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36068"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/35633#beratung-2026-12-21-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „geändert beschlossen“ – VO/0484/26 Projekt Radring - Planung und weitere Umsetzungsschritte des Radrings vor dem Hintergrund der Bundesgartenschau 2031</title>
+<updated>2026-12-21T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/0484/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=35633"/>
+<summary>Entscheidung am 2026-12-21; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36853#vorlage</id>
+<title>Neue Vorlage VO/1600/26: Personelle Veränderungen in den Ausschüssen</title>
+<updated>2026-12-18T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1600/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36853"/>
+<summary>Antrag AfD · federführend: unbekannt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36851#vorlage</id>
+<title>Neue Vorlage VO/1598/26: Gremienumbesetzung; Antrag der SPD-Fraktion</title>
+<updated>2026-12-18T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1598/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36851"/>
+<summary>Antrag SPD · federführend: unbekannt · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36849#vorlage</id>
+<title>Neue Vorlage VO/1596/26: Umbesetzung Jugendhilfeausschuss</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1596/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36849"/>
+<summary>Beschlussvorlage · federführend: Ressort 208 - Kinder, Jugend und Familie · Stand: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36847#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1595/26 Gremienumbesetzung - Antrag Fraktion Die Linke</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1595/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36847"/>
+<summary>Entscheidung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36846#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „zur Beratung und Entscheidung verwiesen“ – VO/1594/26 Ergänzungsantrag zu TOP 7.1, Fortschreibung 2027 Haushaltssicherungskonzept 2026-2036</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1594/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36846"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36845#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1523/26/Neuf. Änderung der Gebührensatzung für den Rettungsdienst der Stadt Wuppertal</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1523/26/Neuf."/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36845"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36841#vorlage</id>
+<title>Neue Vorlage VO/1587/26/1-A: Gewerbeflächenbedarf, Interessenslage und Aktivierung vorhandener Flächenpotenziale im Zusammenhang mit</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1587/26/1-A"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36841"/>
+<summary>Antwort auf Anfragen · federführend: 101 Stadtentwicklung und Städtebau · Stand: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36839#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1590/26 Wahl der sachkundigen Einwohnerinnen und Einwohner</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1590/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36839"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36835#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1404/26/1-Neuf. Neufassung der Verwaltungsgebührensatzung</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1404/26/1-Neuf."/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36835"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36825#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „zur Beratung und Entscheidung verwiesen“ – VO/1579/26 Digitalisierung und Einsatz von Künstlicher Intelligenz Änderungsantrag der FDP / WFW -Fraktion zur Maßnahme 8 (HSK)</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1579/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36825"/>
+<summary>Entgegennahme o. B. am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36818#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1573/26 Wahl der Sachkundigen Einwohnerinnen und Einwohner für die Kommunalwahlperiode 2025-2030</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1573/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36818"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36817#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „Entgegennahme ohne Beschluss“ – VO/1572/26 Stellenplan - zentrales Stellenwertkontingent</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1572/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36817"/>
+<summary>Entgegennahme o. B. am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36816#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „zur Beratung und Entscheidung verwiesen“ – VO/1571/26 Stadtsauberkeit aus einer Hand; Gemeinsamer Prüfauftrag der Fraktionen von SPD, CDU und FDP/WFW</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1571/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36816"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36813#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1568/26 Antrag zur Tagesordnung der Sitzung des Ausschusses für Verkehr am 08.12.2026, TOP 6; Ergänzungsantrag zur Vorlage „Projekt Radring – Planung und weitere Umsetzung des Radrings vor dem Hintergrund der Bundesgartenschau 2031“ (VO/0484/26)</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1568/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36813"/>
+<summary>Entscheidung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36812#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „vertagen“ – VO/1567/26 VO/1540/26, Wirtschaftlicher Schulbau in Wuppertal – verbindliche Standards, langfristige Bedarfsplanung und Kostenkontrolle für künftige Schulbauprojekte</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1567/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36812"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36808#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „Entgegennahme ohne Beschluss“ – VO/1563/26 Sachstand der Aufgaben-, Produkt- und Prozesskritik</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1563/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36808"/>
+<summary>Entgegennahme o. B. am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36806#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1561/26 Beitritt in den Förderverein "Begegnungsstätte Alte Synagoge Wuppertal e. V.</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1561/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36806"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36803#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „erledigt durch Beschluss zu einem anderen TOP“ – VO/1558/26 Änderungsantrag zu TOP 6 der Tagesordnung des Ausschusses für Verkehr</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1558/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36803"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36800#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1556/26 Wahl der Sachkundigen Einwohnerinnen und Einwohner für die Kommunalwahlperiode 2025-2030</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1556/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36800"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36799#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „Entgegennahme ohne Beschluss“ – VO/1555/26 Digitale Abstimmprozesse in Gremiensitzungen</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1555/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36799"/>
+<summary>Entgegennahme o. B. am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36798#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1554/26 Umbesetzung Beirat Bürgerbeteiligung</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1554/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36798"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36793#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1550/26 Neufassung der Gebührensatzung für den Friedhof der Stadt Wuppertal</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1550/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36793"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36784#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1541/26 Circular Valley – Institutionelle Förderung</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1541/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36784"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36783#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „vertagen“ – VO/1540/26 Wirtschaftlicher Schulbau in Wuppertal – verbindliche Standards, langfristige Bedarfsplanung und Kostenkontrolle für künftige Schulbauprojekte</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1540/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36783"/>
+<summary>Entgegennahme o. B. am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36764#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1525/26 Gesellschafterversammlungen der Neue Effizienz gemeinnützige GmbH und Realer Wandel GmbH - Wirtschaftspläne 2027 und Abspaltung des operativen Geschäfts der Realer Wandel GmbH an die Neue Effizienz gemeinnützige GmbH</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1525/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36764"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36761#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1522/26 Rekommunalisierung der von der Stadtsparkasse Wuppertal gehaltenen Anteile an der Gemeinnützige Wohnungsbaugesellschaft mbH Wuppertal (gwg)</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1522/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36761"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36759#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1520/26 Veräußerung der von der WSW Wuppertaler Stadtwerke GmbH mittelbar über die Gemeinschaftswerk Hattingen GmbH (GWH) gehaltenen Beteiligung an der Hochtemperatur-Kernkraftwerk GmbH (HKG) an die EWN Entsorgungswerk für Nuklearanlagen GmbH (EWN)</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1520/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36759"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36751#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „abgelehnt“ – VO/1512/26 Nachhaltige Verbesserung der Leistungsfähigkeit der Kfz-Zulassungsstelle – Einführung eines verbindlichen Maßnahmen- und Controllingkonzepts</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1512/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36751"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36743#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1504/26 Partielle Finanzierung von Fehlfahrten und Fehleinsätzen im Rettungsdienst durch die Kostenträger im Jahr 2026</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1504/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36743"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36728#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „Entgegennahme ohne Beschluss“ – VO/1490/26 Einbringung Bau-Maßnahmen im Kontext zum HSK</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1490/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36728"/>
+<summary>Entgegennahme o. B. am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36727#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „Entgegennahme ohne Beschluss“ – VO/1489/26 Einbringung Wirtschaftsplan GMW 2027 im Kontext zum HSK</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1489/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36727"/>
+<summary>Entgegennahme o. B. am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: beraten, ohne Entscheidung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36720#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „zur Beratung und Entscheidung verwiesen“ – VO/2042/26 Wuppertal-Plan</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/2042/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36720"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36711#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „zur Beratung und Entscheidung verwiesen“ – VO/1474/26 Anmeldung von Förderprojekten zum Bundesprogramm „Sanierung kommunaler Sportstätten 2“ Projektaufruf 2026/2027 (SKS II)</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1474/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36711"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36708#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1471/26 Wirtschaftsplan 2027 der Wirtschaftsförderung Wuppertal AöR</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1471/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36708"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36707#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1470/26 Bürgerantrag gem. § 24 GO NRW - Transparenz über Bearbeitungs- und Wartezeiten der Stadtverwaltung</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1470/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36707"/>
+<summary>Entscheidung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/36696#beratung-2026-12-17-Haupt-%20und%20Personalausschuss</id>
+<title>Haupt- und Personalausschuss: „ungeändert beschlossen“ – VO/1460/26 Gremienbesetzung Kommission für eine Kultur des Erinnerns</title>
+<updated>2026-12-17T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2026#VO/1460/26"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=36696"/>
+<summary>Empfehlung/Anhörung am 2026-12-17; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: entschieden</summary>
+</entry>
+</feed>

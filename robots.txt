@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wuppertal.ratsatlas.de/sitemap.xml
