@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-0593-21-neuf</id>
+<title>Vorlage VO/0593/21/Neuf.: Teilnahme am Landeswettbewerb „Kommunale Gesamtkonzepte für kulturelle Bildung"</title>
+<subtitle>Verlauf der Vorlage VO/0593/21/Neuf.: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2021-09-01T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-0593-21-neuf.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0593/21/Neuf."/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/25300#beratung-2021-09-01-Ausschuss%20f%C3%BCr%20Kultur</id>
+<title>Ausschuss für Kultur: „erledigt durch Beschluss zu einem anderen TOP“ – VO/0593/21/Neuf. Teilnahme am Landeswettbewerb „Kommunale Gesamtkonzepte für kulturelle Bildung"</title>
+<updated>2021-09-01T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0593/21/Neuf."/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=25300"/>
+<summary>Empfehlung/Anhörung am 2021-09-01; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/25300#beratung-2021-05-10-Rat%20der%20Stadt%20Wuppertal</id>
+<title>Rat der Stadt Wuppertal: „zurückgestellt“ – VO/0593/21/Neuf. Teilnahme am Landeswettbewerb „Kommunale Gesamtkonzepte für kulturelle Bildung"</title>
+<updated>2021-05-10T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0593/21/Neuf."/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=25300"/>
+<summary>Entscheidung am 2021-05-10; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/25300#beratung-2021-05-06-Hauptausschuss</id>
+<title>Hauptausschuss: „zurückgestellt“ – VO/0593/21/Neuf. Teilnahme am Landeswettbewerb „Kommunale Gesamtkonzepte für kulturelle Bildung"</title>
+<updated>2021-05-06T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0593/21/Neuf."/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=25300"/>
+<summary>Empfehlung/Anhörung am 2021-05-06; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/25300#vorlage</id>
+<title>Neue Vorlage VO/0593/21/Neuf.: Teilnahme am Landeswettbewerb „Kommunale Gesamtkonzepte für kulturelle Bildung"</title>
+<updated>2021-05-04T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2021#VO/0593/21/Neuf."/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=25300"/>
+<summary>Gemeinsamer Antrag Rat · federführend: unbekannt · Stand: in Beratung</summary>
+</entry>
+</feed>

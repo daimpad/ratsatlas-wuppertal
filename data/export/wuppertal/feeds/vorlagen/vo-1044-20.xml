@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+<id>tag:ratsatlas-wuppertal,2026:feed/vorlage/vo-1044-20</id>
+<title>Vorlage VO/1044/20: Flächenpotentiale</title>
+<subtitle>Verlauf der Vorlage VO/1044/20: Beratungen, Ergebnisse und Folgevorlagen</subtitle>
+<updated>2021-02-22T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://wuppertal.ratsatlas.de/data/export/wuppertal/feeds/vorlagen/vo-1044-20.xml"/>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/1044/20"/>
+<author><name>Ratsatlas Wuppertal</name><uri>https://wuppertal.ratsatlas.de/</uri></author>
+<rights>Abgeleitet aus dem Ratsinformationssystem der Stadt Wuppertal (OParl-API; Nutzung mündlich zugesagt, schriftliche Bestätigung und Lizenz ausstehend). Geodaten: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY 4.0; Bebauungspläne: Datenquelle: Stadt Wuppertal – offenedaten-wuppertal.de, CC BY-ND 4.0. Maßgeblich ist das Original.</rights>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/24666#folge-VO%2F1044%2F20%2F1-Neuf.</id>
+<title>Gemeinsamer Antrag Rat VO/1044/20/1-Neuf.: Flächenpotenziale</title>
+<updated>2021-02-22T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/1044/20"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=24666"/>
+<summary>Folgevorlage zu VO/1044/20 (aus der Referenz abgeleitet; Zusatz „1-Neuf.“ (Neuf.: vermutlich Neufassung))</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/24666#beratung-2021-02-18-Ausschuss%20f%C3%BCr%20Stadtentwicklung%20und%20Bauen</id>
+<title>Ausschuss für Stadtentwicklung und Bauen: „geändert beschlossen“ – VO/1044/20 Flächenpotentiale</title>
+<updated>2021-02-18T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/1044/20"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=24666"/>
+<summary>Empfehlung/Anhörung am 2021-02-18; Ergebnis laut Ratsinformationssystem. Stand der Vorlage: in Beratung</summary>
+</entry>
+<entry>
+<id>http://oparl.wuppertal.de/oparl/bodies/0001/papers/vo/24666#vorlage</id>
+<title>Neue Vorlage VO/1044/20: Flächenpotentiale</title>
+<updated>2020-12-30T00:00:00Z</updated>
+<link rel="alternate" type="text/html" href="https://wuppertal.ratsatlas.de/?gebiet=ohne:2020#VO/1044/20"/>
+<link rel="related" type="text/html" href="https://ris.wuppertal.de/vo0050.asp?__kvonr=24666"/>
+<summary>Gemeinsamer Antrag Rat · federführend: unbekannt · Stand: in Beratung</summary>
+</entry>
+</feed>
